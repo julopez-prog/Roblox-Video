@@ -1,5 +1,9 @@
 # How the nine shorts pull you into town
 
+[New comparison of 70 TikTok posts](town70/) · [Data and source links](town70/posts.csv) · [Methods](town70/METHODS.md)
+
+The 70-post comparison covers public engagement and visual measurements. The nine references below include sound analysis and remain a separate collection.
+
 **Watch the Clock • preproduction study**  
 I measured 914.47 seconds of video and audio, then reviewed the first three seconds of each at 0.25-second intervals, distributed frames across each story, and listened to each opening and a later passage. All nine files are vertical. Seven run at 30 fps and two at 24 fps. Their median runtime is 96.07 seconds. These are creative references supplied by the owner. The sample has no matched view counts or retention curves, so it cannot tell us which edit caused a hit.
 

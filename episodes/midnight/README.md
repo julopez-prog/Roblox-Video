@@ -1,5 +1,9 @@
 # Watch the Clock
 
+[75-second review draft](75s/SCRIPT.md) · [Characters and camera plan](75s/) · [70 TikTok comparison](../../analysis/town70/)
+
+The 75-second version awaits script approval. The links below open the earlier films.
+
 **I Banned Fireworks. Then Earth Got Eaten.**
 
 [Completed film](film/) · [Storyboard](film/assets/storyboard.jpg) · [Full script](script.txt) · [Captions](film/assets/Watch-the-Clock.srt)

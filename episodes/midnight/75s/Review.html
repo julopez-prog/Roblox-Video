@@ -1,0 +1,831 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Watch the Clock | Script review</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:76px}body{margin:0;color:#172039;background:#faf9f5;font:17px/1.57 "Segoe UI",Arial,sans-serif}
+main,.bar,.mast{max-width:1000px;margin:auto;padding:0 27px}a{color:#214abd;text-underline-offset:3px}
+nav{position:sticky;top:0;background:#101934;color:white;z-index:10}.bar{display:flex;gap:25px;overflow:auto;white-space:nowrap;align-items:center;height:58px;font-weight:650;font-size:14px}
+nav a{color:white;text-decoration:none}nav a:hover,nav a:focus{color:#ffcf42;text-decoration:underline}
+nav b{color:#ffcf42;margin-right:auto;letter-spacing:2px}.hero{background:#273fb0;color:white}.mast{display:flex;justify-content:space-between;align-items:center;padding-block:43px}.mast svg{width:21%;max-width:174px}
+.mast small,article span,.badge,article p strong{font-size:13px;font-weight:800;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.mast small{color:#ffdb5d}.mast h1{font-size:clamp(32px,6vw,66px);line-height:1.04;letter-spacing:-2px;margin:10px 0 18px}.mast p{margin:0}
+section{margin:48px 0 66px}h1,h2,h3{line-height:1.15;letter-spacing:-.6px}h1{font-size:36px}h2{margin-top:40px;font-size:27px}h3{margin-top:33px}
+#script{margin-top:24px}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:15px 0 26px}
+button,input,select{font:inherit;font-size:15px;border:1px solid #aeb3bc;background:#fff;color:#142347;border-radius:6px;padding:9px 13px}
+button{cursor:pointer;font-weight:650}button[aria-pressed=true]{background:#172039;color:white}.controls a{font-weight:600;font-size:15px}.badge{padding:4px 9px;background:#ffda56}
+article{display:grid;grid-template-columns:205px 1fr;border-top:1px solid #c9cdda;gap:10px;padding:25px 0;break-inside:avoid}
+article header{display:grid;align-content:start;gap:3px}article span{color:#3654af}article header b{line-height:1.25}
+article p{margin:0 0 9px;font-weight:550;font-size:19px;line-height:1.45}article p strong{color:#2442a2;margin-right:6px}
+article p:has(em){font-size:16px;font-weight:400;color:#53607b;margin:14px 0 0}em{font-style:normal}.dialogue article p:has(em){display:none}
+.reveal{border-top:4px solid #b92b39}.reveal header span,.reveal p strong{color:#af1b2d}
+#cast,#study,#sources,#methods{padding-top:12px;border-top:4px solid #253d96}
+#cast h3:nth-of-type(-n+6){border-left:10px solid #2858db;padding-left:14px}
+#cast h3:nth-of-type(2){border-color:#f47d22}#cast h3:nth-of-type(3){border-color:#f5c21e}#cast h3:nth-of-type(4){border-color:#399457}#cast h3:nth-of-type(5){border-color:#7647bf}#cast h3:nth-of-type(6){border-color:#b41f30}
+.scroller{overflow:auto;margin:20px 0}table{border-collapse:collapse;width:100%;background:white;text-align:left;font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}
+th,td{padding:11px 13px;min-width:105px;border-bottom:1px solid #d5daea}th{color:#fff;background:#1c2b57;text-align:left!important}tr:nth-child(even){background:#eef2fa}
+#sources th,#sources td{min-width:0;white-space:nowrap;padding:9px}#sources .scroller{max-height:73vh}#sources thead{position:sticky;top:0}
+.H{color:#0c735b}.L{color:#9a431e}.H,.L{font-weight:700}li{margin:10px 0}code{overflow-wrap:anywhere;font-size:.88em}pre{white-space:pre-wrap}
+@media(max-width:650px){.mast svg{display:none}main,.bar,.mast{padding-inline:18px}.bar{gap:18px}.bar b{display:none}.mast{padding-block:28px}
+article{display:block}article header{display:flex;gap:12px;align-items:center;margin-bottom:12px}article header b{font-size:15px}article p{font-size:18px}h1{font-size:29px}}
+@media print{nav,button,.controls{display:none}.hero,.mast small{color:#111;background:white}section{break-before:page}#script{break-before:auto}article{padding:12px 0}article p,article p:has(em){font-size:11pt}body{font-size:11pt}#sources .scroller,.scroller{max-height:none;overflow:visible}th,td,#sources th,#sources td{padding:3px;min-width:0;white-space:normal;overflow-wrap:anywhere;font-size:7pt}th{color:black}tr{break-inside:avoid}}
+</style>
+<nav><div class="bar"><b>75 SEC</b><a href="#script">Screenplay</a><a href="#cast">Cast &amp; direction</a><a href="#study">Findings</a><a href="#sources">70 TikToks</a><a href="#methods">Methods</a></div></nav>
+<div class="hero"><div class="mast"><div><small>IN THIS TOWN &nbsp; / &nbsp; SCRIPT FOR REVIEW</small><h1>Watch the Clock</h1><p>19 beats &nbsp; · &nbsp; 214 words &nbsp; · &nbsp; 75 seconds</p></div>
+<svg viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="77" fill="#ffda56" stroke="#121d47" stroke-width="8"/><circle cx="90" cy="90" r="60" fill="#fff9ec" stroke="#18244d" stroke-width="10" stroke-dasharray="3.5 27.916"/><path d="M77 43L90 90V37" stroke="#15234a" stroke-width="8" stroke-linejoin="round" fill="none"/><path d="M91 90L138 109" stroke="#dc3443" stroke-width="5"/><circle cx="90" cy="90" r="7" fill="#18244d"/></svg></div></div>
+<main><section id="script"><div class="controls"><button id="mode" aria-pressed="false">Dialogue only</button><a href="#beat9">Spider entrance · 33.00 s</a><a href="#beat18">Payoff · 67.10 s</a></div><article id="beat1" class="beat"><header><span>00.00–03.90 s</span><b>Your shoe</b></header><div><p><strong>MC</strong>  “In this town, I got fireworks banned. That’s why you’re standing on a tongue.”</p>
+
+<p><em>Open on a soot-streaked face, one lens cracked. Eyes widen at 0.18. A wet ripple runs under YOUR shoes. No view of the creature.</em></p>
+</div></article><article id="beat2" class="beat"><header><span>03.90–07.60 s</span><b>Wave back</b></header><div><p><strong>MC</strong>  “A year earlier. That’s Eric, my best friend. Wave back.”</p>
+
+<p><em>A shoe squeak rewinds into a party whistle. Same street, daylight. Eric waves beside an enormous striped rocket. Your hand waves back. Label ERIC · BEST FRIEND.</em></p>
+</div></article><article id="beat3" class="beat"><header><span>07.60–11.10 s</span><b>Square to school</b></header><div><p><strong>MC</strong>  “Every New Year’s, the whole street went off. Even our classroom.”</p>
+
+<p><em>Race a line of window bursts along the square and through the open school doors. The principal ducks one and raises a scorecard.</em></p>
+</div></article><article id="beat4" class="beat"><header><span>11.10–14.20 s</span><b>Extra credit</b></header><div><p><strong>TEACHER</strong>  “Five plus five?”</p>
+
+<p><strong>CLASS</strong>  “BOOM!”</p>
+
+<p><strong>PRINCIPAL</strong>  “Ten. Extra credit for the ceiling.”</p>
+
+<p><em>Ten glowing stars fill the roof. The principal flips the 10 upright. A ceiling tile lands like a hat.</em></p>
+</div></article><article id="beat5" class="beat"><header><span>14.20–18.90 s</span><b>Bathroom parade</b></header><div><p><strong>MC</strong>  “Twelve launchers in the bathroom. Meet James, our janitor.”</p>
+
+<p><strong>JAMES</strong>  “I JUST mopped that ceiling!”</p>
+
+<p><em>Each stall is a tiny parade float. Twelve candy-striped cartoon rockets fire starbursts together. The mirror doubles the entire display. Three fully dressed babies wave flags as the tiles float. JAMES · JANITOR catches a tile on his mop.</em></p>
+</div></article><article id="beat6" class="beat"><header><span>18.90–22.60 s</span><b>Eric’s warning</b></header><div><p><strong>ERIC</strong>  “Watch the clock!”</p>
+
+<p><strong>MC</strong>  “I watched the clock. His rocket watched me.”</p>
+
+<p><em>Eric points up. His rocket slowly turns its painted eyes toward us. Yellow pop. Soot and crooked glasses. He peels off one black paper eyebrow.</em></p>
+</div></article><article id="beat7" class="beat"><header><span>22.60–27.00 s</span><b>Last eyebrow</b></header><div><p><strong>MC</strong>  “I took my last eyebrow to the president.”</p>
+
+<p><strong>PRESIDENT</strong>  “Ban fireworks?”</p>
+
+<p><strong>MC</strong>  “Forever.”</p>
+
+<p><strong>PRESIDENT</strong>  “Done.”</p>
+
+<p><em>Lift through the town hall window. The eyebrow lands on the petition as a signature. THE PRESIDENT signs without looking up. He slides his own red button behind a mug.</em></p>
+</div></article><article id="beat8" class="beat"><header><span>27.00–31.40 s</span><b>Aria calls</b></header><div><p><strong>MC</strong>  “Next December, our timekeeper Aria called.”</p>
+
+<p><strong>ARIA</strong>  “How many hands does a clock have?”</p>
+
+<p><em>ARIA · TIMEKEEPER pulls her gold bell cord. The square falls silent. The camera moves beside the viewer’s shoulder toward the clock.</em></p>
+</div></article><article id="beat9" class="beat reveal"><header><span>31.40–34.60 s</span><b>Eight hands</b></header><div><p><strong>MC</strong>  “Two.”</p>
+
+<p><strong>ARIA</strong>  “Then whose are the other eight?”</p>
+
+<p><em>Keep the clock clear as Aria starts her question. At 33.00 the first red limb hooks the rim. The existing Spider-Man ARG Tweenslop mask rises behind Big Ben. Start the music cue on the limb, with no pre-roll. Its two white pupils find the viewer.</em></p>
+</div></article><article id="beat10" class="beat"><header><span>34.60–38.70 s</span><b>Defense system</b></header><div><p><strong>MC</strong>  “Mr. President, where’s our defense system?”</p>
+
+<p><strong>PRESIDENT</strong>  “You made me ban it.”</p>
+
+<p><em>The President presses the signed ban against his window. In the glass the spider opens its mouth around the moon.</em></p>
+</div></article><article id="beat11" class="beat"><header><span>38.70–43.10 s</span><b>Wrong person</b></header><div><p><strong>MC</strong>  “Everybody grabbed somebody. You grabbed James.”</p>
+
+<p><strong>JAMES</strong>  “That’s my mop.”</p>
+
+<p><strong>MC</strong>  “Then the fireworks shop caught fire.”</p>
+
+<p><em>A green sleeve reaches into frame. You are hugging the mop. A spark leaps from the failing shop sign. The shutter marked CLOSED ALL YEAR rattles. A single firework shoots into the sky.</em></p>
+</div></article><article id="beat12" class="beat"><header><span>43.10–47.40 s</span><b>Empty garages</b></header><div><p><strong>MC</strong>  “It flinched.”</p>
+
+<p><strong>ARIA</strong>  “Check your garages!”</p>
+
+<p><strong>MC</strong>  “Forty thousand people opened their completely empty garages.”</p>
+
+<p><em>Aria rings once. Three shutters marked NOTHING lift together to reveal wall-to-wall fireworks. Even the balcony has a rack. The familiar class carries the 10 like a shield.</em></p>
+</div></article><article id="beat13" class="beat"><header><span>47.40–51.00 s</span><b>Gulp</b></header><div><p><strong>MC</strong>  “We lit up space. We made it mad. It swallowed Earth.”</p>
+
+<p><em>Follow a single gold streak past the moon. The spider’s pupils shrink. The Earth disappears. Cut all sound on the gulp.</em></p>
+</div></article><article id="beat14" class="beat"><header><span>51.00–54.20 s</span><b>Your shoe again</b></header><div><p><strong>MC</strong>  “And that’s your shoe.”</p>
+
+<p><strong>SPIDER</strong>  “Why is it spicy?”</p>
+
+<p><em>Return precisely to frame one. Your shoe squeaks on the tongue again. A red light starts pulsing under the street. Leave the whisper exposed.</em></p>
+</div></article><article id="beat15" class="beat"><header><span>54.20–59.10 s</span><b>Loophole</b></header><div><p><strong>PRESIDENT</strong>  “Those aren’t fireworks.”</p>
+
+<p><strong>MC</strong>  “The president had pressed his little red button.”</p>
+
+<p><strong>PRESIDENT</strong>  “They’re nuclear missiles.”</p>
+
+<p><em>Replay that same red pulse from the office. His mug jumps off the button. Three ridiculous striped missiles unfold into a bouquet of stars inside the silhouette. The President grins for the first time in a year.</em></p>
+</div></article><article id="beat16" class="beat"><header><span>59.10–62.90 s</span><b>Sneeze</b></header><div><p><strong>MC</strong>  “It sneezed us back into orbit.”</p>
+
+<p><strong>JAMES</strong>  “I’m not mopping space.”</p>
+
+<p><em>Earth lands back on the same orbit. James catches a drifting moon rock in his bucket. One tiny plink.</em></p>
+</div></article><article id="beat17" class="beat"><header><span>62.90–67.10 s</span><b>Countdown</b></header><div><p><strong>MC</strong>  “Next New Year’s, the whole town was back.”</p>
+
+<p><strong>ARIA</strong>  “Three! Two! One!”</p>
+
+<p><em>The red sky becomes a red party balloon. Aria leads the square. The ban is crossed out. The hands meet at midnight. Everyone faces the clock, including you.</em></p>
+</div></article><article id="beat18" class="beat"><header><span>67.10–71.70 s</span><b>Eric’s warning again</b></header><div><p><strong>ERIC</strong>  “Watch the clock!”</p>
+
+<p><strong>MC</strong>  “This time I ducked. Big Ben didn’t.”</p>
+
+<p><em>Hold Eric’s original pose. Duck with the viewer. The tower bursts into a giant number ten. The principal silently raises his card.</em></p>
+</div></article><article id="beat19" class="beat"><header><span>71.70–75.00 s</span><b>Town vote</b></header><div><p><strong>MC</strong>  “You live here. Do we ban fireworks… or Eric?”</p>
+
+<p><em>James catches the clock face on the mop. MC flips the old sign to ERIC? Eric gives the same little wave. Return to the crooked glasses.</em></p>
+</div></article><h2>Timing notes</h2><ul>
+<li>Reserve the first visible spider pixel for 33.00 s, frame 990. Until then, the opening gives us a pink floor and a squeak. The exact theme is a timing marker only until you supply its audio file. No music has been imported.</li>
+<li>Play scene motion at 1.5× the original movement speed. Aim for two clear changes of story information per original beat, including a reaction, without doubling recorded speech. The 214 spoken words average 171 words a minute over 75 seconds. Let the three longest pauses sit before the limb, after the gulp and before the tower breaks.</li>
+<li>Pitch the narrator up one semitone with duration preserved. Keep the other voices distinct. Use a rough voice read to lock the approved wording before placing camera keys.</li>
+<li>Use one connected square with a classroom and bathroom in the school, a town hall and Big Ben. The brief orbit and tongue views belong to the same gag. Show a readable soot-streaked face immediately and widen to include the viewer.</li>
+<li>Keep the main character unnamed. Use one short introduction per person. Label the threat once on Aria’s alarm display as SPIDER-MAN ARG TWEENSLOP, and use the existing Tweenslop model.</li>
+</ul>
+</section><section id="cast"><h1>Watch the Clock · 75-second review</h1>
+
+<p><strong>Waiting for script approval.</strong> <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/75s/SCRIPT.md">Read the timed screenplay</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/75s/beat-plan.csv">Frame plan</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/README.md">70-post comparison</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/red/assets/ClockRed.rbxm">Existing Studio model</a></p>
+
+<p>The town’s only defense is the thing you helped get banned. Eric tells you to watch the clock twice. On the second warning you know enough to duck.</p>
+
+<h2>Who lives here</h2>
+
+<h3>MC · Cobalt blue</h3>
+
+<p>One cracked round lens hangs lower. A bare eyebrow wiggles above the other. The unnamed neighbor who pushed the ban. He points to your shoe before pointing at himself. Eyes pop open, then a guilty sideways look. The missing eyebrow reappears as his petition signature.</p>
+
+<h3>Eric · Tangerine</h3>
+
+<p>A crooked orange cap lines up with an oversized orange-and-cream striped rocket. Your neighbor’s best friend. His tiny wave invites yours. He beams long after the rocket changes direction. He gives the same innocent wave under the falling clock.</p>
+
+<h3>Aria · Sunflower yellow</h3>
+
+<p>A bell as wide as her shoulders and two black clock hands pinned into her bun. The town timekeeper. She spots eight extra hands, notices the flinch and calls for the garages to open. Her even count stops. Only the pupils travel up the rim. Her bell unites the town again.</p>
+
+<h3>James · Leaf green</h3>
+
+<p>A tall mop with a green bucket hanging off the handle. The school janitor. He catches the tile, lends you his mop and gets the final catch. Flat eyelids above an enormous frown. One eye gets wider each time something worse lands in the bucket.</p>
+
+<h3>The President · Royal violet</h3>
+
+<p>A diagonal sash with one huge brass seal. His mug hides a red button. The official who signs the ban, then exploits the loophole. A stone face through the crisis. The mug jumps, the seal turns and a perfect square grin fills his face.</p>
+
+<h3>Spider-Man ARG Tweenslop · Deep crimson</h3>
+
+<p>The approved red mask, raised black seams, dark eye sockets and two pinpoint pupils. The planet eater. Aria’s alarm identifies it once as the first limb grips Big Ben. The limbs stop. The pupils move together. The mouth stretches around the planet and the polite whisper lands in the silence.</p>
+
+<p>Keep the MC unnamed in dialogue, subtitles, UI and overhead labels. “MC” is a voice-recording cue only. Give Eric, James and Aria one brief name and role card while each performs their job. The President’s sash and the office plate do his introduction. Show the full threat name on the alarm display once, after it appears. Check each outfit from the other side of the square with captions hidden. If the character disappears against the scenery, simplify the background first.</p>
+
+<h2>A square you can find your way around</h2>
+
+<p>Keep the clock above the school doors. To the right are town hall, the shuttered shop and three garages. The classroom and bathroom share a tiled wall. When you look back through the windows you can still see the same clock, sign and lamppost. One classmate, one scorecard and one ceiling tile travel between places. Orbit and the tongue are brief changes of scale for a single payoff.</p>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Set</th>
+  <th>Available supporting cast</th>
+  <th>Screen business</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Square</td>
+  <td>Ten returning neighbors split between the curb, balcony and garages</td>
+  <td>Open a lane in front of the viewer. A pair on the curb cheer, the balcony answers, then everybody looks at the same point on the clock. The same hands that went up in celebration grab one another in panic.</td>
+</tr>
+<tr>
+  <td>Classroom</td>
+  <td>Six students, teacher, principal</td>
+  <td>The front pair follow the chalk. Two raise their hands. The back two duck as the tile flies. The principal raises the 10, loses his ceiling and keeps scoring.</td>
+</tr>
+<tr>
+  <td>Bathroom</td>
+  <td>Three fully dressed babies with flags, plus James</td>
+  <td>Twelve absurd striped rockets already fill the stalls from floor to ceiling. Their reflections make twenty-four. A synchronized cartoon starburst lifts the tiles. A baby raises a tiny 10. James fields the tile without looking up.</td>
+</tr>
+<tr>
+  <td>Town hall</td>
+  <td>President, MC and returning townspeople through the window</td>
+  <td>The office stays uncluttered. The petition, mug and button each have a separate moment. The shuttered shop remains visible through the window.</td>
+</tr>
+<tr>
+  <td>Return to the square</td>
+  <td>Reuse the class, principal and original neighbors</td>
+  <td>The class shields itself with the 10. The clock breaks into a 10. The principal scores the damage. James catches the clock face, leaving Eric completely visible for the vote.</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>The location sample found groups in 86 of 153 street views and 18 of 37 school views. The planned cast sizes give freedom to frame those reactions. Background actors only enter a shot when they perform one of the listed actions. Keep a clear lane between the viewer and the person carrying the joke.</p>
+
+<h2>Staging and timing</h2>
+
+<ul>
+<li><strong>Frames 0–47.</strong> A soot-streaked face fills about 45% of picture height. Eyes widen over frames 5–11. Keep both pupils and the loose lens clear. Pull back in the same shot. By 2.2 seconds the viewer sees their own shoe and a suspicious pink ripple. No identifiable limb, mask, reflection or alarm graphic yet.</li>
+<li><strong>Repeatable moves.</strong> Record the opening transform and shoe position for frame 1,530. Repeat the first Eric pose and lens at frame 2,013. On the second run the camera ducks where the viewer wished they had ducked before.</li>
+<li><strong>Pace.</strong> Use 1.5× local movement speed against the original 69-second animation for comparable actions. A 12-frame turn becomes 8 frames. Spend the recovered 4 frames holding the reaction or revealing a detail. The 2× story direction means a setup plus a visible consequence inside each beat. The 19 beats average 3.95 seconds. The intended runtime stays 75.00 seconds at 30 fps.</li>
+<li><strong>Framing budget.</strong> The <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/75s/beat-plan.csv">beat plan</a> reserves 990 of 2,250 frames for two or more people (44.0%) and 293 for a head or mask occupying at least 30% of picture height (13.02%). The two categories can overlap. Recheck against captured frames after approval. These numbers describe the plan.</li>
+<li><strong>Expressions.</strong> Keep the block bodies planted. Let the head lead a fast turn, follow it with the shoulders and finish the pose. Swap a clean face card only on a decision or reversal. Keep one card active through the hold. Give the crowd a common trigger, with a two- or three-frame stagger for separate rows. Keep faces sharp while the camera travels.</li>
+<li><strong>Reading order.</strong> One role card, one action and one short subtitle group at a time. Keep subtitles below the eyes and above the phone controls. Give proper names and the words “two,” “eight” and “Eric” a clean beat. Leave the scorecard, button, pupil movement and clock face unobstructed.</li>
+<li><strong>Light.</strong> Warm daylight for the party. A cooler, quiet square for the ban. Save the first large crimson shape for the arrival. Preserve a rim of daylight on the red mask. Use a single gold firework trail to carry the eye through the change to orbit. Avoid rapid full-screen flashes.</li>
+</ul>
+
+<h2>Sound and review gate</h2>
+
+<p>Read the MC one semitone higher at the same duration, with an embarrassed neighbor’s delivery. Eric is sunny. Aria counts with precision. James speaks in a tired deadpan. The President addresses a press conference even when only one person is listening. The creature whispers its one question. Allow laughter to come from the people already on screen.</p>
+
+<p>Use the same shoe squeak at the start and at 51 seconds. Keep the school bell, bathroom flag rattle, stamp, garage shutters and bucket plink distinct. At <strong>33.000 seconds, zero-based frame 990</strong>, the first red limb and the requested Spider-Man ARG Tweenslop music cue start together. The cue awaits a user-supplied recording. No reference song has been fetched, recreated or embedded. Reserve the gulp for a hard drop into quiet.</p>
+
+<p>After the script is approved, lock a voice read before animating in the visible Roblox Studio window. Use the existing model in a separate revision. Preserve the earlier cuts. After the film is complete, publish the actual timings, motion values, asset construction, camera coordinates, face changes, cast blocking, caption placement, mix settings, capture commands and verification results. Update the long-form rulebook using the measured final cut and mark any departures from this plan.</p>
+</section><section id="study"><h1>What changes when an “In This Town” TikTok takes off?</h1>
+
+<p><strong>35 higher-like posts · 35 lower-like posts · 70 different accounts · 31 December 2026</strong></p>
+
+<p><a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/75s/SCRIPT.md">Read the proposed 75-second script</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/posts.csv">All 70 original post links and measurements</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/comparison.csv">Comparison with uncertainty</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/METHODS.md">Methods and definitions</a></p>
+
+<p>The most consistent gap was how often people shared and saved a video. The higher-like posts had <strong>5.15 times the median shares per view</strong> and <strong>2.11 times the median saves per view</strong>. The shot measurements tell a quieter story. Both groups used large opening faces equally often. The higher-like group changed shots a little less often, even though more of the picture appeared to move. The camera difference shrank when we compared accounts with more similar follower counts.</p>
+
+<p>For <em>Watch the Clock</em>, the practical test is whether a viewer understands the rule, sees the cost and has a joke to tell a friend. Give Eric the same line twice. The first time his friend loses an eyebrow. The second time Big Ben loses its head.</p>
+
+<h2>How the comparison works</h2>
+
+<p>The study started with 152 public TikTok post IDs found through 32 public discovery pages, including <a href="https://ttanon.com/discover/in-this-town-roblox-animation">Roblox animation</a> and <a href="https://ttanon.com/discover/in-this-town-everyone-plays">In This Town Everyone Plays</a>. Three lookups were unavailable. Two current counts fell between the bands. I measured 147 visual streams, reviewed their frame samples, and retained 94 eligible posts. A matching program chose 35 pairs using post age and unique accounts. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/screen.csv">Screening log</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/match.py">Matching code</a></p>
+
+<ul>
+<li><strong>Higher-like (H)</strong> means at least 10,000 likes. The selected range was 10,437 to 2,230,545. One post crossed a million likes, <a href="https://www.tiktok.com/@talesbyyoshi/video/7713798852301557023">the one-eyed giant story</a>.</li>
+<li><strong>Lower-like (L)</strong> means 1–999 likes. The observed range was 3 to 778. Every post had been public for at least 24 hours. A young post can still break out.</li>
+<li>Each group has 35 accounts. The older post in a pair was typically 4.4% older than the younger post. The worst gap was 39.2%. A handle can post someone else’s work. Account diversity cannot guarantee 70 independent animators.</li>
+<li>Counts came from TikWM’s public TikTok metadata snapshots between 14:17 and 14:29 UTC. Indexed follower counts are approximate. The source log gives the TikTok URL, discovery page, index entry, count lookup and time for each row. Some links or counters will change.</li>
+<li>I measured <strong>98,949 video frames at 12 samples per second</strong>, about 2 hours 17 minutes of material. I also coded 490 spaced checkpoints for cast, setting, and close framing. The new study uses pictures and post metadata. It cannot establish spoken dialogue, soundtrack choice, viewer retention, or completion. The separate <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/README.md">nine-film reference study</a> covers sound and opening timing.</li>
+</ul>
+
+<h2>Reach and audience actions</h2>
+
+<p>All figures here are medians across posts. Each post has equal weight. Rates use that post’s own views as the denominator. Ratios compare the unrounded medians.</p>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Measure</th>
+  <th style="text-align:right;">Higher likes</th>
+  <th style="text-align:right;">Lower likes</th>
+  <th>What stands out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Hours since posting</td>
+  <td style="text-align:right;">66.55</td>
+  <td style="text-align:right;">67.00</td>
+  <td>Similar timing by design</td>
+</tr>
+<tr>
+  <td>Approximate account followers</td>
+  <td style="text-align:right;">15,700</td>
+  <td style="text-align:right;">5,500</td>
+  <td>H had the larger account in 30 of 35 pairs</td>
+</tr>
+<tr>
+  <td>Views</td>
+  <td style="text-align:right;">1,012,348</td>
+  <td style="text-align:right;">4,013</td>
+  <td>Exposure differed by roughly 252×</td>
+</tr>
+<tr>
+  <td>Likes</td>
+  <td style="text-align:right;">92,609</td>
+  <td style="text-align:right;">174</td>
+  <td>The selection rule guarantees a gap here</td>
+</tr>
+<tr>
+  <td>Likes per 1,000 views</td>
+  <td style="text-align:right;">91.26</td>
+  <td style="text-align:right;">26.03</td>
+  <td>The selection rule also favors this rate</td>
+</tr>
+<tr>
+  <td>Shares per 1,000 views</td>
+  <td style="text-align:right;">3.94</td>
+  <td style="text-align:right;">0.77</td>
+  <td>H was higher in 28 of 35 pairs</td>
+</tr>
+<tr>
+  <td>Saves per 1,000 views</td>
+  <td style="text-align:right;">7.31</td>
+  <td style="text-align:right;">3.46</td>
+  <td>H was higher in 29 of 35 pairs</td>
+</tr>
+<tr>
+  <td>Comments per 1,000 views</td>
+  <td style="text-align:right;">0.45</td>
+  <td style="text-align:right;">0.61</td>
+  <td>H was higher in only 17 of 35 pairs</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>The estimated 95% paired bootstrap ranges for the differences were +0.79 to +5.16 shares and +2.09 to +9.52 saves per 1,000 views. The comment difference ranged from −0.51 to +0.22. People can respond by sharing a joke privately. A public comment prompt is only one possible payoff.</p>
+
+<h3>A useful warning from near-duplicates</h3>
+
+<p>Two 66.42-second posts show almost the same pictures at all 33 sampled times. <a href="https://www.tiktok.com/@synelite1/video/7710291075755216160">One post</a> had <strong>2,160,388 likes on 18,429,679 views</strong>. <a href="https://www.tiktok.com/@ferrero_lorenzo/video/7713851283244846356">The other</a> had <strong>12 likes on 794 views</strong>. Their approximate account audiences differed by about 169×. A second 100.42-second pair had <a href="https://www.tiktok.com/@sillystown/video/7723044088416619790">302,080 likes</a> and <a href="https://www.tiktok.com/@bestfullstories/video/7724348081499557133">375 likes</a>.</p>
+
+<p>These four posts sit outside the 70. Their average pixel differences at low resolution were 0.20% and 0.31% of full channel range. They illustrate why a weak result alone cannot diagnose a bad animation. The comparison cannot identify original authorship, audio differences or the reason one account got more reach. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/duplicate-audit.csv">Audit rows</a></p>
+
+<h2>Story, roles and recognition</h2>
+
+<p>The following percentages count posts. A premise is an unusual rule or situation in the <strong>post description before hashtags</strong>. The other story measures come from visual samples. These measures leave room for human judgment. None is a transcript score.</p>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Signal</th>
+  <th style="text-align:right;">H</th>
+  <th style="text-align:right;">L</th>
+  <th style="text-align:right;">Difference in percentage points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Specific premise in post description</td>
+  <td style="text-align:right;">26/35 · 74.3%</td>
+  <td style="text-align:right;">18/35 · 51.4%</td>
+  <td style="text-align:right;">+22.9</td>
+</tr>
+<tr>
+  <td>Numeral in description</td>
+  <td style="text-align:right;">25.7%</td>
+  <td style="text-align:right;">17.1%</td>
+  <td style="text-align:right;">+8.6</td>
+</tr>
+<tr>
+  <td>Direct address in description</td>
+  <td style="text-align:right;">28.6%</td>
+  <td style="text-align:right;">28.6%</td>
+  <td style="text-align:right;">0.0</td>
+</tr>
+<tr>
+  <td>Opening motif visible again near the end</td>
+  <td style="text-align:right;">48.6%</td>
+  <td style="text-align:right;">54.3%</td>
+  <td style="text-align:right;">−5.7</td>
+</tr>
+<tr>
+  <td>Recognizable costume or silhouette across three story sections</td>
+  <td style="text-align:right;">62.9%</td>
+  <td style="text-align:right;">60.0%</td>
+  <td style="text-align:right;">+2.9</td>
+</tr>
+<tr>
+  <td>Oversized character or creature in the scene</td>
+  <td style="text-align:right;">37.1%</td>
+  <td style="text-align:right;">28.6%</td>
+  <td style="text-align:right;">+8.6</td>
+</tr>
+<tr>
+  <td>Specific job, school, sport or social role visible</td>
+  <td style="text-align:right;">31.4%</td>
+  <td style="text-align:right;">51.4%</td>
+  <td style="text-align:right;">−20.0</td>
+</tr>
+<tr>
+  <td>Name, number or status visibly attached to a character</td>
+  <td style="text-align:right;">5.7%</td>
+  <td style="text-align:right;">22.9%</td>
+  <td style="text-align:right;">−17.1</td>
+</tr>
+<tr>
+  <td>Readable face in the opening samples</td>
+  <td style="text-align:right;">25/35 · 71.4%</td>
+  <td style="text-align:right;">22/35 · 62.9%</td>
+  <td style="text-align:right;">+8.6</td>
+</tr>
+<tr>
+  <td>Especially large face in those opening samples</td>
+  <td style="text-align:right;">7/35 · 20.0%</td>
+  <td style="text-align:right;">7/35 · 20.0%</td>
+  <td style="text-align:right;">0.0</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>The premise gap is worth testing, with two cautions. Three higher-like posts used essentially the same phone-aging description with different pictures. Excluding their three pairs narrowed the gap to <strong>71.9% vs 53.1%</strong>. Comparing only pairs within a factor of three in follower count reversed it to <strong>40.0% vs 46.7%</strong>. Do not infer a universal writing formula from the headline number.</p>
+
+<p>For this story, James earns his introduction by catching the classroom ceiling tile. Aria can recognize extra hands on the clock because keeping time is her job. Tell the viewer their names once, then let the mop and bell carry recognition. A one-time introduction and a permanent game label are different creative choices. This sample cannot isolate the effect of either.</p>
+
+<h2>Camera, cutting and color</h2>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Signal</th>
+  <th style="text-align:right;">H</th>
+  <th style="text-align:right;">L</th>
+  <th>Read it as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Runtime</td>
+  <td style="text-align:right;">124.0 s</td>
+  <td style="text-align:right;">121.3 s</td>
+  <td>Median. Only 9 H and 7 L posts were 60–90 s</td>
+</tr>
+<tr>
+  <td>Candidate hard edits per minute</td>
+  <td style="text-align:right;">34.7</td>
+  <td style="text-align:right;">38.0</td>
+  <td>24 of 35 H posts had a lower rate than their partner</td>
+</tr>
+<tr>
+  <td>Typical shot length</td>
+  <td style="text-align:right;">1.58 s</td>
+  <td style="text-align:right;">1.42 s</td>
+  <td>Median of within-post medians</td>
+</tr>
+<tr>
+  <td>Time inside shots lasting at least 3 s</td>
+  <td style="text-align:right;">17.9%</td>
+  <td style="text-align:right;">14.0%</td>
+  <td>Held shots can include action</td>
+</tr>
+<tr>
+  <td>At least one detected cut by 2.2 s</td>
+  <td style="text-align:right;">42.9%</td>
+  <td style="text-align:right;">60.0%</td>
+  <td>Percentage of posts</td>
+</tr>
+<tr>
+  <td>Non-cut samples with coherent movement</td>
+  <td style="text-align:right;">74.6%</td>
+  <td style="text-align:right;">66.9%</td>
+  <td>Apparent motion, including foreground movement</td>
+</tr>
+<tr>
+  <td>Typical coherent speed</td>
+  <td style="text-align:right;">5.26%</td>
+  <td style="text-align:right;">3.97%</td>
+  <td>Picture widths per second</td>
+</tr>
+<tr>
+  <td>Fast movement, 90th percentile</td>
+  <td style="text-align:right;">22.0%</td>
+  <td style="text-align:right;">19.7%</td>
+  <td>Picture widths per second</td>
+</tr>
+<tr>
+  <td>Dominant hue share</td>
+  <td style="text-align:right;">68.7%</td>
+  <td style="text-align:right;">60.5%</td>
+  <td>Strongest 30° band among colorful pixels</td>
+</tr>
+<tr>
+  <td>Saturation</td>
+  <td style="text-align:right;">45.6%</td>
+  <td style="text-align:right;">43.1%</td>
+  <td>Median HSV saturation on a 0–100 scale</td>
+</tr>
+<tr>
+  <td>Brightness</td>
+  <td style="text-align:right;">47.1%</td>
+  <td style="text-align:right;">51.2%</td>
+  <td>Grayscale intensity on a 0–100 scale</td>
+</tr>
+<tr>
+  <td>Opening brightness</td>
+  <td style="text-align:right;">47.1%</td>
+  <td style="text-align:right;">55.3%</td>
+  <td>First 2.2 seconds</td>
+</tr>
+<tr>
+  <td>Opening saturation</td>
+  <td style="text-align:right;">42.5%</td>
+  <td style="text-align:right;">40.7%</td>
+  <td>First 2.2 seconds</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>A moving crowd can fool a camera tracker. A burst can fool a cut detector. The bootstrap range for the cut-rate gap spanned −12.25 to +5.02 cuts per minute. The movement gap spanned −6.95 to +15.54 percentage points. Treat these as rough benchmarks. Keep the face still enough to read while the camera backs up to reveal the town. The data give no reason to force a cut every time a character moves.</p>
+
+<h2>How many people should be visible?</h2>
+
+<p>Each post contributes the same seven checkpoints. Five means five or more. The count covers visible figures and can include a principal character. It cannot reveal the number of unique extras hired or built.</p>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Composition</th>
+  <th style="text-align:right;">H · 245 observations</th>
+  <th style="text-align:right;">L · 245 observations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>No clear actor</td>
+  <td style="text-align:right;">31 · 12.7%</td>
+  <td style="text-align:right;">28 · 11.4%</td>
+</tr>
+<tr>
+  <td>One</td>
+  <td style="text-align:right;">108 · 44.1%</td>
+  <td style="text-align:right;">115 · 46.9%</td>
+</tr>
+<tr>
+  <td>Two to four</td>
+  <td style="text-align:right;">74 · 30.2%</td>
+  <td style="text-align:right;">67 · 27.3%</td>
+</tr>
+<tr>
+  <td>Five or more</td>
+  <td style="text-align:right;">32 · 13.1%</td>
+  <td style="text-align:right;">35 · 14.3%</td>
+</tr>
+<tr>
+  <td><strong>At least two</strong></td>
+  <td style="text-align:right;"><strong>106 · 43.3%</strong></td>
+  <td style="text-align:right;"><strong>102 · 41.6%</strong></td>
+</tr>
+<tr>
+  <td>Estimated close-up, any cast count</td>
+  <td style="text-align:right;">25 · 10.2%</td>
+  <td style="text-align:right;">21 · 8.6%</td>
+</tr>
+</tbody>
+</table></div>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Location</th>
+  <th style="text-align:right;">H observations</th>
+  <th style="text-align:right;">L observations</th>
+  <th style="text-align:right;">H with 2+</th>
+  <th style="text-align:right;">L with 2+</th>
+  <th style="text-align:right;">Combined with 5+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Street or square</td>
+  <td style="text-align:right;">71</td>
+  <td style="text-align:right;">82</td>
+  <td style="text-align:right;">56.3%</td>
+  <td style="text-align:right;">56.1%</td>
+  <td style="text-align:right;">20.9%</td>
+</tr>
+<tr>
+  <td>School-like setting</td>
+  <td style="text-align:right;">11</td>
+  <td style="text-align:right;">26</td>
+  <td style="text-align:right;">45.5%</td>
+  <td style="text-align:right;">50.0%</td>
+  <td style="text-align:right;">21.6%</td>
+</tr>
+<tr>
+  <td>All other settings</td>
+  <td style="text-align:right;">163</td>
+  <td style="text-align:right;">137</td>
+  <td style="text-align:right;">37.4%</td>
+  <td style="text-align:right;">31.4%</td>
+  <td style="text-align:right;">9.0%</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>Street views show multiple people about <strong>56%</strong> of the time across both groups. In school settings the estimate is <strong>49%</strong> from just 37 observations, including corridors. There is no stable bathroom-only estimate. For the new cut, keep a full class and a town crowd available, then frame two to four recognizable people for most group reactions. Save the widest crowd reveals for the street, classroom and countdown. The director’s 44% multi-person and 13% close-up targets are choices for this film. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/locations.csv">Location counts</a></p>
+
+<h2>Which gaps survive a different sample?</h2>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Subset</th>
+  <th style="text-align:right;">Pairs</th>
+  <th style="text-align:right;">H / L shares per 1,000</th>
+  <th style="text-align:right;">H / L saves per 1,000</th>
+  <th style="text-align:right;">H / L edits per minute</th>
+  <th style="text-align:right;">H / L moving samples</th>
+  <th style="text-align:right;">H / L dominant hue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>All pairs</td>
+  <td style="text-align:right;">35</td>
+  <td style="text-align:right;">3.94 / 0.77</td>
+  <td style="text-align:right;">7.31 / 3.46</td>
+  <td style="text-align:right;">34.7 / 38.0</td>
+  <td style="text-align:right;">74.6 / 66.9%</td>
+  <td style="text-align:right;">68.7 / 60.5%</td>
+</tr>
+<tr>
+  <td>Both at least 72 hours old</td>
+  <td style="text-align:right;">16</td>
+  <td style="text-align:right;">4.70 / 2.69</td>
+  <td style="text-align:right;">7.95 / 4.34</td>
+  <td style="text-align:right;">35.8 / 40.1</td>
+  <td style="text-align:right;">60.3 / 63.4%</td>
+  <td style="text-align:right;">70.3 / 64.8%</td>
+</tr>
+<tr>
+  <td>Both at least one week old</td>
+  <td style="text-align:right;">9</td>
+  <td style="text-align:right;">6.80 / 3.35</td>
+  <td style="text-align:right;">12.92 / 4.49</td>
+  <td style="text-align:right;">35.9 / 38.0</td>
+  <td style="text-align:right;">59.6 / 60.8%</td>
+  <td style="text-align:right;">66.5 / 60.5%</td>
+</tr>
+<tr>
+  <td>Accounts within 3× followers</td>
+  <td style="text-align:right;">15</td>
+  <td style="text-align:right;">1.69 / 0.62</td>
+  <td style="text-align:right;">6.79 / 3.46</td>
+  <td style="text-align:right;">35.9 / 36.1</td>
+  <td style="text-align:right;">74.6 / 75.3%</td>
+  <td style="text-align:right;">56.9 / 56.7%</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>Shares and saves remained higher in each subset. The color and cutting differences nearly vanished in the closer follower comparison. The direction of the motion difference changed in all three subsets. These groups overlap and the small subsets are noisy. The results describe a selected set of public videos at a point in time. They cannot establish what TikTok’s ranking system rewards.</p>
+
+<h2>Where the two existing Watch the Clock edits sit</h2>
+
+<p>I ran the same detector on both phone exports so their measurements are directly comparable to the reference sample. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/prior-cuts.csv">Local cut measurements</a></p>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Cut</th>
+  <th style="text-align:right;">Edits/min</th>
+  <th style="text-align:right;">Typical shot</th>
+  <th style="text-align:right;">Moving samples</th>
+  <th style="text-align:right;">Typical movement in widths/s</th>
+  <th style="text-align:right;">Opening edits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/film/README.md">Original, 69 s</a></td>
+  <td style="text-align:right;">12.2</td>
+  <td style="text-align:right;">4.33 s</td>
+  <td style="text-align:right;">74.4%</td>
+  <td style="text-align:right;">0.048</td>
+  <td style="text-align:right;">0</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/julopez-prog/Roblox-Video/blob/main/episodes/midnight/red/README.md">Red Mask, 27 s</a></td>
+  <td style="text-align:right;">33.3</td>
+  <td style="text-align:right;">1.50 s</td>
+  <td style="text-align:right;">89.6%</td>
+  <td style="text-align:right;">0.131</td>
+  <td style="text-align:right;">2</td>
+</tr>
+<tr>
+  <td>Higher-like median</td>
+  <td style="text-align:right;">34.7</td>
+  <td style="text-align:right;">1.58 s</td>
+  <td style="text-align:right;">74.6%</td>
+  <td style="text-align:right;">0.053</td>
+  <td style="text-align:right;">0</td>
+</tr>
+<tr>
+  <td>Lower-like median</td>
+  <td style="text-align:right;">38.0</td>
+  <td style="text-align:right;">1.42 s</td>
+  <td style="text-align:right;">66.9%</td>
+  <td style="text-align:right;">0.040</td>
+  <td style="text-align:right;">1</td>
+</tr>
+</tbody>
+</table></div>
+
+<p>The Red Mask edit was already close to the higher-like group in cuts per minute, but its typical apparent motion was about <strong>2.5× faster</strong>. That gives a concrete reason to use the 69-second cut as the baseline for the requested 1.5× action speed. Preserve Red Mask’s quick decisions while letting the audience follow the camera from Eric to the clock. A local turn speed doesn't translate directly to whole-frame optical flow. Measure that separately after the new cut.</p>
+
+<h2>What to test in the 75-second film</h2>
+
+<ol>
+<li><strong>Recognition.</strong> Cover the names on a phone-sized frame. The crooked glasses, striped rocket, bell and mop should still identify the four neighbors. Restore one short label at each introduction.</li>
+<li><strong>Participation.</strong> Your shoe, your wave and your grip on a mop give the viewer three actions. The final vote changes the town rule that caused the disaster.</li>
+<li><strong>Pacing.</strong> Test the “two hands” question at speaking speed. If the answer and the first limb overlap, move the start of the question earlier. Keep the limb at 33.00 seconds.</li>
+<li><strong>Shareable payoff.</strong> Ask a fresh viewer what Eric said and who took the second hit. A viewer who answers both can retell the joke. If they only remember the explosion, hold the first warning longer.</li>
+<li><strong>Fair comparison.</strong> For a future release, record impressions, initial retention, completion, rewatches, shares and saves at the same age on the same account. This study has no access to those private retention measures.</li>
+</ol>
+</section><section id="sources"><h1>The 70 original posts</h1>
+<p>Open a handle to see its TikTok. Pair numbers link two posts of similar age. “2+” counts pictures with at least two visible figures. Shares are per 1,000 views. Counts reflect the December 31 snapshot.</p>
+<div class="controls"><input aria-label="Search sources" id="query" type="search" placeholder="Find account or subject"><select aria-label="Like band" id="band"><option value="">Both groups</option><option value="H">Higher likes</option><option value="L">Lower likes</option></select><strong id="count" aria-live="polite">70 posts</strong></div>
+<div class="scroller"><table><thead><tr><th>Pair</th><th>Likes band</th><th>TikTok</th><th>Subject</th><th>Likes</th><th>Views</th><th>Sec</th><th>Cuts/min</th><th>2+</th><th>Shares/1k</th><th>Index</th></tr></thead><tbody><tr data-g="H"><td>01</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@in.this.town9085/video/7725090545294626068" target="_blank" rel="noreferrer">@in.this.town9085</a></td><td>town wall</td><td>10,437</td><td>131,756</td><td>162.0</td><td>22.2</td><td>57%</td><td>4.36</td><td><a href="https://ttanon.com/@in.this.town9085/video/7725090545294626068" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>01</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@mr.repost.hq/video/7725088808370244895" target="_blank" rel="noreferrer">@mr.repost.hq</a></td><td>giant at window</td><td>759</td><td>85,899</td><td>100.0</td><td>40.8</td><td>100%</td><td>0.27</td><td><a href="https://ttanon.com/@mr.repost.hq/video/7725088808370244895" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>02</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@bonk_films3/video/7725087746733264141" target="_blank" rel="noreferrer">@bonk_films3</a></td><td>sun moon</td><td>54,582</td><td>1,068,404</td><td>144.7</td><td>37.3</td><td>29%</td><td>0.92</td><td><a href="https://ttanon.com/@bonk_films3/video/7725087746733264141" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>02</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@ssgamertop_1/video/7725071166917905685" target="_blank" rel="noreferrer">@ssgamertop_1</a></td><td>lowering hero</td><td>174</td><td>3,363</td><td>151.9</td><td>38.3</td><td>43%</td><td>2.08</td><td><a href="https://ttanon.com/@ssgamertop_1/video/7725071166917905685" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>03</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@jonifun4/video/7725027736821042463" target="_blank" rel="noreferrer">@jonifun4</a></td><td>island giant</td><td>43,333</td><td>554,083</td><td>123.3</td><td>20.9</td><td>43%</td><td>1.00</td><td><a href="https://ttanon.com/@jonifun4/video/7725027736821042463" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>03</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@siroad3/video/7725029947651181838" target="_blank" rel="noreferrer">@siroad3</a></td><td>red monster</td><td>34</td><td>1,306</td><td>135.3</td><td>27.5</td><td>0%</td><td>0.77</td><td><a href="https://ttanon.com/@siroad3/video/7725029947651181838" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>04</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@asd21673/video/7725009762479328542" target="_blank" rel="noreferrer">@asd21673</a></td><td>winter contract</td><td>162,935</td><td>1,355,792</td><td>128.8</td><td>41.4</td><td>43%</td><td>1.82</td><td><a href="https://ttanon.com/@asd21673/video/7725009762479328542" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>04</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@qwerrm272/video/7724993120332516639" target="_blank" rel="noreferrer">@qwerrm272</a></td><td>football</td><td>16</td><td>407</td><td>98.3</td><td>32.3</td><td>86%</td><td>0.00</td><td><a href="https://ttanon.com/@qwerrm272/video/7724993120332516639" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>05</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@catoletjy/video/7724969784525294879" target="_blank" rel="noreferrer">@catoletjy</a></td><td>copying crowd</td><td>23,001</td><td>496,326</td><td>131.6</td><td>22.8</td><td>86%</td><td>0.89</td><td><a href="https://ttanon.com/@catoletjy/video/7724969784525294879" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>05</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@lolbytes65/video/7724965090998488342" target="_blank" rel="noreferrer">@lolbytes65</a></td><td>wish cost</td><td>3</td><td>201</td><td>39.9</td><td>36.1</td><td>29%</td><td>0.00</td><td><a href="https://ttanon.com/@lolbytes65/video/7724965090998488342" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>06</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@this.town.rules/video/7724964376851123469" target="_blank" rel="noreferrer">@this.town.rules</a></td><td>birthday fire</td><td>98,737</td><td>581,840</td><td>143.7</td><td>35.9</td><td>14%</td><td>6.63</td><td><a href="https://ttanon.com/@this.town.rules/video/7724964376851123469" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>06</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@mitha_malik55/video/7724961259338124558" target="_blank" rel="noreferrer">@mitha_malik55</a></td><td>birthday clock</td><td>15</td><td>428</td><td>140.2</td><td>46.2</td><td>0%</td><td>0.00</td><td><a href="https://ttanon.com/@mitha_malik55/video/7724961259338124558" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>07</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@sillystown/video/7724906071998860557" target="_blank" rel="noreferrer">@sillystown</a></td><td>school bus</td><td>63,142</td><td>299,897</td><td>124.0</td><td>27.6</td><td>43%</td><td>23.19</td><td><a href="https://ttanon.com/@sillystown/video/7724906071998860557" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>07</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@xcx00oo/video/7724933550461553950" target="_blank" rel="noreferrer">@xcx00oo</a></td><td>name school</td><td>387</td><td>24,917</td><td>131.3</td><td>51.2</td><td>71%</td><td>0.24</td><td><a href="https://ttanon.com/@xcx00oo/video/7724933550461553950" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>08</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@teleostart/video/7724855375584922919" target="_blank" rel="noreferrer">@teleostart</a></td><td>bench flowers</td><td>28,598</td><td>105,509</td><td>157.0</td><td>22.2</td><td>100%</td><td>21.49</td><td><a href="https://ttanon.com/@teleostart/video/7724855375584922919" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>08</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@bigsaint_blox/video/7724905320174079246" target="_blank" rel="noreferrer">@bigsaint_blox</a></td><td>battery street</td><td>241</td><td>5,684</td><td>70.5</td><td>35.7</td><td>71%</td><td>1.06</td><td><a href="https://ttanon.com/@bigsaint_blox/video/7724905320174079246" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>09</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@mezziamsc/video/7724823514762546465" target="_blank" rel="noreferrer">@mezziamsc</a></td><td>dance city</td><td>174,407</td><td>1,316,470</td><td>55.0</td><td>78.5</td><td>43%</td><td>10.18</td><td><a href="https://ttanon.com/@mezziamsc/video/7724823514762546465" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>09</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@eyekonic_kjay/video/7724934999346105639" target="_blank" rel="noreferrer">@eyekonic_kjay</a></td><td>deep sea door</td><td>51</td><td>678</td><td>111.4</td><td>32.3</td><td>14%</td><td>1.47</td><td><a href="https://ttanon.com/@eyekonic_kjay/video/7724934999346105639" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>10</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@calfromtown/video/7724796992450268430" target="_blank" rel="noreferrer">@calfromtown</a></td><td>painted face</td><td>216,481</td><td>2,333,169</td><td>64.0</td><td>33.8</td><td>29%</td><td>2.55</td><td><a href="https://ttanon.com/@calfromtown/video/7724796992450268430" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>10</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@saierrarhiafamily/video/7724940937318649119" target="_blank" rel="noreferrer">@saierrarhiafamily</a></td><td>reward class</td><td>87</td><td>34,850</td><td>131.1</td><td>49.0</td><td>71%</td><td>0.11</td><td><a href="https://ttanon.com/@saierrarhiafamily/video/7724940937318649119" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>11</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@fakezroblox/video/7724735524841213223" target="_blank" rel="noreferrer">@fakezroblox</a></td><td>lava sofa</td><td>79,697</td><td>642,143</td><td>142.7</td><td>37.0</td><td>14%</td><td>25.44</td><td><a href="https://ttanon.com/@fakezroblox/video/7724735524841213223" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>11</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@loopsequence/video/7724819380936215839" target="_blank" rel="noreferrer">@loopsequence</a></td><td>grocery</td><td>466</td><td>18,840</td><td>56.1</td><td>11.8</td><td>29%</td><td>15.50</td><td><a href="https://ttanon.com/@loopsequence/video/7724819380936215839" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>12</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@oddlywild2/video/7724536865545571606" target="_blank" rel="noreferrer">@oddlywild2</a></td><td>gold tears</td><td>42,260</td><td>637,015</td><td>120.7</td><td>30.8</td><td>29%</td><td>2.64</td><td><a href="https://ttanon.com/@oddlywild2/video/7724536865545571606" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>12</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@inthistownrobloxstorys25/video/7724857896072138023" target="_blank" rel="noreferrer">@inthistownrobloxstorys25</a></td><td>yellow stalker</td><td>31</td><td>1,156</td><td>142.2</td><td>64.6</td><td>43%</td><td>0.00</td><td><a href="https://ttanon.com/@inthistownrobloxstorys25/video/7724857896072138023" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>13</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@user6869163241217/video/7724709622715534622" target="_blank" rel="noreferrer">@user6869163241217</a></td><td>monster town</td><td>195,820</td><td>2,706,298</td><td>144.7</td><td>43.1</td><td>57%</td><td>2.23</td><td><a href="https://ttanon.com/@user6869163241217/video/7724709622715534622" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>13</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@onbrandtales/video/7724852740102376735" target="_blank" rel="noreferrer">@onbrandtales</a></td><td>city chad</td><td>23</td><td>1,597</td><td>123.8</td><td>55.7</td><td>43%</td><td>1.25</td><td><a href="https://ttanon.com/@onbrandtales/video/7724852740102376735" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>14</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@fbopdep/video/7724707855370063143" target="_blank" rel="noreferrer">@fbopdep</a></td><td>initial crush</td><td>188,231</td><td>2,777,443</td><td>99.3</td><td>21.1</td><td>86%</td><td>1.46</td><td><a href="https://ttanon.com/@fbopdep/video/7724707855370063143" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>14</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@kay2green/video/7724856951607201054" target="_blank" rel="noreferrer">@kay2green</a></td><td>smile rule</td><td>7</td><td>387</td><td>63.2</td><td>26.6</td><td>57%</td><td>0.00</td><td><a href="https://ttanon.com/@kay2green/video/7724856951607201054" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>15</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@sanakhan153624/video/7724643096654302497" target="_blank" rel="noreferrer">@sanakhan153624</a></td><td>sea clock</td><td>30,999</td><td>931,018</td><td>122.2</td><td>18.7</td><td>57%</td><td>0.27</td><td><a href="https://ttanon.com/@sanakhan153624/video/7724643096654302497" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>15</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@aliraza656651/video/7724638444634246413" target="_blank" rel="noreferrer">@aliraza656651</a></td><td>chef missing</td><td>230</td><td>17,324</td><td>140.2</td><td>52.7</td><td>43%</td><td>0.23</td><td><a href="https://ttanon.com/@aliraza656651/video/7724638444634246413" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>16</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@uzma_types01/video/7724618920203783455" target="_blank" rel="noreferrer">@uzma_types01</a></td><td>giant visitor</td><td>40,681</td><td>551,582</td><td>104.3</td><td>10.9</td><td>29%</td><td>1.51</td><td><a href="https://ttanon.com/@uzma_types01/video/7724618920203783455" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>16</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@saira__khalid_57449/video/7724616225560562974" target="_blank" rel="noreferrer">@saira__khalid_57449</a></td><td>named pairs</td><td>195</td><td>9,643</td><td>162.3</td><td>18.9</td><td>86%</td><td>0.62</td><td><a href="https://ttanon.com/@saira__khalid_57449/video/7724616225560562974" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>17</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@snoodlecrew/video/7724587524684827924" target="_blank" rel="noreferrer">@snoodlecrew</a></td><td>rich poor wall</td><td>511,226</td><td>4,113,961</td><td>170.2</td><td>19.4</td><td>57%</td><td>4.58</td><td><a href="https://ttanon.com/@snoodlecrew/video/7724587524684827924" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>17</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@bestfullstories/video/7724567865008983310" target="_blank" rel="noreferrer">@bestfullstories</a></td><td>mirror age</td><td>448</td><td>9,260</td><td>191.0</td><td>31.1</td><td>57%</td><td>4.21</td><td><a href="https://ttanon.com/@bestfullstories/video/7724567865008983310" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>18</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@moovzy_fx/video/7724443867847626017" target="_blank" rel="noreferrer">@moovzy_fx</a></td><td>giant love</td><td>487,513</td><td>2,318,567</td><td>60.0</td><td>46.0</td><td>86%</td><td>18.26</td><td><a href="https://ttanon.com/@moovzy_fx/video/7724443867847626017" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>18</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@aistorytimer4/video/7724436427546643745" target="_blank" rel="noreferrer">@aistorytimer4</a></td><td>red strings</td><td>180</td><td>4,918</td><td>121.3</td><td>38.6</td><td>29%</td><td>9.35</td><td><a href="https://ttanon.com/@aistorytimer4/video/7724436427546643745" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>19</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@sortuverz/video/7724431567711587615" target="_blank" rel="noreferrer">@sortuverz</a></td><td>birthday door</td><td>172,275</td><td>1,316,747</td><td>152.8</td><td>56.1</td><td>0%</td><td>4.92</td><td><a href="https://ttanon.com/@sortuverz/video/7724431567711587615" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>19</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@bi.hunh.nga/video/7724433959689538849" target="_blank" rel="noreferrer">@bi.hunh.nga</a></td><td>giant river</td><td>570</td><td>14,456</td><td>128.8</td><td>18.6</td><td>14%</td><td>10.79</td><td><a href="https://ttanon.com/@bi.hunh.nga/video/7724433959689538849" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>20</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@tiktowli38q/video/7724291448710958349" target="_blank" rel="noreferrer">@tiktowli38q</a></td><td>giant figure</td><td>114,694</td><td>1,513,556</td><td>94.2</td><td>35.7</td><td>14%</td><td>2.41</td><td><a href="https://ttanon.com/@tiktowli38q/video/7724291448710958349" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>20</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@ploricofficial/video/7724106323951897889" target="_blank" rel="noreferrer">@ploricofficial</a></td><td>sound challenge</td><td>29</td><td>1,491</td><td>64.8</td><td>46.3</td><td>29%</td><td>4.02</td><td><a href="https://ttanon.com/@ploricofficial/video/7724106323951897889" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>21</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@qwerrr995/video/7723859898529877279" target="_blank" rel="noreferrer">@qwerrr995</a></td><td>royal arena</td><td>89,704</td><td>750,641</td><td>146.2</td><td>32.0</td><td>43%</td><td>2.12</td><td><a href="https://ttanon.com/@qwerrr995/video/7723859898529877279" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>21</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@t____b5037/video/7723887320855874830" target="_blank" rel="noreferrer">@t____b5037</a></td><td>sleeping death</td><td>24</td><td>552</td><td>117.9</td><td>44.3</td><td>29%</td><td>0.00</td><td><a href="https://ttanon.com/@t____b5037/video/7723887320855874830" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>22</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@toby.rblxx/video/7723659242988686622" target="_blank" rel="noreferrer">@toby.rblxx</a></td><td>proposal door</td><td>60,885</td><td>667,140</td><td>74.9</td><td>42.4</td><td>29%</td><td>0.94</td><td><a href="https://ttanon.com/@toby.rblxx/video/7723659242988686622" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>22</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@movie7690m/video/7723915213132549415" target="_blank" rel="noreferrer">@movie7690m</a></td><td>marriage mailbox</td><td>778</td><td>57,174</td><td>110.1</td><td>32.2</td><td>0%</td><td>0.38</td><td><a href="https://ttanon.com/@movie7690m/video/7723915213132549415" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>23</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@blockystoryen/video/7723339530501213479" target="_blank" rel="noreferrer">@blockystoryen</a></td><td>giant baby</td><td>162,326</td><td>2,305,015</td><td>226.7</td><td>26.2</td><td>71%</td><td>2.82</td><td><a href="https://ttanon.com/@blockystoryen/video/7723339530501213479" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>23</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@eli.animationss/video/7723424779478273319" target="_blank" rel="noreferrer">@eli.animationss</a></td><td>blue star exercise</td><td>41</td><td>772</td><td>159.0</td><td>27.5</td><td>29%</td><td>5.18</td><td><a href="https://ttanon.com/@eli.animationss/video/7723424779478273319" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>24</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@larp.central68/video/7723274326186806561" target="_blank" rel="noreferrer">@larp.central68</a></td><td>magic school</td><td>123,963</td><td>1,067,353</td><td>179.8</td><td>34.7</td><td>57%</td><td>2.59</td><td><a href="https://ttanon.com/@larp.central68/video/7723274326186806561" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>24</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@k9118660wl1/video/7723179896972889358" target="_blank" rel="noreferrer">@k9118660wl1</a></td><td>rabbit giant</td><td>421</td><td>59,843</td><td>145.4</td><td>52.8</td><td>57%</td><td>0.25</td><td><a href="https://ttanon.com/@k9118660wl1/video/7723179896972889358" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>25</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@vexoverse_/video/7722959407650278695" target="_blank" rel="noreferrer">@vexoverse_</a></td><td>giant impersonation</td><td>398,477</td><td>4,770,356</td><td>143.0</td><td>44.1</td><td>71%</td><td>5.45</td><td><a href="https://ttanon.com/@vexoverse_/video/7722959407650278695" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>25</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@melvin.yeboah1/video/7723076035620719878" target="_blank" rel="noreferrer">@melvin.yeboah1</a></td><td>forbidden name</td><td>100</td><td>1,951</td><td>60.8</td><td>23.7</td><td>57%</td><td>0.00</td><td><a href="https://ttanon.com/@melvin.yeboah1/video/7723076035620719878" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>26</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@spoon.drop.roblox/video/7722953661969747239" target="_blank" rel="noreferrer">@spoon.drop.roblox</a></td><td>anime hero</td><td>92,609</td><td>512,782</td><td>80.8</td><td>44.6</td><td>43%</td><td>14.48</td><td><a href="https://ttanon.com/@spoon.drop.roblox/video/7722953661969747239" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>26</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@davincitheartist/video/7723033690212764961" target="_blank" rel="noreferrer">@davincitheartist</a></td><td>homework monster</td><td>30</td><td>886</td><td>50.0</td><td>68.4</td><td>0%</td><td>5.64</td><td><a href="https://ttanon.com/@davincitheartist/video/7723033690212764961" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>27</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@jaq_roblox/video/7722706123865836830" target="_blank" rel="noreferrer">@jaq_roblox</a></td><td>cone rail</td><td>17,039</td><td>238,025</td><td>135.3</td><td>35.9</td><td>57%</td><td>13.78</td><td><a href="https://ttanon.com/@jaq_roblox/video/7722706123865836830" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>27</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@theepisod/video/7722751730034740494" target="_blank" rel="noreferrer">@theepisod</a></td><td>dancing basketball</td><td>248</td><td>2,620</td><td>175.1</td><td>63.4</td><td>43%</td><td>9.92</td><td><a href="https://ttanon.com/@theepisod/video/7722751730034740494" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>28</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@oneblox66/video/7722658174393765133" target="_blank" rel="noreferrer">@oneblox66</a></td><td>mouth city</td><td>10,765</td><td>221,602</td><td>78.5</td><td>39.0</td><td>43%</td><td>1.69</td><td><a href="https://ttanon.com/@oneblox66/video/7722658174393765133" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>28</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@cryz421/video/7722871223528492327" target="_blank" rel="noreferrer">@cryz421</a></td><td>giant mayor</td><td>358</td><td>18,209</td><td>75.2</td><td>49.5</td><td>14%</td><td>7.47</td><td><a href="https://ttanon.com/@cryz421/video/7722871223528492327" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>29</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@synelite1/video/7722447153435544871" target="_blank" rel="noreferrer">@synelite1</a></td><td>red jersey court</td><td>84,346</td><td>1,012,348</td><td>61.8</td><td>50.5</td><td>86%</td><td>6.80</td><td><a href="https://ttanon.com/@synelite1/video/7722447153435544871" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>29</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@funnyclipz73/video/7722377335512648974" target="_blank" rel="noreferrer">@funnyclipz73</a></td><td>empress birthday</td><td>686</td><td>30,086</td><td>117.7</td><td>25.5</td><td>71%</td><td>2.03</td><td><a href="https://ttanon.com/@funnyclipz73/video/7722377335512648974" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>30</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@jedjxhdhdh/video/7722059208543210791" target="_blank" rel="noreferrer">@jedjxhdhdh</a></td><td>icy run</td><td>22,662</td><td>377,255</td><td>123.7</td><td>23.8</td><td>0%</td><td>0.39</td><td><a href="https://ttanon.com/@jedjxhdhdh/video/7722059208543210791" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>30</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@kohnoorjee/video/7720933646902856991" target="_blank" rel="noreferrer">@kohnoorjee</a></td><td>night monster</td><td>304</td><td>11,295</td><td>168.8</td><td>38.0</td><td>29%</td><td>0.44</td><td><a href="https://ttanon.com/@kohnoorjee/video/7720933646902856991" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>31</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@bloxbrooo/video/7721062023760481558" target="_blank" rel="noreferrer">@bloxbrooo</a></td><td>street button</td><td>133,624</td><td>1,112,220</td><td>77.0</td><td>19.5</td><td>0%</td><td>3.94</td><td><a href="https://ttanon.com/@bloxbrooo/video/7721062023760481558" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>31</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@hdhsm32g/video/7720130039601286422" target="_blank" rel="noreferrer">@hdhsm32g</a></td><td>bedtime sweetheart</td><td>420</td><td>23,262</td><td>62.3</td><td>52.9</td><td>43%</td><td>3.35</td><td><a href="https://ttanon.com/@hdhsm32g/video/7720130039601286422" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>32</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@neyroblox23/video/7718150588244020511" target="_blank" rel="noreferrer">@neyroblox23</a></td><td>dance monsters</td><td>51,261</td><td>810,860</td><td>66.9</td><td>37.7</td><td>43%</td><td>17.50</td><td><a href="https://ttanon.com/@neyroblox23/video/7718150588244020511" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>32</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@grain0492/video/7717282727594052894" target="_blank" rel="noreferrer">@grain0492</a></td><td>giant elder</td><td>254</td><td>12,181</td><td>122.0</td><td>1.5</td><td>86%</td><td>0.00</td><td><a href="https://ttanon.com/@grain0492/video/7717282727594052894" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>33</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@talesbyyoshi/video/7713798852301557023" target="_blank" rel="noreferrer">@talesbyyoshi</a></td><td>one eyed monster</td><td>2,230,545</td><td>14,696,752</td><td>70.7</td><td>38.2</td><td>29%</td><td>74.30</td><td><a href="https://ttanon.com/@talesbyyoshi/video/7713798852301557023" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>33</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@udingang12/video/7717086224497806622" target="_blank" rel="noreferrer">@udingang12</a></td><td>giant belly</td><td>135</td><td>3,206</td><td>61.5</td><td>29.3</td><td>0%</td><td>6.24</td><td><a href="https://ttanon.com/@udingang12/video/7717086224497806622" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>34</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@goopie.yt/video/7712659986970660129" target="_blank" rel="noreferrer">@goopie.yt</a></td><td>giant hall hatch</td><td>516,854</td><td>3,228,693</td><td>124.7</td><td>27.0</td><td>14%</td><td>9.46</td><td><a href="https://ttanon.com/@goopie.yt/video/7712659986970660129" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>34</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@noah.tales.yt/video/7712487935072931105" target="_blank" rel="noreferrer">@noah.tales.yt</a></td><td>neighbor race</td><td>89</td><td>2,732</td><td>99.7</td><td>42.1</td><td>14%</td><td>0.37</td><td><a href="https://ttanon.com/@noah.tales.yt/video/7712487935072931105" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="H"><td>35</td><td><span class="H">Higher</span></td><td><a href="https://www.tiktok.com/@elii.rbl/video/7710713959904464142" target="_blank" rel="noreferrer">@elii.rbl</a></td><td>school follower</td><td>135,373</td><td>1,218,344</td><td>242.7</td><td>31.4</td><td>14%</td><td>5.52</td><td><a href="https://ttanon.com/@elii.rbl/video/7710713959904464142" target="_blank" rel="noreferrer">Index</a></td></tr><tr data-g="L"><td>35</td><td><span class="L">Lower</span></td><td><a href="https://www.tiktok.com/@my.town.storys44/video/7712238819784920359" target="_blank" rel="noreferrer">@my.town.storys44</a></td><td>basketball champion</td><td>100</td><td>4,013</td><td>139.0</td><td>25.9</td><td>71%</td><td>6.23</td><td><a href="https://ttanon.com/@my.town.storys44/video/7712238819784920359" target="_blank" rel="noreferrer">Index</a></td></tr></tbody></table></div></section><section id="methods"><h1>How to check the 70-post study</h1>
+
+<p><a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/README.md">Read the results</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/posts.csv">Original post links</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/checkpoints.csv">Raw visual checkpoints</a> · <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/cuts.csv">Edit times</a></p>
+
+<h2>Discovery and screening</h2>
+
+<p>This is a purposive sample of Roblox-style, English-language “In This Town” stories. Discovery used related public TTAnon search pages for the format. The discovery column links the exact page for each selected post. TikTok IDs were deduplicated. TikWM supplied the snapshot of post-level counters. The public index supplied approximate followers and video labels. Both services can cache information. The snapshot field records the time of lookup. It cannot guarantee an identical refresh time across the services. The study does not assume each story was created in Roblox Studio.</p>
+
+<ol>
+<li>Of 152 unique IDs, three did not yield usable metadata and two had moved into the gap between the requested bands. The <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/screen.csv">screening table</a> covers the 147 posts with a visual review.</li>
+<li>I reviewed opening and distributed frame strips and screened out 24 posts. These included other story formats, promotions, montages, a language mismatch and six likely repeats. A code such as “repeat16” refers to the 16th data row of the screening table. This is a visual screen. It cannot catch every derivative edit.</li>
+<li>An additional 27 were younger than 24 hours and two lacked a follower estimate. The remaining 51 H and 43 L videos were eligible. H means 10,000 likes or more. L means 1 to 999. Neither band has an upper or lower view requirement.</li>
+<li>Each possible H and L pair from distinct accounts has cost <code>abs(log(H_age_hours / L_age_hours))</code>. The program minimizes total cost over 35 pairs. Any one handle can appear only once and at least one H post has at least one million likes. No content, shares, motion, duration or color variable enters the cost. The pair numbers are sorted by age of the H post. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/match.py">Run the optimizer</a></li>
+<li>The selected posts were published between November 21 and December 30, 2026 UTC. The metadata checks were on December 31 UTC. The window reflected available indexed posts, including young ones. The sample is neither random nor a complete list of TikTok animations.</li>
+</ol>
+
+<p>No private creator analytics were available. The study does not distribute videos, music, thumbnails, signed media URLs or account credentials. Go to the public TikTok link for the source. The two pairs in the <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/duplicate-audit.csv">duplicate audit</a> are separate examples outside the final 70. For each example, 33 matching-time frames from the two review strips were resized to 16 × 24 with area interpolation. The mean absolute difference across samples, pixels and channels was divided by 255.</p>
+
+<h2>Visual measurements</h2>
+
+<p>The measurement code uses the visual stream only. Every selected post was sampled end to end, with 98,949 total frames. FFmpeg sampled 12 frames per second and resized to 108 × 192 BGR pixels. A stream with fewer than 240 frames or a duration mismatch larger than the greater of 2.5 seconds or 3.5% failed the check.</p>
+
+<div class="scroller"><table>
+<thead>
+<tr>
+  <th>Field or file</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>seconds</code>, <code>frames</code></td>
+  <td>Number of decoded frames divided by 12, and decoded frame count. The source fps and resolution labels are separate metadata fields.</td>
+</tr>
+<tr>
+  <td><code>cuts</code>, <code>cpm</code>, <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/cuts.csv">edit list</a></td>
+  <td>Abrupt frame differences above 0.113 of full scale, above 1.6× the local nine-sample median and supported by histogram change or lost tracking. Use the strongest nearby candidate inside four sample intervals. CPM equals 60 × cuts / seconds.</td>
+</tr>
+<tr>
+  <td><code>median_hold</code>, <code>hold3_pct</code></td>
+  <td>Compute lengths between detected boundaries including 0 and end. Report median duration and percentage of runtime inside shots lasting at least three seconds.</td>
+</tr>
+<tr>
+  <td><code>hook_cuts</code>, <code>early_cut</code></td>
+  <td>Count and any detection by 2.2 seconds. Flash frames, fast camera swings and bright fireworks can trigger false detections. Dissolves can be missed.</td>
+</tr>
+<tr>
+  <td><code>motion50</code>, <code>motion90</code></td>
+  <td>Exclude frame zero and detected cuts. Track up to 75 high-contrast corners on the upper center crop with Lucas–Kanade flow. Estimate a robust partial affine transform. Use the median displacement of five points divided by picture width and multiplied by 12. Take the median and 90th percentile across time.</td>
+</tr>
+<tr>
+  <td><code>moved_pct</code>, <code>residual50</code></td>
+  <td>Share of non-cut samples exceeding 0.025 picture widths per second and median residual tracking speed. A poor fit or textureless frame contributes zero. Foreground motion, captions, crops and zooms can change these measures.</td>
+</tr>
+<tr>
+  <td><code>saturation</code>, <code>luma</code>, <code>hook_sat</code>, <code>hook_luma</code></td>
+  <td>Median of per-frame mean HSV saturation and OpenCV grayscale intensity, each divided by 255. Opening values use the first 27 samples at 12 Hz. The report and comparison export multiply these fractions by 100.</td>
+</tr>
+<tr>
+  <td><code>dominant_hue_pct</code></td>
+  <td>At each of seven checkpoints, take the share of colorful pixels in the most populated rolling 30° hue window. HSV S must be at least 80 and V at least 50 on 0–255 scales. Use the median across samples. This includes scenery, costumes and text. A blue sky alone can dominate.</td>
+</tr>
+<tr>
+  <td><code>height_label</code>, <code>fps_label</code>, <code>label_720plus</code></td>
+  <td>Index resolution and rate labels and whether the numerical resolution tag was at least 720. They do not measure sharpness.</td>
+</tr>
+</tbody>
+</table></div>
+
+<h2>Coding guide</h2>
+
+<p>One reviewer coded the strips. A follow-up pass shuffled the chosen 70 and left likes off the review grids. Prior exposure to the examples makes full blinding impossible. No second-rater agreement was measured. Ambiguous visual roles, small faces and animated icons are sources of error.</p>
+
+<ul>
+<li><strong>Frame selection.</strong> For each video the review strip contains 12 opening samples at 0.25-second intervals from 0 to 2.75 seconds, then 21 pictures evenly distributed over available whole seconds. Use the integer floor of the requested proportion times the last available whole-second index. The seven checkpoint fractions were 10%, 25%, 40%, 55%, 70%, 85% and 95%. The exact second is in <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/checkpoints.csv">checkpoints.csv</a>. The end sample can precede the last frame.</li>
+<li><strong>Opening faces.</strong> Inspect 0, 1 and 2 seconds. Code 0 for no clearly readable face, 1 for readable, 2 for especially large and readable. An expressive face icon can qualify. <code>readable_face</code> combines 1 and 2. <code>close_hook</code> uses 2 only. This samples the opening and cannot guarantee the exact first appearance.</li>
+<li><strong>Framing.</strong> At each of the seven checkpoints, count recognizable figures including the cast and visible crowd. Skip non-actor decorations. Counts are capped at 5. <code>group_pct</code> uses at least two, <code>crowd_pct</code> at least five, and <code>extra_visible</code> averages max(count − 1, 0). The latter is a lower bound for additional people in the sampled views, not a count of unique side roles. A close-up is an estimated head, face or mask at roughly 30% or more of picture height. This is a visual estimate, unlike the projected model measurements used for Studio exports.</li>
+<li><strong>Places.</strong> Each checkpoint gets one setting. S means street, square or public outdoor circulation. K means classroom, school corridor or comparable school setting. O includes homes, interiors, sky, space, sports and ambiguous locations. Location summaries pool frames, so a long school sequence can contribute several observations.</li>
+<li><strong>Story signals.</strong> The subject is a short working label. <code>recurring_hook</code> means a distinctive opening object, setting or visual motif appears again around 85–95%. It does not establish a plot reversal. <code>signature</code> requires a recognizable character design across three sets of samples (start / 10 / 25, then 40 / 55 / 70, then 85 / 95 / end). <code>giant</code> indicates a visibly oversized character or creature relative to surroundings in the nine pictures.</li>
+<li><strong>Roles.</strong> <code>role</code> is one salient occupation, team, school, patient or similar role suggested by costume, prop or setting. None means uncertain or no clear role in the reviewed views. <code>id_marker</code> records a visible name, player number or status applied to a character, including shirt prints and floating counters. Brief introductions between sampled pictures can be missed.</li>
+<li><strong>Description.</strong> Only text before the first hashtag is used. <code>caption_premise</code> marks a specific rule or unusual situation. <code>caption_numeral</code> checks for a digit. <code>caption_you</code> checks the standalone words you, your, yours or yourself. Words count English letter strings with optional apostrophes or digit runs. Repeated, copied and run-together descriptions weaken these proxies. A description can be unrelated to the plot. There was no transcription of spoken dialogue.</li>
+</ul>
+
+<h2>Reproduce the results</h2>
+
+<p>Run from this folder with Python 3.12. The study used NumPy 2.5.5, SciPy 1.18.1, OpenCV 5.1.0 and FFmpeg 8.1.2. Only NumPy is needed for the tables. The matching audit also uses SciPy. The visual pass needs OpenCV and FFmpeg. The first two commands below work offline using the included data.</p>
+
+<p>```sh
+python compare.py
+python match.py
+python visual.py authorized-local-file.mp4 sample 75 review
+```</p>
+
+<p>The optional last command takes a local input, an output stem, expected duration in seconds and a private output folder. It regenerates detector data and a review strip for that input. Manual observations in the CSV are the record of the visual review. Automatic metrics cannot reproduce those judgments.</p>
+
+<ul>
+<li><a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/compare.py">Comparison code</a> verifies the two groups, account uniqueness, 490 checkpoints, durations, cut lists and action rates. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/comparison.csv">Comparison results</a> include measurements for all pairs and four overlapping subsets. <a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/locations.csv">Location summary</a> uses 5 as the top count category.</li>
+<li>Per-view rates equal 1,000 × the action count / that post’s views. Each rate is calculated before taking the group median. Binary measures use percentages of posts. Composition rates give every post seven observations and equal weight. H minus L gives the difference in the displayed units. Percentage differences use percentage points.</li>
+<li>The paired bootstrap draws whole pairs with replacement 5,000 times per subset using NumPy seed 20261231. It recomputes both group summaries on each draw and reports the 2.5th and 97.5th percentiles of their difference. H_greater and ties count pairwise outcomes. These intervals describe resampling uncertainty inside this sample. They exclude indexing error, bias from selecting on likes, coding uncertainty and creator effects. No multiple-test correction was applied.</li>
+<li>Subsets require both posts to be 72 hours old, both to be a week old, or the larger account to have at most 3× the indexed followers of the smaller. The separate text check removes pairs 4, 20 and 21 because of repeated phone-aging copy. The sensitivity checks are exploratory.</li>
+</ul>
+</section></main><script>
+const byId = id=>document.getElementById(id);
+byId('mode').onclick = function(){
+ const active=byId('script').classList.toggle('dialogue');
+ this.setAttribute('aria-pressed',String(active));
+ this.textContent=active?'Show stage directions':'Dialogue only';
+};
+function filterRows(){
+ const term=byId('query').value.trim().toLowerCase(), g=byId('band').value;
+ let n=0;
+ for (const row of document.querySelectorAll('#sources tbody tr')){
+ row.hidden=!!((g && row.dataset.g!==g)||!row.textContent.toLowerCase().includes(term));
+ if (!row.hidden) n++;
+ }
+ byId('count').textContent=n+(n===1?' post':' posts');
+}
+byId('query').oninput=byId('band').onchange=filterRows;
+</script></html>

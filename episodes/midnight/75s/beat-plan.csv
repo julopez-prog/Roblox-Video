@@ -1,0 +1,20 @@
+beat,action,in_frame,out_frame_exclusive,seconds,words,target_group_frames,target_close_frames
+1,Your shoe,0,117,3.90,14,0,48
+2,Wave back,117,228,3.70,10,70,0
+3,Square to school,228,333,3.50,11,87,0
+4,Extra credit,333,426,3.10,10,78,18
+5,Bathroom parade,426,567,4.70,14,105,17
+6,Eric’s warning,567,678,3.70,11,54,28
+7,Last eyebrow,678,810,4.40,12,52,16
+8,Aria calls,810,942,4.40,13,35,12
+9,Eight hands,942,1038,3.20,7,0,26
+10,Defense system,1038,1161,4.10,11,38,0
+11,Wrong person,1161,1293,4.40,15,82,14
+12,Empty garages,1293,1422,4.30,13,102,0
+13,Gulp,1422,1530,3.60,11,0,14
+14,Your shoe again,1530,1626,3.20,8,0,40
+15,Loophole,1626,1773,4.90,14,0,24
+16,Sneeze,1773,1887,3.80,10,20,0
+17,Countdown,1887,2013,4.20,11,116,0
+18,Eric’s warning again,2013,2151,4.60,10,80,16
+19,Town vote,2151,2250,3.30,9,71,20
