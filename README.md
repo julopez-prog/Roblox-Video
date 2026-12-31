@@ -8,6 +8,8 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 The new cut introduces a second lunge, moving reaction shots, facial acting timed to dialogue and a continuous music and effects mix. The supplied song starts at 33 seconds.
 
+[Review against 35 high-performing TikToks](analysis/arg-review/) · [Comparison statistics](analysis/arg-review/comparison.csv) · [Opening notes for all 35](analysis/arg-review/openings.csv)
+
 ## Earlier 75-second edit
 
 **[Watch the Clock · 75 seconds](episodes/midnight/full75/)** follows the kid who got fireworks banned and the janitor who catches Big Ben. [Full film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/full75/assets/Watch-the-Clock-75.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/full75/assets/Watch-the-Clock-75-Phone.mp4) · [Studio model](episodes/midnight/full75/assets/Clock75.rbxm) · [Shot recipes](episodes/midnight/full75/RECIPES.md) · [Script](episodes/midnight/full75/lines.txt)

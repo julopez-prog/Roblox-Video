@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watch the Clock · Cut review</title>
+<style>
+:root{color-scheme:dark;--page:#10141c;--ink:#f1f3f7;--soft:#b4c0d2;--edge:#344051;--mark:#fbce64;--cyan:#68e4d6}
+*{box-sizing:border-box}body{background:var(--page);color:var(--ink);font:16px/1.48 "Segoe UI",system-ui,sans-serif;margin:auto;padding:24px clamp(15px,4vw,65px);max-width:1310px}
+header,nav,.row,.switch{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid var(--edge);padding-bottom:16px}
+small,.label,time{font:600 12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.07em;color:var(--mark);text-transform:uppercase}
+a{color:var(--cyan);text-underline-offset:4px}h1,h2,p{margin:.38em 0}h1{font-size:clamp(28px,3vw,46px);letter-spacing:-.048em;line-height:1.07}h2{font-size:clamp(23px,2.25vw,32px);line-height:1.12;letter-spacing:-.035em}
+nav{font-size:14px;gap:17px}main{display:grid;grid-template-columns:minmax(270px,36%) minmax(0,1fr);gap:clamp(20px,4vw,58px);margin-top:24px}
+aside{position:sticky;top:15px;align-self:start;text-align:center}
+video{width:100%;max-height:77vh;aspect-ratio:9/16;display:block;border-radius:14px;background:#06090e;object-fit:contain}
+button{font:inherit;cursor:pointer;background:#1c2330;color:var(--ink);padding:.45em .82em;border:1px solid var(--edge);border-radius:9px;font-size:14px}
+button:hover,button:focus-visible{border-color:var(--mark)}button[aria-pressed=true]{color:#0d141b;background:var(--mark);border-color:var(--mark)}
+.row{justify-content:center;margin-top:12px}.muted,p{color:var(--soft)}.muted{font-size:14px}.cuegrid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:18px 0}
+.cuegrid button{display:flex;gap:10px;text-align:left;align-items:baseline}.cuegrid button[aria-pressed=true] time{color:inherit}
+#notes{border-left:3px solid var(--mark);padding-left:17px;margin:22px 0}#notes strong{color:var(--ink)}
+section{padding:17px 0;border-top:1px solid var(--edge)}.switch{margin:13px 0}
+table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}th{text-align:left;color:var(--soft);font-weight:500}td,th{padding:8px 0;border-bottom:1px solid #283141}
+td:nth-child(2),th:nth-child(2){text-align:right;color:var(--mark)}td:nth-child(3),th:nth-child(3){text-align:right;color:var(--cyan)}td:last-child,th:last-child{width:28%;padding-left:15px}
+.track{display:block;position:relative;height:4px;background:var(--edge);border-radius:9px}.track i,.track b{position:absolute;top:-4px;height:12px;width:3px;background:var(--cyan);border-radius:3px}.track b{height:10px;top:-3px;width:10px;border-radius:50%;background:var(--mark);transform:translateX(-4px)}
+@media(max-width:760px){main{display:block}aside{position:static;margin-bottom:25px}video{height:45vh}header{gap:15px}.cuegrid button{padding:8px;gap:5px;font-size:13px}td:last-child,th:last-child{width:18%;padding-left:10px}table{font-size:13px}}
+</style>
+<header><div><small>75 seconds &nbsp; / &nbsp; ARG SPIDERMAN &nbsp; / &nbsp; Cut review</small>
+<h1>Watch the Clock</h1></div>
+<nav><a href="https://github.com/julopez-prog/Roblox-Video/tree/main/analysis/arg-review">Read the report</a><a href="https://github.com/julopez-prog/Roblox-Video/blob/main/analysis/town70/posts.csv">Source posts ↗</a></nav></header>
+<main>
+<aside>
+<video id="film" playsinline controls preload="metadata" aria-label="Latest captioned 75-second film"></video>
+<div class="row"><button id="replay">Replay section</button><button id="half" aria-pressed="false">½ speed</button><button id="full">Full film</button></div>
+<p class="muted" id="status" role="status">Select a section to play it with sound.</p>
+</aside>
+<article>
+<span class="label">01 &nbsp; / &nbsp; Replay the evidence</span>
+<h2>The camera beats the punchline.</h2>
+<p>See where a quieter frame would make the action easier to follow. The timing buttons play the existing edit.</p>
+<div id="cues" class="cuegrid"></div>
+<div id="notes" aria-live="polite"></div>
+<section><span class="label">02 &nbsp; / &nbsp; Picture</span><h2>How fast is it moving?</h2>
+<div class="switch"><button id="all" aria-pressed="true">35 higher-like posts</button><button id="near" aria-pressed="false">9 lasting 60–90 s</button></div>
+<table><thead><tr><th>Measure</th><th>Film</th><th>Median</th><th aria-label="Film dot vs reference median line"></th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="muted">Gold dots mark this film. Mint lines mark the selected group median. Each row has its own scale. Motion includes actors, scenery and zoom. Sharp visual changes can include flashes and whip pans.</p>
+</section>
+<section><span class="label">03 &nbsp; / &nbsp; Sound</span><h2>Keep the music. Give the jokes room.</h2>
+<p>The mix averages −14.17 LUFS against −14.33 for nine separate reference clips. Its loudness range of 1.9 LU is below all nine. Their median is 3.5 LU. The 35-post archive has no audio.</p></section>
+<section><span class="label">04 &nbsp; / &nbsp; Compare the first two seconds</span>
+<p><a href="https://www.tiktok.com/@oneblox66/video/7722658174393765133">Town in a mouth</a> · The buildings occupy the rows of teeth.</p>
+<p><a href="https://www.tiktok.com/@talesbyyoshi/video/7713798852301557023">One-eyed giant</a> · Its legs frame the street before you see the whole creature.</p>
+<p><a href="https://www.tiktok.com/@user6869163241217/video/7724709622715534622">Striped shirt</a> · The shirt stays put as the smile splits into teeth.</p></section>
+</article>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const v=el('film'), path='Watch-the-Clock-ARG-Phone.mp4'
+v.src=location.pathname.includes('/arg-review/')?'../../episodes/midnight/arg/assets/'+path:path
+v.onerror=()=>{el('status').textContent='Open this review in the project folder or beside '+path}
+const cues=[
+[0,4,'Hook','A face with no geography','The eyes and soot read instantly. The pink floor could be frosting until the caption identifies it at 3.13 s.','Show one tooth and Big Ben caught against the gum by 1.5 s. Save the owner of the mouth for 33 s.'],
+[10.85,14.4,'Classroom','Let the class finish the word','The class has 0.43 s to answer. The boom competes with its own punchline. The scorecard works.','Let the B land before the blast by three frames. Keep the teacher and kids together.'],
+[18.94,22.95,'Rocket','The best use of movement','Eric directs the audience to the wrong thing. The rocket looks back at the narrator. Both sets of eyes sell the gag.','Keep the tracking shot and the raised caption. Echo that composition when the narrator ducks.'],
+[23.6,28.1,'Ban','Four lines to make one decision','The President repeats the demand while the hidden red button competes for attention.','Cut the repeated question. Use its time for the hand freezing over the button and a glance toward the kid.'],
+[29.85,35,'Aria','The face change we miss','Aria has a visible reaction around the answer. Her later panic cue at 33.145 s occurs after the camera has left her.','Let her eyes dart past the viewer before 32.09 s. Follow her gaze to the dial and keep the first limb on 33.00.'],
+[41.45,45.2,'Flinch','The plot depends on this recoil','The shop explodes, the spider appears against black, and Aria gives her order. The hit and retreat get under a second together.','Keep one bright rocket visible through contact. Give the spider a clean recoil before the garage order.'],
+[45.2,51.48,'Garages','Let the kid make a choice','The sign and the stockpile contradict each other beautifully. The kid who banned fireworks never visibly takes the decision back.','Have the kid rip down the ban notice and pull the door up himself. Keep the deadpan empty-garages line.'],
+[51.48,54.78,'Shoe','The best space in the mix','The shoe brings us back inside. The spider’s voice already stands clear of the music.','Repeat the exact tooth and clock placement from the new opening. Keep the question dry and close.'],
+[54.78,60.25,'Button','The picture and the narrator repeat each other','The button is already visible. The first caption of the explanation asks for 25 characters in 0.91 s.','Try “He finally pressed it.” Hold the mug and the button together for a beat. Save the launch whistle for after “missiles.”'],
+[68.85,75,'Payoff','Eric gives it away','The close shot already makes Eric look worried. The confident misdirection from his first warning is gone. The spinning dial briefly crosses the ten.','Hold his grin until the duck. Clear the number for a third of a second, then let James catch the dial.']
+]
+let section=0,stop=null
+function mark(i){
+ section=i
+ const [a,b,name,h,body,edit]=cues[i]
+ el('notes').innerHTML='<strong>'+h+'</strong><p>'+body+'</p><p><strong>Try this</strong> &nbsp;'+edit+'</p>'
+ Array.from(el('cues').children).forEach((btn,j)=>btn.setAttribute('aria-pressed',String(j===i)))
+}
+function start(i){
+ const [a,b]=cues[i]
+ mark(i)
+ stop=b
+ v.currentTime=a
+ v.play().catch(()=>{el('status').textContent='Press play to start.'})
+ el('status').textContent=a.toFixed(2)+' – '+b.toFixed(2)+' s'
+ if(window.innerWidth<=760) v.scrollIntoView({block:'start'})
+}
+function tick(){
+ if(stop!==null && v.currentTime>=stop){stop=null;v.pause()}
+ if(!v.paused) requestAnimationFrame(tick)
+}
+v.onplay=()=>requestAnimationFrame(tick)
+cues.forEach(([t,b,name],i)=>{
+ const btn=document.createElement('button')
+ btn.innerHTML='<time>'+String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')+'</time>'+name
+ btn.onclick=()=>start(i)
+ el('cues').appendChild(btn)
+})
+mark(0)
+el('replay').onclick=()=>start(section)
+el('half').onclick=()=>{v.playbackRate=v.playbackRate===1?.5:1;el('half').setAttribute('aria-pressed',String(v.playbackRate===.5))}
+el('full').onclick=()=>{stop=null;v.currentTime=0;v.play();el('status').textContent='Playing the full 75 seconds'}
+const data=[
+['First change',4,2.5,1.08333,' s',2,5],
+['Changes / minute',32.8,34.71488,38.98089,'',1,50],
+['Typical shot',1.125,1.58333,1.16667,' s',3,2.2],
+['Shots under 1 s',35.714286,14.634146,33.333333,'%',1,50],
+['Time in shots ≥3 s',38.44444,17.87383,13.61111,'%',1,50],
+['Moving samples',94.05594,74.63014,72.71715,'%',1,100],
+['Width moved / s',16.892,5.256,5.505,'%',2,20],
+['Opening saturation',68.804,42.457,39.616,'%',1,80],
+['Opening brightness',40.257,47.067,51.033,'%',1,80]]
+function display(k){
+ el('metrics').innerHTML=data.map(r=>{
+ const [label,x,,,unit,n,scale]=r,y=r[k]
+ return '<tr><td>'+label+'</td><td>'+x.toFixed(n)+unit+'</td><td>'+y.toFixed(n)+unit+'</td><td aria-hidden="true"><span class="track"><i style="left:'+100*y/scale+'%"></i><b style="left:'+100*x/scale+'%"></b></span></td></tr>'
+ }).join('')
+ el('all').setAttribute('aria-pressed',String(k===2))
+ el('near').setAttribute('aria-pressed',String(k===3))
+}
+el('all').onclick=()=>display(2)
+el('near').onclick=()=>display(3)
+display(2)
+</script>
+</html>
