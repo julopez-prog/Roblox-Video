@@ -12,3 +12,5 @@ work/
 !episodes/midnight/assets/*.wav
 !episodes/midnight/assets/*.mp4
 !episodes/midnight/assets/*.rbxl*
+!episodes/midnight/film/assets/*.wav
+!episodes/midnight/film/assets/*.mp4

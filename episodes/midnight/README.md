@@ -1,6 +1,8 @@
 # Watch the Clock
 
-**Working title** — I Banned Fireworks. Then Earth Got Eaten.
+**I Banned Fireworks. Then Earth Got Eaten.**
+
+[Completed film](film/) · [Storyboard](film/assets/storyboard.jpg) · [Full script](script.txt) · [Captions](film/assets/Watch-the-Clock.srt)
 
 ## Original brief
 
@@ -14,7 +16,7 @@ The first picture pairs the narrator with the fireworks ban. Use three New Year'
 
 The requested [YouTube reference](https://www.youtube.com/watch?v=3PsGhEHfYdk) is for cosmic scale and eerie timing. Direct playback was unavailable. Design an original spider with long jointed legs, a ring of eyes and a gigantic mouth. No source footage or soundtrack is needed.
 
-Target about one minute in English at 9:16. The script was approved for an opening test. Only the street opening has been produced. The lesson from the ending is up to the audience.
+Target about one minute in English at 9:16. The director approved the street test and the full 69-second animation is complete. See the [full film, assets and live replay instructions](film/). The lesson from the ending is up to the audience.
 
 ## Street opening • review cut
 
@@ -39,4 +41,4 @@ Target about one minute in English at 9:16. The script was approved for an openi
 - [Caption text](assets/opening.srt) matches the first four lines. Original Sound recordings are [narration](assets/narration.wav), [street](assets/street.wav) and [foley](assets/foley.wav). The [timed effects stem](assets/effects.wav) and [mix](assets/mix.wav) are separate. No source-video audio or music. The Studio scene itself is silent. Audio, flashback label and captions are added in assembly.
 - The [Luau source](Opening.luau) contains the map, four clock faces, characters, expressions, props, light, camera, action and effects. The model contains a baked pose and the controller. It was serialized and read back through Studio. The street is in the live Untitled Experience edit window. No Roblox publish is part of this delivery.
 
-The next decision is the director’s review of the first three seconds, the characters and the pace. Keep this cut available if the direction changes.
+The director approved the street cut. Its original Studio model and 8.5-second export remain available alongside the completed film.

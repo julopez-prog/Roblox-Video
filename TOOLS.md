@@ -2,7 +2,18 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
-## Watch the Clock
+## Watch the Clock • full film
+
+The completed [69-second production](episodes/midnight/film/) uses Workspace → WatchTheClockFilm → Film in the same Studio edit place. The original opening remains under WatchTheClock. Use the Windows dependencies below and run these commands from the repository root with Studio visible. For a new local copy, import the [full model](episodes/midnight/film/assets/WatchTheClockFilm.rbxm) into Workspace before replay. Match CLOCK_PLACE to the open edit place.
+
+```powershell
+Set-Location episodes/midnight/film
+python preview.py
+```
+
+The local player synchronizes the stereo WAV with the camera, actors and temporary caption layer in Studio. The model alone is silent. The [full rebuild instructions](episodes/midnight/film/README.md#rebuild) cover capture, sound, finishing and quality checks. The full-film capture uses an exclusive end frame. Use `python record.py load` only to regenerate the marked film folder from the source. Back up manual changes first.
+
+## Approved 8.5-second opening
 
 The [model](episodes/midnight/assets/WatchTheClock.rbxm) is a Studio-serialized snapshot of the original folder, with its complete controller. Studio also has the same scene in Workspace under WatchTheClock. The preview is framed for a central portrait crop. No uploaded image IDs, avatar joint changes, external packages or live game scripts are required. The rig parts are anchored and moved around authored pivots. The controller changes time of day, ambient colors and the editor camera to stage the shot. Use a separate edit place for experimentation.
 
