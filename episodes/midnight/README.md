@@ -1,8 +1,8 @@
 # Watch the Clock
 
-[75-second review draft](75s/SCRIPT.md) · [Characters and camera plan](75s/) · [70 TikTok comparison](../../analysis/town70/)
+[75-second film, scene and captions](full75/) · [Recipe book](full75/RECIPES.md) · [Timed dialogue](full75/lines.txt) · [70 TikTok comparison](../../analysis/town70/)
 
-The 75-second version awaits script approval. The links below open the earlier films.
+The director approved a revised [review draft](75s/SCRIPT.md). The newest film ends with James catching the clock. The links below open the earlier films.
 
 **I Banned Fireworks. Then Earth Got Eaten.**
 

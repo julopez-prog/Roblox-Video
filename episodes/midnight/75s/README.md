@@ -1,6 +1,6 @@
-# Watch the Clock · 75-second review
+# Watch the Clock · 75-second development draft
 
-**Waiting for script approval.** [Read the timed screenplay](SCRIPT.md) · [Frame plan](beat-plan.csv) · [70-post comparison](../../../analysis/town70/) · [Existing Studio model](../red/assets/ClockRed.rbxm)
+**The director revised and approved this story.** [Completed film](../full75/) · [Final dialogue](../full75/lines.txt) · [Earlier screenplay](SCRIPT.md) · [Frame plan](beat-plan.csv) · [70-post comparison](../../../analysis/town70/)
 
 The town’s only defense is the thing you helped get banned. Eric tells you to watch the clock twice. On the second warning you know enough to duck.
 

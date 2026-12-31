@@ -2,13 +2,13 @@
 
 The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENTS.md), the [rulebook](context/RULEBOOK.md) and [tool notes](TOOLS.md).
 
-## For review
-
-[Watch the Clock · 75-second script](episodes/midnight/75s/SCRIPT.md) · [Cast and staging](episodes/midnight/75s/) · [35 matched pairs of TikToks](analysis/town70/) · [Source data](analysis/town70/posts.csv)
-
-The new script awaits approval before a live Studio revision. The completed cuts below are unchanged.
-
 ## Current short
+
+**[Watch the Clock · 75 seconds](episodes/midnight/full75/)** follows the kid who got fireworks banned and the janitor who catches Big Ben. [Full film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/full75/assets/Watch-the-Clock-75.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/full75/assets/Watch-the-Clock-75-Phone.mp4) · [Studio model](episodes/midnight/full75/assets/Clock75.rbxm) · [Shot recipes](episodes/midnight/full75/RECIPES.md) · [Script](episodes/midnight/full75/lines.txt)
+
+[Storyboard](episodes/midnight/full75/assets/storyboard.jpg) · [35 matched pairs of TikToks](analysis/town70/) · [Source data](analysis/town70/posts.csv)
+
+## Earlier Red Mask edit
 
 **[Watch the Clock · Red Mask](episodes/midnight/red/)** is the 27-second cut. [Watch the video](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/red/assets/Watch-the-Clock-Red.mp4) · [Phone copy](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/red/assets/Watch-the-Clock-Red-Phone.mp4) · [Storyboard](episodes/midnight/red/assets/storyboard.jpg) · [Live Studio replay](episodes/midnight/red/#replay)
 

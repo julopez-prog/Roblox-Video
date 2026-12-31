@@ -2,6 +2,10 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Watch the Clock · 75 seconds
+
+Start in [full75](episodes/midnight/full75/). The current edit folder is Workspace.Clock75 and the animation module is Film. Match the edit place and confirm that no other process is moving the camera. Use `python preview.py` for the local performance with the WAV and temporary titles. Use [the complete build recipe](episodes/midnight/full75/RECIPES.md) for loading, resuming a frame capture, exporting the studio model and measuring both finished files. Preserve the archived versions and any manual edits. The [live model](episodes/midnight/full75/assets/Clock75.rbxm) contains the geometry and animation source. The [master](episodes/midnight/full75/assets/Watch-the-Clock-75.mp4) adds audio and type.
+
 ## Watch the Clock • Red Mask
 
 The [27-second cut](episodes/midnight/red/) uses Workspace → ClockRed → Film. Leave the original WatchTheClock and WatchTheClockFilm folders in place. Run `python preview.py` from `episodes/midnight/red` for the live Windows replay with voices, music, effects and captions. The director maps new times to the source actions. Use `python record.py scan` to check the 810 camera poses. See the [rebuild instructions](episodes/midnight/red/#rebuild) for final capture and sound.
