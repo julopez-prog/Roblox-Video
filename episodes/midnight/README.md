@@ -1,6 +1,10 @@
 # Watch the Clock
 
-**[Current cut · ARG SPIDERMAN](arg/)** · [Scene and timing recipe](arg/RECIPES.md) · [Facial acting cues](arg/acting.csv) · [Live scene](arg/assets/ClockARG.rbxm)
+**[Current cut · Bite](bite/)** · [Scene and timing](bite/RECIPES.md) · [Dialogue](bite/lines.txt) · [Acting](bite/acting.csv) · [Model](bite/assets/ClockBite.rbxm) · [Evidence](../../analysis/clock-cues/)
+
+Use Workspace.ClockBite.Film for the 75-second performance. Keep the 33-second theme and the mouth set through the missile impacts. The crowd cheers the catch, fireworks race across the buildings, Aria misfires and the street clears. The rocket knocks the camera skyward. Keep both music and effects present through that last frame.
+
+**[Earlier cut · ARG SPIDERMAN](arg/)** · [Scene and timing recipe](arg/RECIPES.md) · [Facial acting cues](arg/acting.csv) · [Live scene](arg/assets/ClockARG.rbxm)
 
 The latest direction calls for continuous music and effects, expressive reactions, a mix of long arcs and short shots, and action that peaks at 1.82×. Use the supplied theme starting at the first red limb. The film still runs 75 seconds.
 

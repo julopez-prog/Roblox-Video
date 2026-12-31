@@ -1,0 +1,19 @@
+{
+  "Watch-the-Clock-Bite.mp4": {
+    "windows": 3750,
+    "minimum_dbfs": -46.017,
+    "zero_windows": 0,
+    "longest_quiet_s": 0.14
+  },
+  "Watch-the-Clock-Bite-Phone.mp4": {
+    "windows": 3750,
+    "minimum_dbfs": -46.017,
+    "zero_windows": 0,
+    "longest_quiet_s": 0.14
+  },
+  "stage_frames": {
+    "total": 2250,
+    "groups": 986,
+    "close": 299
+  }
+}

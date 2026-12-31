@@ -1,0 +1,46 @@
+{
+  "reaction": {
+    "n": 18,
+    "median_s": 4.0,
+    "max_s": 25.0,
+    "under_6": 12
+  },
+  "lol": {
+    "n": 18,
+    "median_s": 6.5,
+    "max_s": 13.0,
+    "under_6": 8
+  },
+  "shocked": {
+    "n": 18,
+    "median_s": 5.5,
+    "max_s": 23.0,
+    "under_6": 9
+  },
+  "celebrate": {
+    "n": 16,
+    "median_s": 8.0,
+    "max_s": 41.0,
+    "under_6": 5
+  },
+  "combined": {
+    "n": 70,
+    "median_s": 6.0,
+    "max_s": 41.0,
+    "under_6": 34
+  },
+  "supplied_audio": {
+    "n": 70,
+    "median_first_s": 0.245,
+    "over_200ms": 36,
+    "median_peak_s": 1.16,
+    "median_seconds": 4.3247
+  },
+  "edit": {
+    "events": 28,
+    "distinct_files": 16,
+    "median_selected_s": 0.655,
+    "sum_selected_s": 22.2,
+    "under_1s": 21
+  }
+}

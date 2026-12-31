@@ -4,9 +4,17 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
-**[Watch the Clock · ARG SPIDERMAN](episodes/midnight/arg/)** is the current 75-second cut. [Watch the film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG-Phone.mp4) · [Studio model](episodes/midnight/arg/assets/ClockARG.rbxm) · [Storyboard](episodes/midnight/arg/assets/storyboard.jpg) · [Production notes](episodes/midnight/arg/RECIPES.md)
+**[Watch the Clock · Bite](episodes/midnight/bite/)** · [75-second master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/bite/assets/Watch-the-Clock-Bite.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/bite/assets/Watch-the-Clock-Bite-Phone.mp4) · [Studio model](episodes/midnight/bite/assets/ClockBite.rbxm) · [Storyboard](episodes/midnight/bite/assets/storyboard.jpg)
 
-The new cut introduces a second lunge, moving reaction shots, facial acting timed to dialogue and a continuous music and effects mix. The supplied song starts at 33 seconds.
+Find the current live film under Workspace.ClockBite.Film. The narrator tears down his own ban. Three missiles strike the roof of ARG SPIDERMAN's mouth. After James catches Big Ben, Aria sends the last rocket straight at the viewer.
+
+[Build and replay](episodes/midnight/bite/RECIPES.md) · [Script](episodes/midnight/bite/lines.txt) · [Effect placements](episodes/midnight/bite/sound-cues.csv) · [Motion and sound comparison](analysis/clock-cues/) · [Trend research](analysis/clock-cues/TRENDS.md)
+
+## Earlier cut and its review
+
+**[Watch the Clock · ARG SPIDERMAN](episodes/midnight/arg/)** is the previous 75-second cut. [Watch the film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG-Phone.mp4) · [Studio model](episodes/midnight/arg/assets/ClockARG.rbxm) · [Storyboard](episodes/midnight/arg/assets/storyboard.jpg) · [Production notes](episodes/midnight/arg/RECIPES.md)
+
+That cut introduces a second lunge, moving reaction shots, facial acting timed to dialogue and a continuous music and effects mix. The supplied song starts at 33 seconds.
 
 [Review against 35 high-performing TikToks](analysis/arg-review/) · [Comparison statistics](analysis/arg-review/comparison.csv) · [Opening notes for all 35](analysis/arg-review/openings.csv)
 

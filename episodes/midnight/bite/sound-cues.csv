@@ -1,0 +1,29 @@
+time,id,cut_in,cut_out,rms_db,pan,reason
+0.45,0039,0.62,1.48,-30,-0.12,Eye dart recognizes the descending tooth
+1.41,0060,0.01,1.31,-28,0.17,Tooth meets clock and rings like a bell
+3.92,0014,0.52,1.18,-27,0.14,Clock hands rewind
+7.39,0061,0.53,1.02,-19,-0.17,Viewer connects with Eric
+12.78,0048,0.405,1.1,-29,0.11,Principal gives full marks
+13.87,0032,0.12,1.08,-31,-0.18,Students cheer after the grade
+16.09,0067,0.255,0.56,-27,0.19,Bathroom cutaway
+21.046,0083,3.01,3.38,-31,0.2,Rocket looks back
+22.45,0069,0.39,0.84,-20,-0.09,XX eyes after impact
+26.22,0005,0.52,1.15,-22,0.07,President answers the demand with a look
+31.78,0039,0.65,1.32,-28,-0.16,Aria recognizes impossible hands
+33.0,0060,0.005,1.94,-25,0,Clock chime returns with first limb
+41.2,0067,0.23,0.59,-31,0.13,Mop echoes the bathroom
+43.13,0124,1.85,2.29,-30,-0.23,A single spark snaps across the face
+45.51,0108,0.64,1.33,-27,-0.15,The ban rips
+46.51,0015,0.09,1.5,-32,0.15,Mountain of supposedly absent fireworks
+51.13,0061,0.54,1.04,-24,0,Swallow ends abruptly
+58.04,0010,0.41,0.82,-30,0.1,Button clicks down
+66.08,0131,0.08,1.48,-26,-0.1,Midnight chime
+67.425,0124,1.905,2.48,-26,-0.21,The kid dodges
+69.06,0060,0.01,1.37,-24,0.11,Clock rings for the last time
+70.14,0048,0.39,1.25,-24,0,Same grade as the classroom
+70.32,0032,0.12,1.76,-24,-0.13,The street cheers the catch
+72.63,0039,0.67,1.32,-26,0.18,Aria looks down the barrel
+73.12,0085,0.01,1.48,-25,-0.17,Stampede
+74.335,0124,1.92,2.26,-24,0,Rocket comes back at the viewer
+74.57,0061,0.53,0.95,-21,0,The lens gets the same smack as Eric
+74.64,0069,0.403,0.752,-19,0.05,Viewer gets the narrator's KO

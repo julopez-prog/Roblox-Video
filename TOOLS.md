@@ -2,13 +2,19 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
-## Watch the Clock · ARG SPIDERMAN
+## Watch the Clock · Bite
 
-The newest scene is Workspace.ClockARG.Film. [Run the new player](episodes/midnight/arg/preview.py) from the [ARG folder](episodes/midnight/arg/) using Python with the matching edit place visible. Its exported scene contains the animation code. The WAV and captions run through the local player. See [recording instructions](episodes/midnight/arg/RECIPES.md) for the frame-indexed Windows capture and StudioMCP fallback. Keep the prior Clock75 version separate.
+Use [the new director](episodes/midnight/bite/) and Workspace.ClockBite.Film. Start [preview.py](episodes/midnight/bite/preview.py) from the bite directory for the live Windows performance with captions and local audio. The [portable model](episodes/midnight/bite/assets/ClockBite.rbxm) has geometry and animation. See [the recipe](episodes/midnight/bite/RECIPES.md) for installing the pinned Python packages, retiming the ending, recording specific spans, restoring the edit camera and exporting. Never run two drivers on the same camera simultaneously. Preserve any changes in a generated set before replacing it.
+
+The [cue library](episodes/midnight/bite/library.csv) uses the supplied playlist numbers, content hashes and video IDs. Load the conformed audio from the checkout. The full effects file already includes the separate accents. [The analysis folder](analysis/clock-cues/) contains the comparison and two reproducibility scripts.
+
+## Earlier Watch the Clock · ARG SPIDERMAN
+
+This pass uses Workspace.ClockARG.Film. [Run the new player](episodes/midnight/arg/preview.py) from the [ARG folder](episodes/midnight/arg/) using Python with the matching edit place visible. Its exported scene contains the animation code. The WAV and captions run through the local player. See [recording instructions](episodes/midnight/arg/RECIPES.md) for the frame-indexed Windows capture and StudioMCP fallback. Keep the prior Clock75 version separate.
 
 ## Earlier Watch the Clock · 75 seconds
 
-Start in [full75](episodes/midnight/full75/). The current edit folder is Workspace.Clock75 and the animation module is Film. Match the edit place and confirm that no other process is moving the camera. Use `python preview.py` for the local performance with the WAV and temporary titles. Use [the complete build recipe](episodes/midnight/full75/RECIPES.md) for loading, resuming a frame capture, exporting the studio model and measuring both finished files. Preserve the archived versions and any manual edits. The [live model](episodes/midnight/full75/assets/Clock75.rbxm) contains the geometry and animation source. The [master](episodes/midnight/full75/assets/Watch-the-Clock-75.mp4) adds audio and type.
+Start in [full75](episodes/midnight/full75/). That edit folder is Workspace.Clock75 and the animation module is Film. Match the edit place and confirm that no other process is moving the camera. Use `python preview.py` for the local performance with the WAV and temporary titles. Use [the complete build recipe](episodes/midnight/full75/RECIPES.md) for loading, resuming a frame capture, exporting the studio model and measuring both finished files. Preserve the archived versions and any manual edits. The [live model](episodes/midnight/full75/assets/Clock75.rbxm) contains the geometry and animation source. The [master](episodes/midnight/full75/assets/Watch-the-Clock-75.mp4) adds audio and type.
 
 ## Watch the Clock • Red Mask
 
