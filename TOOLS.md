@@ -2,6 +2,10 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Watch the Clock • Red Mask
+
+The [27-second cut](episodes/midnight/red/) uses Workspace → ClockRed → Film. Leave the original WatchTheClock and WatchTheClockFilm folders in place. Run `python preview.py` from `episodes/midnight/red` for the live Windows replay with voices, music, effects and captions. The director maps new times to the source actions. Use `python record.py scan` to check the 810 camera poses. See the [rebuild instructions](episodes/midnight/red/#rebuild) for final capture and sound.
+
 ## Watch the Clock • full film
 
 The completed [69-second production](episodes/midnight/film/) uses Workspace → WatchTheClockFilm → Film in the same Studio edit place. The original opening remains under WatchTheClock. Use the Windows dependencies below and run these commands from the repository root with Studio visible. For a new local copy, import the [full model](episodes/midnight/film/assets/WatchTheClockFilm.rbxm) into Workspace before replay. Match CLOCK_PLACE to the open edit place.

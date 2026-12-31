@@ -4,6 +4,8 @@
 
 [Completed film](film/) · [Storyboard](film/assets/storyboard.jpg) · [Full script](script.txt) · [Captions](film/assets/Watch-the-Clock.srt)
 
+[Red Mask revision](red/) · [27-second script](red/script.txt) · [Studio model](red/assets/ClockRed.rbxm)
+
 ## Original brief
 
 Make a vertical New Year's Roblox comedy. Show fireworks in a street crowd, in math class with a teacher and principal, and in the bathroom with cheering babies. Eric's misfire convinces his friend to get the president to outlaw fireworks forever.

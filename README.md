@@ -4,6 +4,10 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Watch the Clock · Red Mask](episodes/midnight/red/)** is the 27-second cut. [Watch the video](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/red/assets/Watch-the-Clock-Red.mp4) · [Phone copy](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/red/assets/Watch-the-Clock-Red-Phone.mp4) · [Storyboard](episodes/midnight/red/assets/storyboard.jpg) · [Live Studio replay](episodes/midnight/red/#replay)
+
+## Original cut
+
 **[Watch the Clock](episodes/midnight/README.md)** follows Eric, his friend and the president over three New Year's celebrations. See the [script](episodes/midnight/script.txt). The full 69-second film played live in Roblox Studio with voices, effects and captions.
 
 [Full film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/film/assets/Watch-the-Clock.mp4) · [Phone copy](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/film/assets/Watch-the-Clock-Phone.mp4) · [Studio model](episodes/midnight/film/assets/WatchTheClockFilm.rbxm) · [Production files and live replay](episodes/midnight/film/)
