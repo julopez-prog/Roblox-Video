@@ -1,0 +1,3 @@
+# AI disclosure audit
+
+Checked all 70 [reference links](posts.csv) against public TikTok post metadata. [Results](ai-check.csv) matched 33 higher-like and 35 lower-like post IDs. Two higher-like posts lacked usable details. The creator-associated aigcLabelType field appeared on 2 higher-like posts and 1 lower-like post. The separate moderationAigcLabelType field appeared on 2 lower-like posts. These fields are proxies. Badge display and creator actions were not independently verified. Missing flags cannot establish absence of AI use. This selected sample cannot estimate a reach penalty. See [TikTok guidance](https://www.tiktok.com/support/faq_detail?id=7636670084747893268).
