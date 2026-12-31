@@ -1,0 +1,17 @@
+# Roblox Video
+
+The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENTS.md), the [rulebook](context/RULEBOOK.md) and [tool notes](TOOLS.md).
+
+## Current short
+
+**[Watch the Clock](episodes/midnight/README.md)** follows Eric, his friend and the president over three New Year's celebrations. See the [script](episodes/midnight/script.txt).
+
+## Archive
+
+[Me Is 47](episodes/me-is-47/Classic-Grapes-Storyline.md) established the classic avatar look. Its original production notes and script predate the approved gameplay redesign. The final storyline and subtitles reflect the later edit.
+
+## Source material
+
+- [Story checklist and seven thumbnail research sheets](context/references/)
+- [Roblox In This Town](skills/roblox-in-this-town/SKILL.md) with [all reference chapters](skills/roblox-in-this-town/references/), copied from [laSenu/roblox-in-this-town](https://github.com/laSenu/roblox-in-this-town/tree/b1352660e291d26fcbdec57e0034c7c5a4732382) under the [included MIT license](skills/roblox-in-this-town/LICENSE).
+- Reference screenshots belong to their respective creators. Their inclusion here documents the creative brief.

@@ -1,0 +1,9 @@
+*.mp4
+*.wav
+*.dat
+*.blend*
+*.rbxl*
+.env*
+__pycache__/
+.venv/
+work/

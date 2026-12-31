@@ -1,0 +1,26 @@
+#Build the illusion
+*Model and camera notes for the animator
+!Ari and Kit
+Ari wears an oversized blue hoodie, charcoal pants and a blunt black fringe. Use a blocky R15 avatar. Bend the wrists for the phone grip. Keep the left hand under the phone. Animate the typing thumb on the right. Ari’s widest move is pulling the screen a hand’s length away. Play the rest through the eyebrows.
+Kit wears a faded orange shirt and has a squared hairline, dot eyes and a tiny nick in the left eyebrow. Pose an original avatar for the flat booth front. Leave the mouth open as a real cutout. Mount the eyes on a separate layer so they can glance up in shot 21. Keep the head square to the front camera.
+!One grape, 47 performances
+Build a lime oval with a darker green base, two black eyes, a short leaf, white mittens and flat shoes. Give the eyelids, leaf and hands separate controls. Place a little white glint high on the left. Keep it in place when the eyes blink. The eyes should read as seeds until the first blink.
+Duplicate that rig 46 times. Give only three grapes extra props. The comb belongs in front, the yellow visor belongs in back, and the neighbor at the empty mark wears a striped wristband. Mirror a few leaves and vary their tilt. Keep the body sizes equal so the count is easy to check.
+!Two views of one room
+Build a pale wood gym with a blue stripe, studded bleachers and one high window. Put five grapes in a shallow cradle at the smile, three above two. Behind them, build six risers of seven positions each. Leave the far right spot of the highest riser empty until shot 18. The first tally is five plus 41. The last is five plus 42.
+Keep the tripod fixed in front of the cutout. For the selfie, hide the rear rows behind the five foreground bodies and the opaque part of the cutout. Move a rear mark inward if a stray shoe shows. For the 3D viewer, orbit outside the booth. The side angle should clearly reveal the stand holding up Kit’s face.
+Give the 3D viewer a Roblox nameplate above the selected grape. Hide it during the count. The photo stores the whole arrangement. Render the class print from a second, elevated camera just behind the cutout, looking down the tiers. Include the five front grapes along the bottom edge. The shutter freezes both views on the same frame. Only the front view appears in chat.
+#Perform and edit
+*Recording notes, timing and delivery checks
+!Voice direction
+Kit reads every message like a normal fact. Record the three short lines together, leaving enough air to cut between them. Keep the number unusually clear. A confident pause after “proof” makes the picture do the work.
+Ari is curious enough to check the math. Start “I’m good, bro” on a quiet exhale. Read the first five numbers at even intervals. Put a little hope into “You got a timer?” By the time Ari says “Fine,” the phone should feel very heavy.
+Give the photographer a small, officious voice. Keep “Me” crisp, then let “Oh” come from much farther down in the throat. “My mom zooms in” is the one line to record without a smile. The row two grape can be the same actor speaking more softly.
+!Sound and picture
+Use original foley. Tap a phone case for chat, flex a plastic lid for the shutter, rub a clean eraser on glass for the squeak and pat a folded towel for the overhead pass. Record a quiet room for the desk and a longer, hollow room for the gym. Let the two places sound different even with eyes closed.
+Keep voices centered. Let the drawer travel right with the orbit. Put the first “Chins up” just behind the audience, then bring the photographer close for “Me.” Keep the timer quieter than speech. Use the same shutter at both reveals. Leave music out so the long pauses hold.
+Cut at 1080 × 1920, 30 frames per second. Keep captions above the lower fifth, two lines at most. Put chat in the upper half during speech. If the player displays captions, avoid drawing a second copy of the dialogue over the chat.
+!Before export
+Watch once with the sound off. The opening five, the empty mark, the yellow visor and the closed eyes should tell the joke. Then listen without the image. The cutoff after “Who’s taking the picture?” should make room for “Me.”
+Check the first and last phone crops over each other. Play the last three seconds into the first three twice. There should be one tap at the seam. For a comparison thumbnail, show the same scene face-on and from the side. Use “5?” above the grin and “47!” above the packed risers.
+
