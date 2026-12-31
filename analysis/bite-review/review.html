@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch the Clock · Edit review</title>
+<style>
+:root{color-scheme:dark;--ink:#f5f3ee;--paper:#101415;--dim:#b2bdbc;--mint:#8af2c9;--hot:#ffba7a}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1280px;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;padding:0 clamp(14px,4vw,60px) 4rem}
+header,.line{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #344344;padding:22px 0}
+small,header,.tag,time{font:600 12px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase}
+a,.tag,time,small{color:var(--mint)}a{text-underline-offset:4px}
+main{display:grid;grid-template-columns:minmax(300px,37%) minmax(0,1fr);gap:clamp(25px,5vw,75px);margin-top:28px}
+aside{position:sticky;top:14px;align-self:start}
+video{width:100%;max-height:74vh;display:block;background:black;aspect-ratio:9/16;border-radius:12px}
+.line{padding:11px 0}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button:focus-visible{outline:3px solid #fff}
+.line button{border-radius:6px;padding:5px 12px;border:1px solid #485353;font-size:14px}
+.line button:hover,.line button[aria-pressed=true]{background:var(--mint);color:#0d2021}
+h1{font-size:clamp(34px,4vw,59px);line-height:1.03;letter-spacing:-.047em;margin:10px 0 19px;text-wrap:balance}
+h2{font-size:24px;letter-spacing:-.03em;margin:30px 0 13px}
+p{margin:0 0 12px;color:var(--dim)}em{color:var(--hot);font-style:normal}
+#clips button{padding:16px 10px 16px 12px;width:100%;display:grid;grid-template-columns:68px 1fr;gap:9px;border-top:1px solid #344344;text-align:left;border-left:3px solid transparent}
+#clips button[aria-pressed=true],#clips button:hover{background:#1a2928;border-left-color:var(--mint)}
+#clips strong{display:block;line-height:1.24;margin:0 0 5px;font-size:18px}
+#clips span{font-size:14px;line-height:1.48;color:#c3cccc}
+time{padding-top:3px}
+table{font-size:14px;width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}
+td,th{text-align:right;padding:9px 4px;border-bottom:1px solid #354142}td:first-child,th:first-child{text-align:left}
+td:nth-child(2),th:nth-child(2){color:var(--mint);font-weight:bold}th{font-size:12px;color:var(--dim)}
+.note{font-size:13px;color:var(--dim);margin-top:12px}
+@media(max-width:720px){header{font-size:10px;padding:13px 0}main{display:block;margin-top:0}aside{background:#101415f7;z-index:1;padding-top:8px;top:0}video{height:35vh;border-radius:5px}.line{padding:5px 0}h1{font-size:32px}.tag{display:block;padding-top:14px}td,th{font-size:12px}#clips button{grid-template-columns:52px 1fr;padding:12px 4px}}
+</style>
+<header><b>Watch the Clock &nbsp; / &nbsp; Bite</b><span>EDIT REVIEW &nbsp; 75 s &nbsp; • &nbsp; 30 fps</span></header>
+<main>
+<aside>
+<video id="film" preload="auto" playsinline controls aria-label="Watch the Clock, captioned phone edit"></video>
+<div class="line"><time id="clock">00.00 s</time><button id="speed" aria-pressed="false">½ speed</button><button id="full">Full cut</button></div>
+<p class="note" id="hint" aria-live="polite">Select a note to play that passage. It stops at the end of the example.</p>
+</aside>
+<article>
+<span class="tag">35 high-like TikToks &nbsp; / &nbsp; 9 of similar length</span>
+<h1>The audience needs to see who’s about to get hit.</h1>
+<p>The opening earns a second look. The classroom and mop payoffs land. The biggest loss is in the middle of the action, when the camera leaves the character whose reaction would make the joke work.</p>
+<h2>Play the evidence</h2>
+<section id="clips"></section>
+<h2>Where the numbers diverge</h2>
+<table><thead><tr><th>Visual measure</th><th>Bite</th><th>All 35</th><th>60–90 s · 9</th></tr></thead>
+<tbody>
+<tr><td>First visible change</td><td>0.83 s</td><td>2.50 s</td><td>1.08 s</td></tr>
+<tr><td>Changes per minute</td><td>35.2</td><td>34.7</td><td>39.0</td></tr>
+<tr><td>Median hold</td><td>1.33 s</td><td>1.58 s</td><td>1.17 s</td></tr>
+<tr><td>Time in holds ≥3 s</td><td>26.7%</td><td>17.9%</td><td>13.6%</td></tr>
+<tr><td>Above motion threshold</td><td>75.2%</td><td>74.6%</td><td>72.7%</td></tr>
+<tr><td>Median motion¹</td><td>8.7%</td><td>5.3%</td><td>5.5%</td></tr>
+<tr><td>90th percentile motion¹</td><td>92.1%</td><td>22.0%</td><td>18.6%</td></tr>
+</tbody></table>
+<p class="note">¹ Apparent displacement as a share of picture width per second. Subjects, flashes and zooms contribute. Each comparison column is a median across posts. Detected changes are estimates. The 35-post sample has visual measurements only. Audio benchmarks come from nine separate supplied files.</p>
+<p class="note"><a href="https://github.com/julopez-prog/Roblox-Video/tree/main/analysis/bite-review">Full findings, links to the 35 posts and calculation files</a></p>
+</article></main>
+<script>
+const shots=[
+[0,4.02,"Keep the guilt. Give the shoe a leg.","The teeth and tower read by one second. The sneaker looks like a detached block. Try a pant cuff entering from the bottom and one slip that pulls the camera with it."],
+[6.2,8.15,"Keep Eric’s wave.","His sweet face changes to dizzy eyes when the hand connects. That change has a cause. Give the spider the same kind of readable reaction."],
+[10.6,14.3,"The grade earns the later catch.","The ten is clear. The crossed web sits behind the teacher and sparks. Let one rocket burn the web before the ceiling goes."],
+[19,22.95,"The camera follows the decoy too long.","The swing up and back puts Eric under the rocket. Hold the narrator on the left and let its eyes find him. From 20–22 s, 13 of 24 samples fall in the fastest tenth of this film."],
+[31.4,35.05,"Buy Aria one reaction.","Watch how quickly the label, question and face arrive together. Let a fingertip stop the second hand. Give the viewer a beat to count before the name appears."],
+[38.65,41.47,"Whose hand is on the mop?","You can see the mop. The narrator says you grabbed James, but there’s no clear viewer grip. Bring the blue sleeve in from below and let James tug it back."],
+[42.67,45.05,"A flinch needs a before and after.","The spider recoils, but the glowing stare stays much the same. Snap the pupils toward the spark and clamp the mouth. Keep the tiny whispered line."],
+[48,54.8,"The line arrives before its cause.","Earth goes from a big globe to a tiny dot to gone. Then the spider complains about spice before the button press. Plant the press earlier or make the first sensation a tickle."],
+[56.75,60.26,"The accent trails the button.","The hand is down around 57.6 s. The isolated register accent crosses its threshold at 58.06. Move its attack to contact and keep the whistle for the upward missiles."],
+[63.8,70.62,"Protect the duck and the mop catch.","This is the strongest callback. Eric repeats his warning, the boy ducks, the tower gets a ten and James catches it. Let the clock wobble once before the crowd erupts."],
+[70.15,75,"Keep the impact. Clear the route.","Watch the purple rocket through the turn. The dial, grade, captions, buildings and sparks all compete. Let the sky dim behind Aria. Seven of the 28 meme cues start in the final five seconds. Test removing the last KO sound."]]
+const video=document.getElementById('film'), clips=document.getElementById('clips'), hint=document.getElementById('hint'), clock=document.getElementById('clock'), speed=document.getElementById('speed')
+let until=75,active=-1
+function select(index){
+ active=index
+ Array.from(clips.children).forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+ const [from,end,title]=shots[index]||[0,75,"Full cut"]
+ until=end; video.currentTime=from;hint.textContent=title
+ video.play().catch(()=>{hint.textContent="Press play to start the selected example."})
+}
+shots.forEach(([from,end,title,description],i)=>{
+ const b=document.createElement('button')
+ b.setAttribute('aria-pressed','false')
+ b.innerHTML='<time>'+from.toFixed(2)+' s</time><div><strong>'+title+'</strong><span>'+description+'</span></div>'
+ b.onclick=()=>select(i);clips.appendChild(b)
+})
+function advance(){
+ clock.textContent=video.currentTime.toFixed(2)+' s'
+ if(!video.paused&&!video.seeking&&video.currentTime>=until&&until<75){video.pause();until=75}
+ requestAnimationFrame(advance)
+}
+speed.onclick=()=>{const slow=video.playbackRate===1;video.playbackRate=slow?.5:1;speed.setAttribute('aria-pressed',String(slow))}
+document.getElementById('full').onclick=()=>select(-1)
+video.onerror=()=>hint.textContent="Keep this page beside Watch-the-Clock-Bite-Phone.mp4, or open it in its checkout folder."
+video.src=location.pathname.toLowerCase().includes('/analysis/bite-review/')?'../../episodes/midnight/bite/assets/Watch-the-Clock-Bite-Phone.mp4':'Watch-the-Clock-Bite-Phone.mp4'
+advance()
+</script>
+</html>

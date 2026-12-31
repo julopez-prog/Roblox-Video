@@ -1,0 +1,40 @@
+{
+  "reference_samples": 51332,
+  "near_ids": [
+    10,
+    18,
+    22,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33
+  ],
+  "reference_counts": {
+    "readable_face": 25,
+    "close_hook": 7,
+    "early_cut": 15,
+    "giant": 13,
+    "recurring_hook": 17,
+    "signature": 22,
+    "role_visible": 11
+  },
+  "reference_group_frames": 106,
+  "reference_close_frames": 25,
+  "single_word_at_one_second": 27,
+  "unclear_at_one_second": 3,
+  "words_at_one_second": 4,
+  "dialogue_words": 205,
+  "speech_rows": 52,
+  "directed_changes": 36,
+  "subtitles": 70,
+  "subtitles_under_one_s": 50,
+  "subtitles_below_600ms": 12,
+  "subtitle_median_duration": 0.89,
+  "meme_count": 28,
+  "button_accent_start_s": 58.04,
+  "button_accent_threshold_s": 58.06,
+  "button_accent_peak_s": 58.19,
+  "quietest_encoded_20ms_dbfs": -46.02
+}

@@ -10,6 +10,8 @@ Find the current live film under Workspace.ClockBite.Film. The narrator tears do
 
 [Build and replay](episodes/midnight/bite/RECIPES.md) · [Script](episodes/midnight/bite/lines.txt) · [Effect placements](episodes/midnight/bite/sound-cues.csv) · [Motion and sound comparison](analysis/clock-cues/) · [Trend research](analysis/clock-cues/TRENDS.md)
 
+[Bite editorial review against 35 higher-like TikToks](analysis/bite-review/) · [Shot-by-shot review player](analysis/bite-review/review.html) · [Measured ranks](analysis/bite-review/comparison.csv)
+
 ## Earlier cut and its review
 
 **[Watch the Clock · ARG SPIDERMAN](episodes/midnight/arg/)** is the previous 75-second cut. [Watch the film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG-Phone.mp4) · [Studio model](episodes/midnight/arg/assets/ClockARG.rbxm) · [Storyboard](episodes/midnight/arg/assets/storyboard.jpg) · [Production notes](episodes/midnight/arg/RECIPES.md)

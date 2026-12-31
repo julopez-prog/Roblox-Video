@@ -4,6 +4,8 @@
 
 [Watch the master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/bite/assets/Watch-the-Clock-Bite.mp4) · [Phone copy](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/bite/assets/Watch-the-Clock-Bite-Phone.mp4) · [Roblox Studio model](assets/ClockBite.rbxm) · [SRT](assets/Watch-the-Clock-Bite.srt) · [Script by speaker and time](lines.txt) · [Build and replay](RECIPES.md)
 
+[Post-edit review against 35 higher-like TikToks](../../../analysis/bite-review/) · [Interactive notes](../../../analysis/bite-review/review.html)
+
 I got fireworks banned. That's why you're standing on a tongue.
 
 ![The opening three seconds](assets/first-three-seconds.jpg)
