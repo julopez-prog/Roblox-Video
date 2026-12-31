@@ -1,0 +1,29 @@
+{
+  "master": {
+    "input_i": "-14.16",
+    "input_tp": "-1.89",
+    "input_lra": "3.40",
+    "input_thresh": "-24.22",
+    "output_i": "-13.62",
+    "output_tp": "-1.65",
+    "output_lra": "2.90",
+    "output_thresh": "-23.68",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.38"
+  },
+  "effects": {
+    "silent_frames": 0,
+    "min_frame_rms_dbfs": -54.151,
+    "median_frame_rms_dbfs": -30.975
+  },
+  "music": {
+    "silent_frames": 0,
+    "min_frame_rms_dbfs": -70.126,
+    "median_frame_rms_dbfs": -31.488
+  },
+  "dialogue": {
+    "silent_frames": 849,
+    "min_frame_rms_dbfs": -130.0,
+    "median_frame_rms_dbfs": -30.414
+  }
+}

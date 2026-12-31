@@ -2,9 +2,15 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
-## Watch the Clock · Happy New Year 2027
+## Watch the Clock · Impact
 
-The active Studio module is Workspace.Clock2027.Film. The [replay and build instructions](episodes/midnight/2027/RECIPES.md) include the animated facial cards, original crowd gestures, local sound playback and word overlays. Keep all shared episode folders intact. For the 75-second live run use python preview.py from episodes/midnight/2027. For the final mix and color use either MP4. The [asset manifest](episodes/midnight/2027/manifest.csv) ties the new files and the reused inputs to checksums.
+Keep the full checkout. Use the [replay and capture guide](episodes/midnight/impact/RECIPES.md) and [game adapter notes](episodes/midnight/impact/boss/). In Untitled Experience, use Workspace.ClockImpact.Film for the 60 fps edit. The local player drives the Studio camera and PC audio from the same start. The editable file contains dormant boss modules. The film's procedural rig does not need hosted animation IDs.
+
+Use the 13-bit pose index with a separate validity signal. Verify a complete 0–4499 set before encoding. Run check.py and relight.py. A missing-frame retry that jumps between distant stages can inherit stale lighting even when its ID is correct. Warm the destination in separate Studio calls, recapture the flagged poses and inspect the frames on both sides of every dip. Keep the contact with the lens. Check the encoded files with release.py, audit.py and compare.py before uploading.
+
+## Earlier capture · Happy New Year 2027
+
+The earlier module is Workspace.Clock2027.Film. The [replay and build instructions](episodes/midnight/2027/RECIPES.md) include the animated facial cards, original crowd gestures, local sound playback and word overlays. Keep all shared episode folders intact. For the 75-second live run use python preview.py from episodes/midnight/2027. For the final mix and color use either MP4. The [asset manifest](episodes/midnight/2027/manifest.csv) ties the new files and the reused inputs to checksums.
 
 Confirm the selected place and keep one camera driver active. Scrub with require(workspace.Clock2027.Film).frame(74.93) in Edit mode after playback. The partial capture ranges are half-open. Check for stale layout overrides on a new capture. Use audit.py after release.py to check the encoded audio, voice margins and color windows.
 

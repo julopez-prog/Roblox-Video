@@ -1,8 +1,12 @@
 # Watch the Clock
 
-**[Current cut · Happy New Year 2027](2027/)** · [Replay](2027/RECIPES.md) · [Lines](2027/lines.txt) · [Acting](2027/MOTION.md) · [Model](2027/assets/Clock2027.rbxm) · [All 30 closing frames](2027/assets/final-second.jpg)
+**[Current cut · Impact](impact/)** · [Studio model](impact/assets/ClockImpact.rbxm) · [Script](impact/lines.txt) · [Replay](impact/RECIPES.md) · [Comparison](impact/REVIEW.md) · [New rules](../../context/RULEBOOK.md)
 
-Use Workspace.Clock2027.Film for this night shoot. The confession and the swallow share the same sneaker. The office and launch precede the spicy question. The final sky greeting replaces the old ten. James keeps his catch and the camera still takes the hit. Use the word-by-word color timing from the 2027 cut for future edits.
+Use Workspace.ClockImpact.Film for the revised night shoot. The physical rocket reaches an intact ceiling before either room opens to the sky. The 60 fps movie and the server-triggered game adapter have independent playback methods. Further creative decisions follow review of this cut.
+
+**[Earlier cut · Happy New Year 2027](2027/)** · [Replay](2027/RECIPES.md) · [Lines](2027/lines.txt) · [Acting](2027/MOTION.md) · [Model](2027/assets/Clock2027.rbxm) · [All 30 closing frames](2027/assets/final-second.jpg)
+
+Workspace.Clock2027.Film holds the prior edit. The confession and the swallow share the same sneaker. The office and launch precede the spicy question. The final sky greeting replaces the old ten. James keeps his catch and the camera still takes the hit. Use the word-by-word color timing from the 2027 cut for future edits.
 
 **[Previous cut · Bite](bite/)** · [Scene and timing](bite/RECIPES.md) · [Dialogue](bite/lines.txt) · [Acting](bite/acting.csv) · [Model](bite/assets/ClockBite.rbxm) · [Evidence](../../analysis/clock-cues/)
 

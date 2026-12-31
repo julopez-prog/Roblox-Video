@@ -1,0 +1,207 @@
+{
+  "acting": {
+    "voice_beats": 52,
+    "named_states": 29,
+    "change_beats": 36
+  },
+  "sections": {
+    "hook": {
+      "seconds": [
+        0,
+        2.2
+      ],
+      "people_2plus_pct": 0.0,
+      "close_pct": 37.88,
+      "previous_sat_luma": [
+        51.23,
+        41.67
+      ],
+      "impact_sat_luma": [
+        50.91,
+        41.16
+      ],
+      "with_speech": 19,
+      "louder_effects": 3
+    },
+    "classroom": {
+      "seconds": [
+        10.066,
+        14.36
+      ],
+      "people_2plus_pct": 86.05,
+      "close_pct": 0.0,
+      "previous_sat_luma": [
+        56.54,
+        29.6
+      ],
+      "impact_sat_luma": [
+        53.62,
+        56.01
+      ],
+      "with_speech": 32,
+      "louder_effects": 9
+    },
+    "restroom": {
+      "seconds": [
+        14.36,
+        18.9
+      ],
+      "people_2plus_pct": 65.44,
+      "close_pct": 0.0,
+      "previous_sat_luma": [
+        53.38,
+        44.85
+      ],
+      "impact_sat_luma": [
+        33.71,
+        67.2
+      ],
+      "with_speech": 37,
+      "louder_effects": 13
+    },
+    "rocket": {
+      "seconds": [
+        18.9,
+        22.94
+      ],
+      "people_2plus_pct": 71.6,
+      "close_pct": 0.82,
+      "previous_sat_luma": [
+        49.88,
+        35.2
+      ],
+      "impact_sat_luma": [
+        56.54,
+        35.6
+      ],
+      "with_speech": 23,
+      "louder_effects": 3
+    },
+    "arrival": {
+      "seconds": [
+        33,
+        34.89
+      ],
+      "people_2plus_pct": 0.0,
+      "close_pct": 89.47,
+      "previous_sat_luma": [
+        78.5,
+        19.44
+      ],
+      "impact_sat_luma": [
+        80.88,
+        16.38
+      ],
+      "with_speech": 12,
+      "louder_effects": 5
+    },
+    "hug": {
+      "seconds": [
+        37.73,
+        39.76
+      ],
+      "people_2plus_pct": 98.36,
+      "close_pct": 0.0,
+      "previous_sat_luma": [
+        50.08,
+        36.08
+      ],
+      "impact_sat_luma": [
+        49.76,
+        36.4
+      ],
+      "with_speech": 20,
+      "louder_effects": 0
+    },
+    "flinch": {
+      "seconds": [
+        43.39,
+        44.01
+      ],
+      "people_2plus_pct": 0.0,
+      "close_pct": 100.0,
+      "previous_sat_luma": [
+        94.01,
+        9.08
+      ],
+      "impact_sat_luma": [
+        93.3,
+        10.79
+      ],
+      "with_speech": 6,
+      "louder_effects": 3
+    },
+    "swallow": {
+      "seconds": [
+        47.9,
+        51.45
+      ],
+      "people_2plus_pct": 0.0,
+      "close_pct": 33.8,
+      "previous_sat_luma": [
+        92.75,
+        11.3
+      ],
+      "impact_sat_luma": [
+        92.66,
+        11.52
+      ],
+      "with_speech": 21,
+      "louder_effects": 3
+    },
+    "press": {
+      "seconds": [
+        54.54,
+        55.94
+      ],
+      "people_2plus_pct": 0.0,
+      "close_pct": 0.0,
+      "previous_sat_luma": [
+        68.39,
+        36.72
+      ],
+      "impact_sat_luma": [
+        64.38,
+        40.4
+      ],
+      "with_speech": 12,
+      "louder_effects": 3
+    },
+    "palate": {
+      "seconds": [
+        57.58,
+        58.96
+      ],
+      "people_2plus_pct": 0.0,
+      "close_pct": 0.0,
+      "previous_sat_luma": [
+        68.15,
+        46.72
+      ],
+      "impact_sat_luma": [
+        67.94,
+        46.77
+      ],
+      "with_speech": 0,
+      "louder_effects": 0
+    },
+    "finale": {
+      "seconds": [
+        70,
+        75
+      ],
+      "people_2plus_pct": 74.67,
+      "close_pct": 0.0,
+      "previous_sat_luma": [
+        51.34,
+        48.43
+      ],
+      "impact_sat_luma": [
+        51.48,
+        50.56
+      ],
+      "with_speech": 26,
+      "louder_effects": 3
+    }
+  }
+}

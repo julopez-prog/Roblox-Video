@@ -1,0 +1,59 @@
+{
+  "delivered_audio": {
+    "Watch-the-Clock-Impact.mp4": {
+      "windows_20ms": 3750,
+      "silent": 0,
+      "quietest_dbfs": -46.15,
+      "longest_at_or_below_minus_40_seconds": 0.14
+    },
+    "Watch-the-Clock-Impact-Phone.mp4": {
+      "windows_20ms": 3750,
+      "silent": 0,
+      "quietest_dbfs": -46.15,
+      "longest_at_or_below_minus_40_seconds": 0.14
+    }
+  },
+  "speech_100ms": {
+    "0-75": {
+      "active_bins": 524,
+      "speech_over_music_db": 8.27,
+      "speech_over_effects_db": 5.9,
+      "effects_louder_bins": 89
+    },
+    "0-70": {
+      "active_bins": 498,
+      "speech_over_music_db": 8.31,
+      "speech_over_effects_db": 5.8,
+      "effects_louder_bins": 86
+    },
+    "70-75": {
+      "active_bins": 26,
+      "speech_over_music_db": 7.65,
+      "speech_over_effects_db": 7.57,
+      "effects_louder_bins": 3
+    },
+    "54.5-56": {
+      "active_bins": 13,
+      "speech_over_music_db": 6.65,
+      "speech_over_effects_db": 3.92,
+      "effects_louder_bins": 3
+    },
+    "61.1-62.3": {
+      "active_bins": 11,
+      "speech_over_music_db": 6.15,
+      "speech_over_effects_db": 6.89,
+      "effects_louder_bins": 1
+    }
+  },
+  "framing": {
+    "total": 4500,
+    "at_least_two": 1895,
+    "close": 559
+  },
+  "captions": {
+    "words": 210,
+    "frames_with_highlight": 3706,
+    "red_frames": 263
+  },
+  "cue_source_files": 21
+}

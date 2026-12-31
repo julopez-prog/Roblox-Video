@@ -1,0 +1,23 @@
+metric,cohort_summary,previous,impact,H,L,H_Q1,H_Q3,pct_H_at_or_below_impact
+seconds,median,75.0,75.0,124.0,121.333,79.625,144.667,20.0
+cpm,median,36.8,33.6,34.715,38.026,23.286,40.215,45.714
+median_hold,median,1.0,1.333,1.583,1.417,1.208,2.021,34.286
+hold3_pct,median,26.222,32.889,17.874,14.018,11.288,48.068,65.714
+moved_pct,median,79.015,84.947,74.63,66.918,58.706,85.902,74.286
+motion50,median,9.174,13.455,5.256,3.974,3.156,6.895,100.0
+motion90,median,69.385,86.233,22.047,19.693,15.921,39.016,97.143
+residual50,median,5.564,6.655,2.615,2.189,1.93,4.114,100.0
+saturation,median,58.907,58.724,45.599,43.117,40.369,50.125,88.571
+luma,median,36.079,38.322,47.067,51.234,41.254,52.816,17.143
+hook_sat,median,50.055,49.819,42.457,40.685,37.37,49.362,80.0
+hook_luma,median,42.283,41.705,47.067,55.28,42.368,57.676,22.857
+hook_cuts,median,2,2,0.0,1.0,0.0,1.0,100.0
+group_pct,"mean, unlike sampling",43.556,42.111,43.265,41.633,28.571,57.143,
+close_est_pct,"mean, unlike sampling",13.2,12.422,10.204,8.571,0.0,14.286,
+early_cut,percent,,,42.857,60.0,,,
+close_hook,percent,,,20.0,20.0,,,
+readable_face,percent,,,71.429,62.857,,,
+role_visible,percent,,,31.429,51.429,,,
+id_marker,percent,,,5.714,22.857,,,
+shares_per_1000,median,,,3.94,0.766,,,
+saves_per_1000,median,,,7.312,3.463,,,

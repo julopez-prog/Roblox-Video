@@ -1,6 +1,35 @@
 # Short film rulebook
 
-## Current direction · Watch the Clock, Happy New Year 2027
+## Current direction · Watch the Clock, Impact
+
+Use [ClockImpact](../episodes/midnight/impact/) in the approved edit place. Keep the prior night cut intact. The [build guide](../episodes/midnight/impact/RECIPES.md), [cue sheet](../episodes/midnight/impact/sound-cues.csv), [brief images](../episodes/midnight/impact/assets/brief/) and [70-post comparison](../episodes/midnight/impact/REVIEW.md) document this revision. Get the user's decision on the review before starting another creative pass.
+
+### Give every consequence a visible cause
+
+1. Write down the physical state entering each shot. Include who holds each prop, its direction, what blocks it, light sources and damage carried in from the previous shot. When two actions share an object, designate one animation as its owner. Keep the other effect's launch prop hidden. A single accidental shell can cover the actor's eyes and break the gag.
+2. For a breakable room, inspect the widest view and the most elevated angle before launch. The ceiling should reach both walls and cover the whole camera frustum. A decorative strip over a black void fails the check. Attach lamps and signs to surviving supports. Preserve enough edge detail to show how far the damage extends.
+3. Use a single timestamp for contact. Before it the avatar holds or releases a projectile, the projectile travels visibly and the surface stays intact. At contact align the tip, crack, sound transient and lens impulse. Only then separate panels outward, reveal sky, throw fragments and allow them to fall. The last shot in that room keeps the fragments, fire and remaining roof edges. Check the frame before impact, the impact frame, two frames later, mid-fall and the next shot.
+4. Tie reactions to the environment. Indoor lamp cords and signs have fixed pivots. The washroom floor is wet, so ripple the reflected light. Move outdoor canopies when the street is hit. The mouth gets a palate impact. Preserve teeth, tongue, shoe and the trapped tower from the opening. Keep rivers, outdoor trees and exterior sunlight out of enclosed sets where they have no cause.
+5. Give the viewer a reliable direction. Eric warns, the MC turns, the camera finds the tower and pulls back, the rocket turns, then the camera finds the victim. Preserve left and right during the return. On the second warning leave room to see the duck and the different victim. The dial must leave the tower before James can catch it. The greeting must clear Aria's mistake.
+
+### Smooth motion and readable action
+
+1. Author poses as functions of elapsed seconds. The preview follows wall time and may skip samples. Capture i at i/60 for a 60 Hz master. Never fill a missing index by copying its neighbor. Keep sound and captions on edit time when speeding up an arm swing. Speed up the approach where it helps, then use real time for the collision.
+2. Give a moving camera a destination. Aim at a named subject with a stable horizon before adding jitter. Use a slow push for recognition, quicker travel between subjects and a held expression for the punchline. Current footage already has large screen movement. A doubling of camera travel can move the joke out of the crop. Check a phone-size render with captions.
+3. Recompute shake from the base shot every frame. Use two downward frames at 60 Hz, rebound, then a horizontally weighted 1.2-second decay. Let smaller details outlast the camera. Use a separate shorter 600 ms pulse for the entrance. Hold only the boss for 45 ms. In gameplay keep controls enabled, restore any offset before the next camera update, use a reduced-motion preference and restore audio levels exactly.
+4. Follow the actor through the pose. Preserve the original face through anticipation, hit the reaction on the change in meaning and keep the pupils visible long enough to read. The spider locks its attention on the spark, blinks on one side and recoils into wide eyes. Never alternate facial cards simply because the camera is moving. Crowd members react to what they can see.
+5. Separate night from underexposure. Keep the sky dark and use local light on cheeks, hands, colored clothing and the scorecard. Compare those areas to the original classroom still. A hot ember may clip briefly. If the face disappears into it, pull down the practical light first. A red desk alert follows the actual button press. Leave a recognizable unlit beacon in the setup.
+6. Firework lettering has to survive a phone-size preview. Use one color per word, spark cores with a dark edge, and a clear gap between words. Start above the clock after the catch. Travel overhead to clear the crowd action. Bring it back larger while the windows burn. Keep the street, fleeing crowd and camera-bound rocket readable in that order.
+
+### Voice, sound and verification
+
+1. Keep a single approved narrator source and a clean stem for each line. Preserve the original performance when rewriting a clause. Compare the dry join against both neighboring lines on headphones and a small speaker. A pitch adjustment can match register without matching the voice. Flag any remaining timbre change and retain the original for a later pickup.
+2. Place cue attacks by listening and reading the waveform. Subtract MP3 lead-in, account for playback rate and preserve a short handle for the fade. Trigger the classroom cheer on “Extra.” Hand it directly to the faster baby cheer on “Twelve.” Clear the latter when James starts. Use a recognizable alert once when the spider flinches. If a consonant disappears under an effect, reduce the accent before raising the entire voice bus.
+3. Duck by multiplying the saved gains. Apply 10^(−12/20) during the warning. Keep a continuous floor of music and location sound. Restore gain smoothly at landing. Solo the dialogue, music and effects, then check the sum. Test decoded AAC as well as the source stems. Check windows of 20 ms for silence and 100 ms for speech masking.
+4. After capture, check index coverage, duplicate neighbors and rapid brightness reversals. A correct frame code can accompany stale lighting. Inspect the surrounding frames, warm the destination pose across separate render updates and fetch it again. Recheck on the encoded copy. Record the actual exception when an intentional object fills the lens. Archive the trigger coordinates and retake procedure.
+5. Compare with the same detector, frame cadence, crop and sample definition. Keep foreground motion separate from an interpretation of camera intent. A face visible at three sampled instants does not measure emotion. Reference visual samples do not establish sound preferences, retention or plot quality. Record stronger and weaker moments by time and avoid claims that a cohort median guarantees reach.
+
+## Previous direction · Watch the Clock, Happy New Year 2027
 
 Use the [2027 film](../episodes/midnight/2027/) and Workspace.Clock2027.Film as the starting point. Keep earlier versions available for review. The [recipe and equations](../episodes/midnight/2027/RECIPES.md), [facial drawings and movement research](../episodes/midnight/2027/MOTION.md), [cue decisions](../episodes/midnight/2027/sound-cues.csv) and [edit review](../analysis/bite-review/) explain how the rules below affect this film.
 

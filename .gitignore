@@ -25,3 +25,6 @@ work/
 
 !episodes/midnight/2027/assets/*.wav
 !episodes/midnight/2027/assets/*.mp4
+
+!episodes/midnight/impact/assets/*.wav
+!episodes/midnight/impact/assets/*.mp4

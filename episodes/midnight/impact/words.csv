@@ -1,0 +1,211 @@
+line,speaker,start,end,word,context,highlight_index
+1,mc,0.0,0.12,In,"In this town,",0
+1,mc,0.12,0.34,this,"In this town,",1
+1,mc,0.34,0.86,"town,","In this town,",2
+1,mc,0.86,0.99,I,I,0
+1,mc,0.99,1.16,got,got,0
+1,mc,1.16,1.59,fireworks,fireworks,0
+1,mc,1.59,1.96,banned.,banned.,0
+2,mc,2.03,2.29,That's,That's why you're,0
+2,mc,2.29,2.86,why,That's why you're,1
+2,mc,2.86,3.03,you're,That's why you're,2
+2,mc,3.03,3.34,standing,standing on a,0
+2,mc,3.34,3.47,on,standing on a,1
+2,mc,3.47,3.57,a,standing on a,2
+2,mc,3.57,3.95,tongue.,tongue.,0
+3,mc,4.15,4.29,A,A year earlier.,0
+3,mc,4.29,4.63,year,A year earlier.,1
+3,mc,4.63,5.11,earlier.,A year earlier.,2
+4,mc,5.22,5.47,That's,"That's Eric,",0
+4,mc,5.47,6.12,"Eric,","That's Eric,",1
+4,mc,6.12,6.26,my,my best friend.,0
+4,mc,6.26,6.52,best,my best friend.,1
+4,mc,6.52,6.89,friend.,my best friend.,2
+5,mc,7.05,7.3,Wave,Wave back.,0
+5,mc,7.3,7.65,back.,Wave back.,1
+6,mc,7.94,8.21,Every,"Every New Year's,",0
+6,mc,8.21,8.35,New,"Every New Year's,",1
+6,mc,8.35,8.79,"Year's,","Every New Year's,",2
+6,mc,8.79,8.9,the,the whole street,0
+6,mc,8.9,9.15,whole,the whole street,1
+6,mc,9.15,9.34,street,the whole street,2
+6,mc,9.34,9.53,went,went off.,0
+6,mc,9.53,9.85,off.,went off.,1
+7,mc,9.93,10.29,Even,Even our classroom.,0
+7,mc,10.29,10.45,our,Even our classroom.,1
+7,mc,10.45,10.94,classroom.,Even our classroom.,2
+8,teacher,11.0,11.34,Five,Five plus five?,0
+8,teacher,11.34,11.53,plus,Five plus five?,1
+8,teacher,11.53,11.81,five?,Five plus five?,2
+9,class,11.95,12.38,BOOM!,BOOM!,0
+10,principal,12.6,13.07,Ten.,Ten.,0
+10,principal,13.07,13.36,Extra,Extra credit,0
+10,principal,13.36,13.68,credit,Extra credit,1
+10,principal,13.68,13.77,for,for the ceiling.,0
+10,principal,13.77,13.86,the,for the ceiling.,1
+10,principal,13.86,14.16,ceiling.,for the ceiling.,2
+11,mc,14.45,14.76,Twelve,Twelve launchers,0
+11,mc,14.76,15.03,launchers,Twelve launchers,1
+11,mc,15.03,15.14,in,in the bathroom.,0
+11,mc,15.14,15.29,the,in the bathroom.,1
+11,mc,15.29,15.9,bathroom.,in the bathroom.,2
+12,mc,16.0,16.2,Meet,"Meet James,",0
+12,mc,16.2,16.57,"James,","Meet James,",1
+12,mc,16.57,16.73,our,our janitor.,0
+12,mc,16.73,17.26,janitor.,our janitor.,1
+13,james,17.33,17.5,I,I JUST mopped,0
+13,james,17.5,17.8,JUST,I JUST mopped,1
+13,james,17.8,18.06,mopped,I JUST mopped,2
+13,james,18.06,18.26,that,that ceiling!,0
+13,james,18.26,18.82,ceiling!,that ceiling!,1
+14,eric,19.0,19.4,Watch,Watch the clock!,0
+14,eric,19.4,19.52,the,Watch the clock!,1
+14,eric,19.52,19.89,clock!,Watch the clock!,2
+15,mc,20.08,20.25,I,I watched the clock.,0
+15,mc,20.25,20.51,watched,I watched the clock.,1
+15,mc,20.51,20.67,the,I watched the clock.,2
+15,mc,20.67,21.03,clock.,I watched the clock.,3
+16,mc,21.22,21.41,His,His rocket watched me.,0
+16,mc,21.41,21.75,rocket,His rocket watched me.,1
+16,mc,21.75,22.09,watched,His rocket watched me.,2
+16,mc,22.09,22.34,me.,His rocket watched me.,3
+17,mc,22.93,23.12,I,I took my last eyebrow,0
+17,mc,23.12,23.32,took,I took my last eyebrow,1
+17,mc,23.32,23.48,my,I took my last eyebrow,2
+17,mc,23.48,23.71,last,I took my last eyebrow,3
+17,mc,23.71,24.3,eyebrow,I took my last eyebrow,4
+17,mc,24.3,24.42,to,to the president.,0
+17,mc,24.42,24.54,the,to the president.,1
+17,mc,24.54,25.04,president.,to the president.,2
+18,mc,25.18,25.38,Ban,Ban fireworks NOW!,0
+18,mc,25.38,25.78,fireworks,Ban fireworks NOW!,1
+18,mc,25.78,26.04,NOW!,Ban fireworks NOW!,2
+20,mc,26.95,27.49,Forever!,Forever!,0
+21,president,27.61,27.98,Done.,Done.,0
+22,mc,28.07,28.25,Next,"Next December,",0
+22,mc,28.25,28.64,"December,","Next December,",1
+22,mc,28.64,28.79,our,our timekeeper,0
+22,mc,28.79,29.19,timekeeper,our timekeeper,1
+22,mc,29.19,29.52,Aria,Aria called.,0
+22,mc,29.52,29.8,called.,Aria called.,1
+23,aria,29.91,30.05,How,How many hands,0
+23,aria,30.05,30.3,many,How many hands,1
+23,aria,30.3,30.59,hands,How many hands,2
+23,aria,30.59,30.7,does,does a clock have?,0
+23,aria,30.7,30.82,a,does a clock have?,1
+23,aria,30.82,31.1,clock,does a clock have?,2
+23,aria,31.1,31.46,have?,does a clock have?,3
+24,mc,31.59,31.94,Two.,Two.,0
+25,aria,32.08,32.69,Then,Then whose,0
+25,aria,32.69,32.92,whose,Then whose,1
+25,aria,32.92,33.02,are,are the,0
+25,aria,33.02,33.12,the,are the,1
+25,aria,33.12,33.39,other,other eight?,0
+25,aria,33.39,33.77,eight?,other eight?,1
+26,mc,34.19,34.57,Mr.,"Mr. President,",0
+26,mc,34.57,35.18,"President,","Mr. President,",1
+26,mc,35.18,35.38,where's,where's our,0
+26,mc,35.38,35.49,our,where's our,1
+26,mc,35.49,35.8,defense,defense system?,0
+26,mc,35.8,36.19,system?,defense system?,1
+27,president,36.36,36.5,You,You made me ban it.,0
+27,president,36.5,36.75,made,You made me ban it.,1
+27,president,36.75,37.03,me,You made me ban it.,2
+27,president,37.03,37.3,ban,You made me ban it.,3
+27,president,37.3,37.66,it.,You made me ban it.,4
+28,mc,37.73,38.21,Everybody,Everybody grabbed somebody,0
+28,mc,38.21,38.44,grabbed,Everybody grabbed somebody,1
+28,mc,38.44,38.84,somebody,Everybody grabbed somebody,2
+28,mc,38.84,38.97,to,to hug and,0
+28,mc,38.97,39.16,hug,to hug and,1
+28,mc,39.16,39.31,and,to hug and,2
+28,mc,39.31,39.6,cry,cry to!,0
+28,mc,39.6,39.76,to!,cry to!,1
+29,mc,39.82,39.97,You,You grabbed James.,0
+29,mc,39.97,40.2,grabbed,You grabbed James.,1
+29,mc,40.2,40.57,James.,You grabbed James.,2
+30,james,40.66,40.92,That's,That's my mop.,0
+30,james,40.92,41.07,my,That's my mop.,1
+30,james,41.07,41.41,mop.,That's my mop.,2
+31,mc,41.54,41.76,Then,Then the fireworks,0
+31,mc,41.76,41.91,the,Then the fireworks,1
+31,mc,41.91,42.3,fireworks,Then the fireworks,2
+31,mc,42.3,42.52,shop,shop caught fire.,0
+31,mc,42.52,42.78,caught,shop caught fire.,1
+31,mc,42.78,43.14,fire.,shop caught fire.,2
+32,mc,43.39,43.53,It,It flinched.,0
+32,mc,43.53,44.0,flinched.,It flinched.,1
+33,aria,44.16,44.36,Check,Check your garages!,0
+33,aria,44.36,44.51,your,Check your garages!,1
+33,aria,44.51,45.08,garages!,Check your garages!,2
+34,mc,45.22,45.39,I,I tore up the ban!,0
+34,mc,45.39,45.59,tore,I tore up the ban!,1
+34,mc,45.59,45.73,up,I tore up the ban!,2
+34,mc,45.73,45.85,the,I tore up the ban!,3
+34,mc,45.85,46.4,ban!,I tore up the ban!,4
+34,mc,46.4,46.71,Forty,Forty thousand,0
+34,mc,46.71,47.07,thousand,Forty thousand,1
+34,mc,47.07,47.33,EMPTY,EMPTY garages!,0
+34,mc,47.33,47.93,garages!,EMPTY garages!,1
+35,mc,48.0,48.46,Eric!,Eric! Aim UP!,0
+35,mc,48.46,48.63,Aim,Eric! Aim UP!,1
+35,mc,48.63,49.01,UP!,Eric! Aim UP!,2
+36,mc,49.12,49.28,We,We made it mad.,0
+36,mc,49.28,49.48,made,We made it mad.,1
+36,mc,49.48,49.61,it,We made it mad.,2
+36,mc,49.61,50.07,mad.,We made it mad.,3
+37,mc,50.18,50.31,It,It swallowed Earth.,0
+37,mc,50.31,50.75,swallowed,It swallowed Earth.,1
+37,mc,50.75,51.08,Earth.,It swallowed Earth.,2
+38,mc,51.81,51.98,And,And that's your shoe.,0
+38,mc,51.98,52.2,that's,And that's your shoe.,1
+38,mc,52.2,52.32,your,And that's your shoe.,2
+38,mc,52.32,52.8,shoe.,And that's your shoe.,3
+39,president,52.94,53.22,Those,Those aren't fireworks.,0
+39,president,53.22,53.49,aren't,Those aren't fireworks.,1
+39,president,53.49,54.37,fireworks.,Those aren't fireworks.,2
+40,mc,54.54,54.73,He,He finally pressed it.,0
+40,mc,54.73,55.36,finally,He finally pressed it.,1
+40,mc,55.36,55.71,pressed,He finally pressed it.,2
+40,mc,55.71,55.94,it.,He finally pressed it.,3
+41,president,56.1,56.3,They're,They're nuclear missiles.,0
+41,president,56.3,56.92,nuclear,They're nuclear missiles.,1
+41,president,56.92,57.48,missiles.,They're nuclear missiles.,2
+42,spider,58.99,59.39,Why,Why is it spicy?,0
+42,spider,59.39,59.53,is,Why is it spicy?,1
+42,spider,59.53,59.65,it,Why is it spicy?,2
+42,spider,59.65,60.43,spicy?,Why is it spicy?,3
+43,mc,61.1,61.25,It,It sneezed us,0
+43,mc,61.25,61.58,sneezed,It sneezed us,1
+43,mc,61.58,61.68,us,It sneezed us,2
+43,mc,61.68,61.84,back,back into orbit.,0
+43,mc,61.84,62.01,into,back into orbit.,1
+43,mc,62.01,62.33,orbit.,back into orbit.,2
+44,james,62.4,62.54,I'm,I'm not mopping space.,0
+44,james,62.54,62.73,not,I'm not mopping space.,1
+44,james,62.73,63.13,mopping,I'm not mopping space.,2
+44,james,63.13,63.69,space.,I'm not mopping space.,3
+45,mc,63.81,64.05,Next,Next New Year's!,0
+45,mc,64.05,64.19,New,Next New Year's!,1
+45,mc,64.19,64.75,Year's!,Next New Year's!,2
+46,aria,64.82,65.28,Three!,Three!,0
+46,aria,65.28,65.73,Two!,Two!,0
+46,aria,65.73,66.12,One!,One!,0
+47,eric,66.34,66.72,Watch,Watch the clock!,0
+47,eric,66.72,66.85,the,Watch the clock!,1
+47,eric,66.85,67.29,clock!,Watch the clock!,2
+48,mc,67.47,67.63,This,This time I ducked.,0
+48,mc,67.63,67.85,time,This time I ducked.,1
+48,mc,67.85,68.05,I,This time I ducked.,2
+48,mc,68.05,68.45,ducked.,This time I ducked.,3
+49,mc,68.66,68.85,Big,Big Ben didn't.,0
+49,mc,68.85,69.14,Ben,Big Ben didn't.,1
+49,mc,69.14,69.55,didn't.,Big Ben didn't.,2
+50,mc,70.68,70.92,So,So who do we ban?,0
+50,mc,70.92,71.11,who,So who do we ban?,1
+50,mc,71.11,71.2,do,So who do we ban?,2
+50,mc,71.2,71.36,we,So who do we ban?,3
+50,mc,71.36,71.78,ban?,So who do we ban?,4
+51,mc,71.99,72.48,Eric?,Eric?,0
+52,mc,72.79,73.54,ARIA?!,ARIA?!,0
+53,mc,73.98,74.45,DUCK!,DUCK!,0

@@ -4,9 +4,15 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Watch the Clock · Impact](episodes/midnight/impact/)** · [Master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/impact/assets/Watch-the-Clock-Impact.mp4) · [Phone](episodes/midnight/impact/assets/Watch-the-Clock-Impact-Phone.mp4) · [Studio](episodes/midnight/impact/assets/ClockImpact.rbxm) · [Review against 70 TikToks](episodes/midnight/impact/REVIEW.md)
+
+The 75-second cut uses Workspace.ClockImpact.Film. Follow the chalk rocket from the teacher's hand to the ceiling. Look for the dial warning at 33.00, the red office light at 55.27 and the colored 2027 greeting over James's catch. [Replay and formulas](episodes/midnight/impact/RECIPES.md) · [Boss modules](episodes/midnight/impact/boss/) · [Asset index](episodes/midnight/impact/manifest.csv)
+
+## Previous night cut
+
 **[Watch the Clock · Happy New Year 2027](episodes/midnight/2027/)** · [Watch the master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/2027/assets/Watch-the-Clock-2027.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/2027/assets/Watch-the-Clock-2027-Phone.mp4) · [Studio model](episodes/midnight/2027/assets/Clock2027.rbxm) · [Storyboard](episodes/midnight/2027/assets/storyboard.jpg)
 
-Open Workspace.Clock2027.Film for the latest 75 seconds. The President fires before the spider complains. James catches the clock, Aria scatters the street and the last firework hits the camera as the shops collapse.
+Open Workspace.Clock2027.Film for the earlier 30 fps cut. The President fires before the spider complains. James catches the clock, Aria scatters the street and the last firework hits the camera as the shops collapse.
 
 [Replay and formulas](episodes/midnight/2027/RECIPES.md) · [Acting research](episodes/midnight/2027/MOTION.md) · [Word cues](episodes/midnight/2027/words.csv) · [Sound placements](episodes/midnight/2027/sound-cues.csv) · [Verified files](episodes/midnight/2027/manifest.csv) · [Checks](episodes/midnight/2027/audit.json)
 
