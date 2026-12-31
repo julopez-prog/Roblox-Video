@@ -1,0 +1,2 @@
+id,seconds,width,height,fps,cuts,median_shot_s,share_ge3_pct,move_pct,median_widths_s,p90_widths_s,sat,luma,lufs,true_peak,lra,longest_quiet_s,sha256
+Watch-the-Clock-Opening,8.5,1080,1920,30,0,8.5,100.0,100.0,0.076,0.139,0.413,0.481,-15.12,-1.83,2.10,0.08,65d5c61f088c95a46c90f938cfe31878437259ce84e12f39bb9a97514c9ce851

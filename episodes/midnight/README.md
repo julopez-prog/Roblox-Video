@@ -14,4 +14,29 @@ The first picture pairs the narrator with the fireworks ban. Use three New Year'
 
 The requested [YouTube reference](https://www.youtube.com/watch?v=3PsGhEHfYdk) is for cosmic scale and eerie timing. Direct playback was unavailable. Design an original spider with long jointed legs, a ring of eyes and a gigantic mouth. No source footage or soundtrack is needed.
 
-Target about one minute in English at 9:16. The script is a proposed cut. The lesson from the ending is up to the audience.
+Target about one minute in English at 9:16. The script was approved for an opening test. Only the street opening has been produced. The lesson from the ending is up to the audience.
+
+## Street opening • review cut
+
+[Watch the 8.5-second take](assets/Watch-the-Clock-Opening.mp4) · [Studio model](assets/WatchTheClock.rbxm) · [Frame sheet](assets/continuity.jpg) · [Script](script.txt) · [Study](../../analysis/) · [Build notes](../../TOOLS.md)
+
+> In this town, on New Year’s Eve, it’s illegal to set off fireworks. That’s my fault. They used to be everywhere. In the street.
+
+| Time | Picture | Sound and performance |
+|---|---|---|
+| 0–0.94 | A singed kid holds the crossed-out rocket. His eyes and mouth open wide at 0.20. | A small clack under the first line. Start on the kid. Keep the sign readable on mute. |
+| 0.94–2.09 | The camera clears his shoulders. The seller comes out from the fireworks shop. Eric arrives wearing ear defenders. | One tower bell on New Year’s Eve. Both witnesses walk into place. |
+| 2.09–4.46 | The kid punches up the sign. Eric spots the rocket in his own hand and hides it behind his back. | A double stamp on “illegal.” The quick look is the clue for the later misfire. |
+| 4.46–5.52 | Both witnesses turn toward him. He drops the sign to his side, sweats and offers a guilty grin. | Clear space for “That’s my fault.” The accusation starts with a 0.15-second turn, followed by shoulders. |
+| 5.52–6.86 | Clock hands spin back. The sign shrinks away. “LAST YEAR” marks the move into the memory. | Reversed bell, accelerating ticks, then whistle. Everyone looks up before the first burst. |
+| 6.86–8.50 | Four bursts in red, cyan, gold and pink frame the tower. All three cheer and jump. | Crackle and crowd behind the final words. Next line on approval is “In math class.” |
+
+### Checks on this file
+
+- H.264 portrait, 1080 × 1920, 30 fps, 255 unique capture times, 8.50 s. Central 456 × 812 Studio viewport crop was sharpened and upscaled. Captions were drawn at final size. No interpolated frames. Both stereo audio and video run 8.50 s. Full decode passed.
+- [Camera measurements](layout.csv) put at least two projected heads inside the horizontal crop with half a head of margin in 229/255 frames (89.8%). All three qualify in 222 frames. This geometric check does not measure occlusion. See the [quarter-second review](assets/continuity.jpg). Maximum projected head height was 15.6%, with no close-ups at the 30% threshold. Vertical FOV ran from 57.9° to 63.0°.
+- One continuous camera path. The [same detector used on the nine references](../../analysis/renders.csv) found no cut candidates. Motion p50/p90 was .076/.139 widths per second. Median saturation .413, luma .481. The encoded mix measured −15.12 LUFS-I and −1.83 dBTP. The final firework fill rises gradually and keeps faces visible.
+- [Caption text](assets/opening.srt) matches the first four lines. Original Sound recordings are [narration](assets/narration.wav), [street](assets/street.wav) and [foley](assets/foley.wav). The [timed effects stem](assets/effects.wav) and [mix](assets/mix.wav) are separate. No source-video audio or music. The Studio scene itself is silent. Audio, flashback label and captions are added in assembly.
+- The [Luau source](Opening.luau) contains the map, four clock faces, characters, expressions, props, light, camera, action and effects. The model contains a baked pose and the controller. It was serialized and read back through Studio. The street is in the live Untitled Experience edit window. No Roblox publish is part of this delivery.
+
+The next decision is the director’s review of the first three seconds, the characters and the pace. Keep this cut available if the direction changes.

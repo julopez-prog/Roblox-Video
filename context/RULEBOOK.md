@@ -21,3 +21,12 @@ The [supplied checklist](references/story-checklist.png) is the visual reference
 - Make an original design when a link is supplied for mood or scale. Use the user's existing assets where appropriate. Keep slapstick effects fictional.
 - Check the opening every quarter second, every shot change, silhouettes, readable captions, dialogue timing, sound levels and the encoded file. Retain the previous approved version.
 - Use the vendored [workflow](../skills/roblox-in-this-town/SKILL.md) and its eleven references for the detailed production process.
+
+## Direction for this series
+
+- Read the [nine-video study](../analysis/README.md) and the relevant skill chapters before building. Preserve the live Studio workflow. Make the first location a finished 5–15 second review clip. Wait for approval of that clip before producing the rest.
+- Show a face and a story clue on frame one, then travel out to full bodies and street scale. No introduction card. Avoid unnecessary changes of angle, miniature-looking overhead views and camera blur. Use one continuous move where the scene allows it.
+- Aim for at least 44% of time with two or more people in frame and at most 7% close-ups. A close-up starts at a head height of 30% of the vertical frame. Count how much of the head remains in the crop and visually verify occlusion.
+- Each person has a job, a prop or a relationship. Keep bodies solid. Pose from planted feet. Make turns decisive, usually 0.12–0.20 seconds for the head. The shoulders follow the head. Avoid background reactions that miss the initiating action.
+- Give each character a distinct readable silhouette and an original high-resolution face card. Change expression at turning points. Avoid rapid alternation, late texture loads or flashing bodies. Use natural light and enough fill to read the eyes.
+- Check the portrait export, audio and captions together. Save all reusable assets and review outputs with the episode. Record measured values separately from goals.

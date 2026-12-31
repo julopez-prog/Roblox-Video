@@ -4,7 +4,9 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
-**[Watch the Clock](episodes/midnight/README.md)** follows Eric, his friend and the president over three New Year's celebrations. See the [script](episodes/midnight/script.txt).
+**[Watch the Clock](episodes/midnight/README.md)** follows Eric, his friend and the president over three New Year's celebrations. See the [script](episodes/midnight/script.txt). The first street scene is ready for review.
+
+[Watch the opening](episodes/midnight/assets/Watch-the-Clock-Opening.mp4) · [Roblox model](episodes/midnight/assets/WatchTheClock.rbxm) · [Frame sheet](episodes/midnight/assets/continuity.jpg) · [Reference analysis](analysis/) · [Nine original files](references/tiktok/)
 
 ## Archive
 

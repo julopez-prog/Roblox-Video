@@ -1,9 +1,42 @@
-# Tool notes
+# Studio production notes
 
-Use the connected Roblox Studio session for live Studio work. Identify the place by name and verify edit mode. Untitled Experience was the user's chosen place for the connection test. Other open places are separate projects.
+**Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
-The earlier Me Is 47 episode used Blender, a custom GPU render, and FFmpeg for assembly. Its approved look uses classic yellow heads, rigid block limbs, a studded world, gameplay chat, a hotbar and a readable timer.
+## Watch the Clock
 
-For each new episode, preserve the source script, target runtime, format, style and callbacks in its folder. Record tool changes and quality checks there. Keep renders and intermediate recordings outside Git. Verify the final duration and streams with ffprobe and decode the full file with FFmpeg.
+The [model](episodes/midnight/assets/WatchTheClock.rbxm) is a Studio-serialized snapshot of the original folder, with its complete controller. Studio also has the same scene in Workspace under WatchTheClock. The preview is framed for a central portrait crop. No uploaded image IDs, avatar joint changes, external packages or live game scripts are required. The rig parts are anchored and moved around authored pivots. The controller changes time of day, ambient colors and the editor camera to stage the shot. Use a separate edit place for experimentation.
 
-For a new session, open this repository as the project root so AGENTS.md is discoverable.
+In Edit mode with the folder in Workspace, use the command bar to inspect the pose at a time in seconds. This rebuilds the baked preview on first use of an imported copy. Leave the named folder at its authored coordinates.
+
+```lua
+local shot = require(workspace.WatchTheClock.Opening)
+shot.frame(2.56)
+workspace.CurrentCamera.CameraType = Enum.CameraType.Fixed
+```
+
+The controller is silent. Use the MP4 for the finished mix and captions. The normal live player is the edit-time renderer, not Roblox game Play mode.
+
+### Rebuilding the preview
+
+On the Studio machine install Python 3.12, Pillow, NumPy, soundfile, SciPy, OpenCV Python, FFmpeg and ffprobe. StudioMCP is selected from the current Roblox Studio installation. Set STUDIO_MCP to its executable if Studio versions differ. Set CLOCK_PLACE only after confirming the correct edit place. Arial Black comes from Windows. CLOCK_FONT may select another installed bold typeface. The project does not redistribute system fonts.
+
+Work inside `episodes/midnight`. Preserve the last approved preview before replacing it. The load and stills commands regenerate only the marked project folder from source. Preserve any manual changes first. A clean work/frames directory gives a fresh render.
+
+```powershell
+python studio.py stills
+python studio.py render 0 254
+python export_model.py
+python mix.py
+python finish.py
+python audit.py
+```
+
+- Use `python studio.py play` for one live silent preview in the Edit viewport. `python studio.py load` installs the build without rendering. The renderer can resume missing frames or recapture an inclusive range. It restores the original editor quality level and leaves the camera Fixed.
+- Level 21 capture took about 0.60 s per frame in the opening test. Capture was 838 × 812. The central crop was 456 × 812. The final video is upscaled. Text is drawn directly at delivery resolution. The strip is for acting and caption checks. The layout CSV stores seconds, vertical field of view, eye height and projected head x, y and height in fractions of the portrait view.
+- The scene origin is (0, 130, −300). The camera looks toward negative Z. The 15-stud road has 7.5-stud sidewalks. The three roles are the narrator at street center, Eric on screen right and the seller on screen left. The tower stands roughly 54 studs down the road. The shop, clock and characters are named models.
+- From the repository root, `python tools/measure.py` builds the reference tables and strips. `python tools/measure.py episodes/midnight/assets/Watch-the-Clock-Opening.mp4` measures the encoded preview.
+- Store source, the Studio model, original audio, final previews, approval decisions and reference analyses here. Keep transient viewport frames, signed service state, credentials and unrelated place data local.
+
+## Archive
+
+Me Is 47 used Blender, a custom GPU render and FFmpeg. Its approved look uses classic yellow heads, rigid block limbs, a studded world, gameplay chat, a hotbar and a readable timer. Keep that project separate and only edit it in its visible Blender session.
