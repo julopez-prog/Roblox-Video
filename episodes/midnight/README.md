@@ -1,6 +1,10 @@
 # Watch the Clock
 
-**[Current cut · Bite](bite/)** · [Scene and timing](bite/RECIPES.md) · [Dialogue](bite/lines.txt) · [Acting](bite/acting.csv) · [Model](bite/assets/ClockBite.rbxm) · [Evidence](../../analysis/clock-cues/)
+**[Current cut · Happy New Year 2027](2027/)** · [Replay](2027/RECIPES.md) · [Lines](2027/lines.txt) · [Acting](2027/MOTION.md) · [Model](2027/assets/Clock2027.rbxm) · [All 30 closing frames](2027/assets/final-second.jpg)
+
+Use Workspace.Clock2027.Film for this night shoot. The confession and the swallow share the same sneaker. The office and launch precede the spicy question. The final sky greeting replaces the old ten. James keeps his catch and the camera still takes the hit. Use the word-by-word color timing from the 2027 cut for future edits.
+
+**[Previous cut · Bite](bite/)** · [Scene and timing](bite/RECIPES.md) · [Dialogue](bite/lines.txt) · [Acting](bite/acting.csv) · [Model](bite/assets/ClockBite.rbxm) · [Evidence](../../analysis/clock-cues/)
 
 Use Workspace.ClockBite.Film for the 75-second performance. Keep the 33-second theme and the mouth set through the missile impacts. The crowd cheers the catch, fireworks race across the buildings, Aria misfires and the street clears. The rocket knocks the camera skyward. Keep both music and effects present through that last frame.
 

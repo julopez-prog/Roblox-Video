@@ -4,9 +4,17 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Watch the Clock · Happy New Year 2027](episodes/midnight/2027/)** · [Watch the master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/2027/assets/Watch-the-Clock-2027.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/2027/assets/Watch-the-Clock-2027-Phone.mp4) · [Studio model](episodes/midnight/2027/assets/Clock2027.rbxm) · [Storyboard](episodes/midnight/2027/assets/storyboard.jpg)
+
+Open Workspace.Clock2027.Film for the latest 75 seconds. The President fires before the spider complains. James catches the clock, Aria scatters the street and the last firework hits the camera as the shops collapse.
+
+[Replay and formulas](episodes/midnight/2027/RECIPES.md) · [Acting research](episodes/midnight/2027/MOTION.md) · [Word cues](episodes/midnight/2027/words.csv) · [Sound placements](episodes/midnight/2027/sound-cues.csv) · [Verified files](episodes/midnight/2027/manifest.csv) · [Checks](episodes/midnight/2027/audit.json)
+
+## Previous cut and its review
+
 **[Watch the Clock · Bite](episodes/midnight/bite/)** · [75-second master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/bite/assets/Watch-the-Clock-Bite.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/bite/assets/Watch-the-Clock-Bite-Phone.mp4) · [Studio model](episodes/midnight/bite/assets/ClockBite.rbxm) · [Storyboard](episodes/midnight/bite/assets/storyboard.jpg)
 
-Find the current live film under Workspace.ClockBite.Film. The narrator tears down his own ban. Three missiles strike the roof of ARG SPIDERMAN's mouth. After James catches Big Ben, Aria sends the last rocket straight at the viewer.
+Find the previous cut under Workspace.ClockBite.Film. The narrator tears down his own ban. Three missiles strike the roof of ARG SPIDERMAN's mouth. After James catches Big Ben, Aria sends the last rocket straight at the viewer.
 
 [Build and replay](episodes/midnight/bite/RECIPES.md) · [Script](episodes/midnight/bite/lines.txt) · [Effect placements](episodes/midnight/bite/sound-cues.csv) · [Motion and sound comparison](analysis/clock-cues/) · [Trend research](analysis/clock-cues/TRENDS.md)
 

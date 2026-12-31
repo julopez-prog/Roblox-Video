@@ -22,3 +22,6 @@ work/
 !episodes/midnight/arg/assets/*.wav
 !episodes/midnight/bite/assets/*.wav
 !episodes/midnight/bite/assets/*.mp4
+
+!episodes/midnight/2027/assets/*.wav
+!episodes/midnight/2027/assets/*.mp4

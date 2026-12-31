@@ -2,7 +2,13 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
-## Watch the Clock · Bite
+## Watch the Clock · Happy New Year 2027
+
+The active Studio module is Workspace.Clock2027.Film. The [replay and build instructions](episodes/midnight/2027/RECIPES.md) include the animated facial cards, original crowd gestures, local sound playback and word overlays. Keep all shared episode folders intact. For the 75-second live run use python preview.py from episodes/midnight/2027. For the final mix and color use either MP4. The [asset manifest](episodes/midnight/2027/manifest.csv) ties the new files and the reused inputs to checksums.
+
+Confirm the selected place and keep one camera driver active. Scrub with require(workspace.Clock2027.Film).frame(74.93) in Edit mode after playback. The partial capture ranges are half-open. Check for stale layout overrides on a new capture. Use audit.py after release.py to check the encoded audio, voice margins and color windows.
+
+## Previous build · Bite
 
 Use [the new director](episodes/midnight/bite/) and Workspace.ClockBite.Film. Start [preview.py](episodes/midnight/bite/preview.py) from the bite directory for the live Windows performance with captions and local audio. The [portable model](episodes/midnight/bite/assets/ClockBite.rbxm) has geometry and animation. See [the recipe](episodes/midnight/bite/RECIPES.md) for installing the pinned Python packages, retiming the ending, recording specific spans, restoring the edit camera and exporting. Never run two drivers on the same camera simultaneously. Preserve any changes in a generated set before replacing it.
 

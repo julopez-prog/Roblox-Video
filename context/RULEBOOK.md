@@ -1,6 +1,35 @@
 # Short film rulebook
 
-## Current direction · Watch the Clock, Bite
+## Current direction · Watch the Clock, Happy New Year 2027
+
+Use the [2027 film](../episodes/midnight/2027/) and Workspace.Clock2027.Film as the starting point. Keep earlier versions available for review. The [recipe and equations](../episodes/midnight/2027/RECIPES.md), [facial drawings and movement research](../episodes/midnight/2027/MOTION.md), [cue decisions](../episodes/midnight/2027/sound-cues.csv) and [edit review](../analysis/bite-review/) explain how the rules below affect this film.
+
+### The viewer needs a place to stand
+
+1. **Confess before explaining.** Put the narrator's eyes on frame one. Widen the eyes, then open the shot enough for the tooth, clock and sneaker to fit. Show the jeans reaching the lower edge. If the sneaker looks like a switch, expose the toe and laces before adding another line. Let “banned” land on its own. Preserve that exact foreground object for the later return to the tongue.
+2. **Make a rule teach the viewer something.** The town treats a classroom full of fireworks as ordinary. The principal gives ten. Show a web curling from the classroom spark and repeat the same silhouette on the shutter. One shop rocket hurts the spider. The whole arsenal makes it angry. The President's decision is a third, different cause. Show his hand, the rockets rising, the roof impact, the question about spice, the cheeks filling and Earth coming back out in that order.
+3. **Reward the second warning.** Keep the boy left and his friend right. Briefly tilt toward the clock. Get back in time for the rocket's eyes to pick their target. On the second warning the boy ducks. Follow the projectile to the clock. Give James time to catch it before introducing text above him. Keep the classroom grade there alone. The sky reads HAPPY NEW YEAR 2027.
+4. **Leave one argument alive.** The narrator asks who gets banned. Let Eric enjoy his apparent escape, let the crowd see Aria's mistake and let the viewer take the last hit. Preserve Aria's color and a continuous travel path. In the last second show both impacts, the fall of the upper stories, bright interiors behind the debris and the camera lifting. Keep the greeting legible through the jolt.
+
+### Read faces and bodies at phone size
+
+- **Give the cast jobs.** Use blue and cracked glasses for the unnamed narrator. Eric has an orange cap, Aria the bell and yellow with a purple sash, James green and a mop, the President white hair and a purple jacket. The red mask has the introduction ARG SPIDERMAN. Keep ten recurring street witnesses and store the sixteen spare roles outside the shot.
+- **Choose a cause for each face.** Use the live word, a look from another character or the instant a prop touches something. Keep one drawn face enabled per head. A blink can last three frames. Hold a new emotion through a readable body pose. Use audio energy for small movements and authored emotion cues for the larger changes. The soot, missing eyebrows, bright eyes, glasses crack, frizz and rolling nose smoke must survive every camera change until the office scene ends.
+- **Play the room.** Give the street two distinct dances with offset foot changes. Point the heads toward a mistake before a group breaks into a run. Keep the classroom pupils at their desks and establish all three babies before ignition. Have the viewer's sleeve meet the mop handle. James pulling on it must move the hand too. Keep the sky at night through every exterior including the flashback.
+- **Protect the important pose.** Use approximately 44% group frames and 13% close frames as composition checks for this episode. Review the extreme motion separately. The 35 higher-like posts had median motion of 5.26% of a width per second and a median 90th percentile of 22.05%. This cut is faster. Use the extra speed on a change of direction or contact. Preserve the first view of the issue, the impact and the victim's reaction when shortening anything.
+
+### Keep sound and captions continuous where they belong
+
+- Time one highlight to one spoken word. Other words stay white. Freeze line layout during a phrase. Mark the active word yellow, changing to red exclusively for the clock attack and the swallow sequence. Return to yellow before the shoe. On a boundary inside a word split only the color interval. Leave the SRT readable. Never push a subtitle across a face or a prop whose motion explains the line.
+- Keep both music and environmental effects active through the full 75 seconds. Use level changes for suspense. At 33.000 s start the provided theme with the first limb. Protect quiet lines such as “It flinched” and the button whisper. Fit the spoken answer before the hit, the class cheer after the full grade, the higher baby cheer before the launchers and the ordinary Vine boom on both school bursts.
+- Use the Wasted attack and its metallic landing on the first accident. Use anime wow when the garage stockpile clears the roof, one alarm on button contact, the heavier Vine boom at the roof of the mouth and Fahh as Earth leaves. Trim leading silence against the transient before deciding where to place each clip. Preserve running feet and one physical camera hit under the final question. Wait for “DUCK!” to finish before restoring the full accent level.
+- Recheck the final stereo decode, even if each stem passed. Meter music and effects alone by video frame. Measure the delivery in 20 ms windows down to −75 dBFS. Watch the actual phone crop muted, then listen to it once without looking. Confirm the finger, mouth and camera strikes land where the sound suggests. Count nearby frame changes separately from shot cuts. A zero duplicate count cannot tell whether the movement was understandable.
+
+### Evidence and handoff
+
+Keep the full master, phone MP4, editable model, source code, cue sheets, original supplied streams, generated voice WAVs, caption timing, replay instructions and checksums together. Reference previously tracked materials by stable relative paths. Preserve the measurements for each version. Separate the 35-pair TikTok visual study from the nine audio references and the general meme catalog. Likes are an observed outcome. Test the viewer's understanding before inferring retention or promising reach.
+
+## Previous direction · Watch the Clock, Bite
 
 [See the final frames](../episodes/midnight/bite/assets/storyboard.jpg) · [Live scene and recipes](../episodes/midnight/bite/RECIPES.md) · [Review evidence](../analysis/clock-cues/) · [Trend research](../analysis/clock-cues/TRENDS.md)
 
