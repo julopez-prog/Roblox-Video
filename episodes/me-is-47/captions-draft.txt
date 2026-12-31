@@ -1,0 +1,32 @@
+0 2.5 How many grapes can you|fit in your mouth?
+2.5 4 Me is forty-seven.
+4 5.4 Here is proof.
+5.5 6.6 [Camera clicks]
+7.4 8 [Squeak]
+8.1 9.6 I’m good, bro.
+10.4 13.7 One, two, three, four, five.
+14 15.4 That’s five.
+16.2 18.9 Wait. Why does the picture|have a back?
+20.3 22 Chins up, please.
+23.3 24.5 Where?
+27 28.9 Forty… forty-six?
+30.4 31.5 Nice try.
+32.4 34.5 Who’s taking the picture?
+35.6 36.6 Me.
+38.5 39.4 Oh.
+39.7 41.1 You got a timer?
+42 44.8 Everybody stay exactly|where you are.
+45 46.4 [Timer starts ticking]
+48.3 49.6 Coming through!
+52.4 53.9 Did I make it?
+55 55.7 [Shutter clicks]
+55.8 57.9 Forty-seven. Okay. You got me.
+59.4 61.2 It’s the same picture.
+61.9 63.7 Can we do one more?
+64 64.8 Why?
+65.5 66.7 I blinked.
+67 67.8 [Squeak]
+68 69.8 Nobody can even see you.
+70 71.4 My mom zooms in.
+71.8 72.8 Please?
+73.2 74.3 Fine.
