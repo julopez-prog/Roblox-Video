@@ -1,8 +1,14 @@
 # Watch the Clock
 
+**[Current cut · ARG SPIDERMAN](arg/)** · [Scene and timing recipe](arg/RECIPES.md) · [Facial acting cues](arg/acting.csv) · [Live scene](arg/assets/ClockARG.rbxm)
+
+The latest direction calls for continuous music and effects, expressive reactions, a mix of long arcs and short shots, and action that peaks at 1.82×. Use the supplied theme starting at the first red limb. The film still runs 75 seconds.
+
+## Previous versions
+
 [75-second film, scene and captions](full75/) · [Recipe book](full75/RECIPES.md) · [Timed dialogue](full75/lines.txt) · [70 TikTok comparison](../../analysis/town70/)
 
-The director approved a revised [review draft](75s/SCRIPT.md). The newest film ends with James catching the clock. The links below open the earlier films.
+The director approved a revised [review draft](75s/SCRIPT.md). Both 75-second films end with James catching the clock.
 
 **I Banned Fireworks. Then Earth Got Eaten.**
 

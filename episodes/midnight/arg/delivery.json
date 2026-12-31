@@ -1,0 +1,60 @@
+{
+  "Watch-the-Clock-ARG.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "duration": "75.000000",
+        "nb_frames": "2250"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "75.000000",
+        "nb_frames": "3517"
+      }
+    ],
+    "measured": {
+      "input_i": "-14.17",
+      "input_tp": "-1.68",
+      "input_lra": "1.90",
+      "input_thresh": "-24.18"
+    },
+    "sha256": "21551ebed59aa8a9c1543dcf2b33172b6d44908517a2a13d7ed479b2e42c6df6"
+  },
+  "Watch-the-Clock-ARG-Phone.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "30/1",
+        "duration": "75.000000",
+        "nb_frames": "2250"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "75.000000",
+        "nb_frames": "3517"
+      }
+    ],
+    "measured": {
+      "input_i": "-14.17",
+      "input_tp": "-1.68",
+      "input_lra": "1.90",
+      "input_thresh": "-24.18"
+    },
+    "sha256": "25e662ff83f7bbdf9caee5e0bb6d90982f02a69031c77950d7002496e8c51aaa"
+  }
+}

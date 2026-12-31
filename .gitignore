@@ -18,3 +18,5 @@ work/
 !episodes/midnight/red/assets/*.mp4
 !episodes/midnight/full75/assets/*.mp4
 !episodes/midnight/full75/assets/*.wav
+!episodes/midnight/arg/assets/*.mp4
+!episodes/midnight/arg/assets/*.wav

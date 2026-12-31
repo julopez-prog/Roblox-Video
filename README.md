@@ -4,6 +4,12 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Watch the Clock · ARG SPIDERMAN](episodes/midnight/arg/)** is the current 75-second cut. [Watch the film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/arg/assets/Watch-the-Clock-ARG-Phone.mp4) · [Studio model](episodes/midnight/arg/assets/ClockARG.rbxm) · [Storyboard](episodes/midnight/arg/assets/storyboard.jpg) · [Production notes](episodes/midnight/arg/RECIPES.md)
+
+The new cut introduces a second lunge, moving reaction shots, facial acting timed to dialogue and a continuous music and effects mix. The supplied song starts at 33 seconds.
+
+## Earlier 75-second edit
+
 **[Watch the Clock · 75 seconds](episodes/midnight/full75/)** follows the kid who got fireworks banned and the janitor who catches Big Ben. [Full film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/full75/assets/Watch-the-Clock-75.mp4) · [Phone](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/full75/assets/Watch-the-Clock-75-Phone.mp4) · [Studio model](episodes/midnight/full75/assets/Clock75.rbxm) · [Shot recipes](episodes/midnight/full75/RECIPES.md) · [Script](episodes/midnight/full75/lines.txt)
 
 [Storyboard](episodes/midnight/full75/assets/storyboard.jpg) · [35 matched pairs of TikToks](analysis/town70/) · [Source data](analysis/town70/posts.csv)
