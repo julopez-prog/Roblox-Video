@@ -40,3 +40,7 @@ work/
 !episodes/berryessa/v3/assets/*.mp4
 !episodes/berryessa/v3/assets/*.wav
 !episodes/berryessa/v3/assets/*.rbxlx
+
+!episodes/berryessa/v4/assets/*.mp4
+!episodes/berryessa/v4/assets/*.wav
+!episodes/berryessa/v4/assets/*.rbxlx

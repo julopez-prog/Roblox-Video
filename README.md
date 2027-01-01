@@ -8,6 +8,10 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Giant Drain V4 · Will Pip reach the flag?](episodes/berryessa/v4/)** · [Watch the full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v4/assets/Giant-Drain-V4.mp4) · [Studio place](episodes/berryessa/v4/assets/GiantDrainV4.rbxlx) · [Experiment](episodes/berryessa/v4/assets/experiment.jpg) · [Camera continuity](episodes/berryessa/v4/assets/handoffs.jpg) · [Rebuild](episodes/berryessa/v4/RECIPES.md) · [Audit](episodes/berryessa/v4/audit.json)
+
+## Previous cuts and comparisons
+
 [Giant Drain V3, V2 and V1 · Side-by-side review and engineering benchmarks](episodes/berryessa/v3/review/)
 
 **[Giant Drain V3 · Maya’s bet](episodes/berryessa/v3/)** · [Watch the 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v3/assets/Giant-Drain-V3.mp4) · [Roblox Studio place](episodes/berryessa/v3/assets/GiantDrainV3.rbxlx) · [Board](episodes/berryessa/v3/assets/board.jpg) · [Rebuild](episodes/berryessa/v3/RECIPES.md) · [Verification](episodes/berryessa/v3/audit.json)

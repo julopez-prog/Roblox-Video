@@ -1,8 +1,20 @@
 # Short film rulebook
 
+## Engineering mysteries · Giant Drain V4
+
+Use [Will Pip reach the flag?](../episodes/berryessa/v4/) and the [engineering chapter](retention/ENGINEERING.md) for the current workflow. Preserve the earlier cuts for comparison. Apply these rules to the next engineering mystery when a viewer can predict and see a physical outcome.
+
+1. **One testable question.** State the object and what changed in the first sentence. Give the host a measurable prediction and put the finish condition in the picture. A floating toy can descend while remaining afloat. Asking whether it sinks tests the wrong idea.
+2. **Show cause, change and result in that order.** Mark the boundary before opening anything. Keep the control, moving surface, fixed mark and target visible through the entire test. The host checks the result, then reacts. Keep enough of the shot to show the onset of the reaction.
+3. **Verify the final image.** A rig can keep moving off camera. Log the projection at each frame, sample the delivered pixels and check that captions never cover the measurement. Check the start, last moving frame and first settled frame separately.
+4. **Carry the eye through the cut.** Measure the same subject on adjacent frames in the phone crop. Use camera position, aim, framing and marker size together. Hold the caption lane until the phrase ends. Give each dimension its own time and orientation.
+5. **Give water a cause.** Separate the inlet threshold from residual downstream flow. Slow drifting props with the current. Force a stream around a solid object, keep spray at the contact point and let the wake develop behind it. Scale and time changes belong in the episode notes.
+6. **Let the stop be heard.** Keep a low bed, leave a short gap in speech and time the final drip to the visible tail. Measure the effects stem and the compressed stereo master independently. State the causal explanation on the shot that demonstrates it.
+7. **Finish with a transfer.** Show the same limit operating somewhere familiar. Compare the stopped states before the loop resets. Document alternative flow paths. Treat camera, timing and loudness measurements as production evidence. Record audience outcomes separately.
+
 ## Engineering mysteries · Giant Drain V3
 
-Use the [V3 film](../episodes/berryessa/v3/) and [engineering chapter](retention/ENGINEERING.md) for the current format. The [V2 review](../episodes/berryessa/v2/review/) explains why the story and camera changed. These are production tests for this series. Audience performance still needs measurement.
+Use the [V3 film](../episodes/berryessa/v3/) and [engineering chapter](retention/ENGINEERING.md) for the V3 format. The [V2 review](../episodes/berryessa/v2/review/) explains why the story and camera changed. These are production tests for this series. Audience performance still needs measurement.
 
 1. Name the object in the opening question. Hold one view through the change and long enough to identify what survived. Keep the small witness visible under captions. Mark accelerated time when an ordinary viewer might infer a real-time event.
 2. Make a named character predict a result, perform a test and acknowledge the outcome. Keep the same visual reference and prop across scales. In V3, Maya marks a tank, the yellow line stays fixed and Pip floats. A separate dot travels down the shaft.

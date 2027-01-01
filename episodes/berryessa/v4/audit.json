@@ -1,0 +1,137 @@
+{
+  "duration_seconds": 45.0,
+  "size": [
+    1080,
+    1920
+  ],
+  "source_crop": [
+    456,
+    812
+  ],
+  "fps": 30,
+  "encoded_frames": 1350,
+  "stereo_hz": 48000,
+  "integrated_LUFS": -15.3,
+  "true_peak_dBTP": -1.6,
+  "quietest_100ms_mono_dBFS": -48.07,
+  "black_frames": 0,
+  "adjacent_duplicates_at_54x96": 0,
+  "large_picture_changes_at_frames": [
+    84,
+    266,
+    320,
+    390,
+    444,
+    464,
+    525,
+    567,
+    633,
+    1023,
+    1173,
+    1230,
+    1286,
+    1341
+  ],
+  "first_hundred_ms_caption": 0.0,
+  "caption_chunks": 41,
+  "caption_units": 110,
+  "tracer_xy_min": [
+    0.34706,
+    0.30777
+  ],
+  "tracer_xy_max": [
+    0.62699,
+    0.72083
+  ],
+  "no_new_flow_below_lip": true,
+  "first_wet_section_frame": 390,
+  "dry_again_at_frame": 1230,
+  "first_below_rim_tank_frame": 837,
+  "authored_shot_boundaries": [
+    84,
+    266,
+    320,
+    390,
+    444,
+    464,
+    525,
+    567,
+    633,
+    1023,
+    1173,
+    1230,
+    1286,
+    1341
+  ],
+  "unexpected_large_changes": [],
+  "opening_stop": {
+    "frame": 33,
+    "time_s": 1.1,
+    "before_dBFS": -23.001,
+    "after_dBFS": -31.446,
+    "delta_dB": -8.45,
+    "encoded_stereo_delta_dB": -4.14
+  },
+  "proof_stop": {
+    "frame": 837,
+    "time_s": 27.9,
+    "before_dBFS": -28.464,
+    "after_dBFS": -37.064,
+    "delta_dB": -8.6,
+    "encoded_stereo_delta_dB": -4.34
+  },
+  "static_crest_movement_640px": 0.0,
+  "tank_level_travel_640px": 63.48,
+  "section_pct": 11.26,
+  "bath_seconds": 6.9,
+  "Maya_lab_seconds": 20.9,
+  "uninterrupted_camera_runs_s": [
+    2.8,
+    6.067,
+    1.8,
+    2.333,
+    1.8,
+    0.667,
+    2.033,
+    1.4,
+    2.2,
+    13.0,
+    5.0,
+    1.9,
+    1.867,
+    1.833,
+    0.3
+  ],
+  "route_seconds": 6.31,
+  "vertical_ruler_seconds": 2.0,
+  "split_comparison_seconds": 1.9,
+  "straight_fall_model_ft_s_thirds": [
+    28.65,
+    61.94,
+    95.24
+  ],
+  "quietest_score_100ms_dbfs": -56.96,
+  "quietest_fx_100ms_dbfs": -53.5,
+  "drop_window_frames_inclusive": [
+    723,
+    842
+  ],
+  "drop_frames": 120,
+  "drop_frames_lab": 120,
+  "encoded_drop_frames_with_mark_and_checkers": 120,
+  "fixed_proof_camera_seconds": [
+    22.94,
+    31.56
+  ],
+  "first_spoken_rim_cue": 6.45,
+  "caption_lane_changes_within_phrase": 0,
+  "hand_off_360x640_px": [
+    0.242,
+    7.355
+  ],
+  "residual_drip_s": 28.15,
+  "caption_coverage_pct": 92.71,
+  "lab_check_and_shrug_on_camera": true,
+  "quietest_100ms_stereo_dBFS": -48.11,
+  "place_source_matches": true
+}

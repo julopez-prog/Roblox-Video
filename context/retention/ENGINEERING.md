@@ -1,6 +1,33 @@
 # Engineering mysteries · The proof has to move
 
-Use this page for systems a viewer can understand by watching a change. [Giant Drain V3](../../episodes/berryessa/v3/) is the current worked example. The [V2 review](../../episodes/berryessa/v2/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+Use this page for systems a viewer can understand by watching a change. [Giant Drain V4](../../episodes/berryessa/v4/) is the current worked example. The [V3 review](../../episodes/berryessa/v3/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+
+## V4 · Show the experiment from start to finish
+
+[Story and master](../../episodes/berryessa/v4/) · [Experiment frames](../../episodes/berryessa/v4/assets/experiment.jpg) · [Adjacent frames at two cuts](../../episodes/berryessa/v4/assets/handoffs.jpg) · [Audit](../../episodes/berryessa/v4/audit.json) · [Formulas](../../episodes/berryessa/v4/RECIPES.md)
+
+### Before the take
+
+Write the proposed observation in one line. V4 asks whether the water can carry Pip to a flag on the bottom. The yellow mark is the fixed reference, Pip shows the moving surface, the high pipe limits the fall and the gate starts the experiment. The glass wall lets the viewer see all four. A checkered flag works at thumbnail size without a reading pause. Draw the mark and name the rim in the first lab scene. The viewer should be able to make a prediction before the gate moves.
+
+### During the take
+
+- Reserve one continuous shot from the final prediction through the reaction. A push toward the flag can establish the target. Finish that move before the operator starts the test. A level comparison needs a stable visual reference. Use pose changes, flowing water and a gate sound only when the picture motivates them.
+- Give the eye a continuous path across sets. Measure displacement as the square root of (360 × change in normalized x)² + (640 × change in normalized y)². Inspect the center and silhouette immediately on both sides of each cut. Aim for less than 10 pixels when following the same small dot in this format. This is a production tolerance for a particular crop. V4 measured 0.24 and about 7.4 pixels. V3 measured 139 and 286. A marker can still disappear against foam, so check contrast in the rendered image.
+- Keep the main water state, the remaining stream and the spray on related clocks. Surface flow slows as the head drops. A last parcel can still travel after the inlet closes. Use a separate seam on each side of a rock, push water up at the upstream face and let the two streams leave a darker wake. Moving the tracer must never switch on the splash.
+- Keep the voice out of the last drip. In V4 the surface first passes below the lip at 27.90 s. The drip is at 28.15 and the reaction word starts around 28.38. Compare one second before and after the crossing. The effects fall 8.60 dB and the encoded stereo mix falls 4.34 dB. A loud narrator can conceal a convincing effect.
+
+### Before accepting the export
+
+| Gate | Evidence in this cut |
+|---|---|
+| The test stays visible | V3 missed all 74 falling samples. V4 shows all 120. The lab shot lasts 13 seconds from frame 633 through 1022. The projection stays locked through the check and raised arms. |
+| Measurable change | The reference moves 0 projected pixels on a 640-pixel-high screen while the water moves 63.48 pixels. Both the yellow guide and checker patches survive the encoded picture test for frames 723–842 inclusive. |
+| Captions and graphics | The 41 phrases have no within-phrase lane switches. The height ruler clears before the bend. The lake, tank and bath share 57 frames. Check the last frame of every insert for a flash of the underlying shot. |
+| Continuous sound | Compare the encoded track on small speakers as well as headphones. Check peak, integrated loudness and the quietest 100 ms. Keep a readable drop in level without muting the background. |
+| Finished delivery | Decode both streams, check 1,350 pictures, planned cuts, black frames and duplicates. Compare the saved Film source to the files that drove capture. Keep clean footage, original audio, stems, timing, stills and rebuild scripts alongside the master. |
+
+The falling interval is half open. At 30 fps include frame i when 24.07 ≤ i/30 < 28.09. Frame 722 is the preceding full level. Frame 843 is settled. Evaluate the actual frame samples and keep both surrounding frames in the visual review. An image patch test only confirms that a pattern is present. It cannot establish comprehension. Ask new viewers where the water entered, why Pip missed the flag and what would restart the spill. Keep fresh audience results separate from the public reference sample.
 
 ## V3 release decisions
 
