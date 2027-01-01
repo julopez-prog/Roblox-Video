@@ -1,0 +1,17 @@
+gap_limit_h,metric,creators,higher,equal,lower,median_delta_pp
+1,likes_pct,24,15,0,9,0.37082
+1,comments_pct,24,7,8,9,0.0
+1,shares_pct,24,11,6,7,0.0
+1,saves_pct,24,13,1,10,0.02326
+2,likes_pct,25,15,0,10,0.38961
+2,comments_pct,25,8,8,9,0.0
+2,shares_pct,25,11,7,7,0.0
+2,saves_pct,25,12,1,12,0.0
+4,likes_pct,27,16,0,11,0.38961
+4,comments_pct,27,10,8,9,0.0
+4,shares_pct,27,13,7,7,0.0
+4,saves_pct,27,13,1,13,0.0
+6,likes_pct,30,18,0,12,0.55669
+6,comments_pct,30,10,8,12,0.0
+6,shares_pct,30,15,7,8,0.00514
+6,saves_pct,30,14,1,15,-0.00264

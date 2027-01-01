@@ -1,0 +1,121 @@
+{
+  "like_wilson_pct": [
+    7.016627805575605,
+    22.968300031865578
+  ],
+  "zero_one_sided_upper_pct": 4.248741054859373,
+  "reported_mean_pct_of_duration": 24.893333333333338,
+  "time_divided_by_views": 31.115942028985508,
+  "first_day": {
+    "views_median_bootstrap_95": [
+      792.0,
+      4025.0
+    ],
+    "likes_pct_median_bootstrap_95": [
+      3.647146034099333,
+      4.753673292999136
+    ],
+    "lcs_pct_median_bootstrap_95": [
+      3.877551020408163,
+      4.978411003784169
+    ],
+    "shares_pct_median_bootstrap_95": [
+      0.0,
+      0.08359133126934984
+    ],
+    "saves_pct_median_bootstrap_95": [
+      0.3787878787878788,
+      0.5641748942172073
+    ],
+    "shares_expected_at_69": 0.028613930546843816,
+    "shares_p_zero_at_69": 0.9717858038557344,
+    "shares_observed_zeros": 62,
+    "saves_expected_at_69": 0.33732940253353877,
+    "saves_p_zero_at_69": 0.713083558014062,
+    "saves_observed_zeros": 19
+  },
+  "6_to_14h": {
+    "views_median_bootstrap_95": [
+      749.0,
+      8879.0
+    ],
+    "likes_pct_median_bootstrap_95": [
+      3.9215686274509802,
+      7.246376811594203
+    ],
+    "lcs_pct_median_bootstrap_95": [
+      4.390243902439025,
+      7.897435897435897
+    ],
+    "shares_pct_median_bootstrap_95": [
+      0.0,
+      0.1961164765457587
+    ],
+    "saves_pct_median_bootstrap_95": [
+      0.44642857142857145,
+      0.8298755186721992
+    ],
+    "shares_expected_at_69": 0.03120676874313029,
+    "shares_p_zero_at_69": 0.9692682943645854,
+    "shares_observed_zeros": 23,
+    "saves_expected_at_69": 0.4030036482859485,
+    "saves_p_zero_at_69": 0.6675205189856694,
+    "saves_observed_zeros": 5
+  },
+  "original_high": {
+    "views_median_bootstrap_95": [
+      637015.0,
+      1316747.0
+    ],
+    "likes_pct_median_bootstrap_95": [
+      7.375331319731246,
+      12.017698880064199
+    ],
+    "lcs_pct_median_bootstrap_95": [
+      7.972812737441863,
+      12.450594306881731
+    ],
+    "shares_pct_median_bootstrap_95": [
+      0.2234048135127765,
+      0.663412622026674
+    ],
+    "saves_pct_median_bootstrap_95": [
+      0.6457224790294206,
+      1.3004333332404165
+    ],
+    "shares_expected_at_69": 0.2718508928089767,
+    "shares_p_zero_at_69": 0.7615588469903716,
+    "shares_observed_zeros": 0,
+    "saves_expected_at_69": 0.5045083311272408,
+    "saves_p_zero_at_69": 0.6026842918450117,
+    "saves_observed_zeros": 0
+  },
+  "original_low": {
+    "views_median_bootstrap_95": [
+      1597.0,
+      12181.0
+    ],
+    "likes_pct_median_bootstrap_95": [
+      2.022192263818314,
+      3.660024400162668
+    ],
+    "lcs_pct_median_bootstrap_95": [
+      2.2869916602183817,
+      4.3478260869565215
+    ],
+    "shares_pct_median_bootstrap_95": [
+      0.025065588289357153,
+      0.3353108073252515
+    ],
+    "saves_pct_median_bootstrap_95": [
+      0.29282576866764276,
+      0.5181347150259067
+    ],
+    "shares_expected_at_69": 0.052833078101071976,
+    "shares_p_zero_at_69": 0.9485191353419244,
+    "shares_observed_zeros": 8,
+    "saves_expected_at_69": 0.2389748326021704,
+    "saves_p_zero_at_69": 0.7871081466123551,
+    "saves_observed_zeros": 2
+  }
+}
