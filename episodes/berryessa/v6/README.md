@@ -2,6 +2,8 @@
 
 **[Watch the full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Giant-Drain-V6.mp4)** · [Victory dance](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Maya-Finale.mp4) · [Roblox Studio place](assets/GiantDrainV6.rbxlx) · [Model](assets/GiantDrainV6.rbxm) · [Clean take](assets/V6-Clean.mp4)
 
+**[TikTok cover, copy and settings](tiktok/)** · [First comment](tiktok/first-comment.txt) · [Frame-picker file](tiktok/Duck-vs-Drain-Frame-Picker.mp4)
+
 Maya has a rubber duck and a tank with a drain halfway up the side. The narrator has five dollars and a little too much confidence.
 
 ![Maya accepts a wager, watches Pip stall, winks, lowers the inlet and dances when the duck lands.](assets/acting.jpg)

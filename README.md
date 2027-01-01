@@ -8,6 +8,8 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+[TikTok release kit · Duck vs Drain](episodes/berryessa/v6/tiktok/) · [3:4 cover](episodes/berryessa/v6/tiktok/Duck-vs-Drain-1080x1440.jpg) · [Caption](episodes/berryessa/v6/tiktok/caption.txt)
+
 **[Giant Drain V6 · Maya wins the bet](episodes/berryessa/v6/)** · [Full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Giant-Drain-V6.mp4) · [Victory dance](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Maya-Finale.mp4) · [Expressions](episodes/berryessa/v6/assets/acting.jpg) · [Studio place](episodes/berryessa/v6/assets/GiantDrainV6.rbxlx) · [Sound comparison](episodes/berryessa/v6/soundcheck.csv) · [Recipe](episodes/berryessa/v6/RECIPES.md)
 
 ## Previous cuts and comparisons
