@@ -1,0 +1,123 @@
+{
+  "duration_seconds": 45.0,
+  "size": [
+    1080,
+    1920
+  ],
+  "source_crop": [
+    456,
+    812
+  ],
+  "fps": 30,
+  "encoded_frames": 1350,
+  "stereo_hz": 48000,
+  "integrated_LUFS": -15.1,
+  "true_peak_dBTP": -1.8,
+  "quietest_100ms_mono_dBFS": -37.08,
+  "black_frames": 0,
+  "adjacent_duplicates_at_54x96": 0,
+  "large_picture_changes_at_frames": [
+    85,
+    198,
+    300,
+    358,
+    417,
+    454,
+    521,
+    572,
+    635,
+    719,
+    800,
+    938,
+    987,
+    1176,
+    1241,
+    1288,
+    1339
+  ],
+  "first_hundred_ms_caption": 0.0,
+  "caption_chunks": 41,
+  "caption_units": 112,
+  "tracer_xy_min": [
+    0.21192,
+    0.19186
+  ],
+  "tracer_xy_max": [
+    0.92137,
+    0.71155
+  ],
+  "no_new_flow_below_lip": true,
+  "first_wet_section_frame": 358,
+  "dry_again_at_frame": 890,
+  "authored_shot_boundaries": [
+    85,
+    198,
+    300,
+    358,
+    417,
+    454,
+    521,
+    572,
+    635,
+    719,
+    800,
+    938,
+    987,
+    1176,
+    1241,
+    1288,
+    1339
+  ],
+  "unexpected_large_changes": [],
+  "opening_stop": {
+    "frame": 33,
+    "time_s": 1.1,
+    "before_dBFS": -23.612,
+    "after_dBFS": -30.676,
+    "delta_dB": -7.06,
+    "encoded_stereo_delta_dB": -1.95
+  },
+  "proof_stop": {
+    "frame": 890,
+    "time_s": 29.666666666666668,
+    "before_dBFS": -28.549,
+    "after_dBFS": -36.5,
+    "delta_dB": -7.95,
+    "encoded_stereo_delta_dB": -1.51
+  },
+  "static_crest_movement_640px": 0.0,
+  "lake_level_travel_640px": 86.34,
+  "section_pct": 24.59,
+  "bath_seconds": 8.467,
+  "Maya_lab_seconds": 9.8,
+  "uninterrupted_camera_runs_s": [
+    2.833,
+    3.767,
+    3.4,
+    1.933,
+    1.967,
+    1.233,
+    2.233,
+    1.7,
+    2.1,
+    2.8,
+    2.7,
+    4.6,
+    1.633,
+    6.3,
+    2.167,
+    1.567,
+    1.7,
+    0.367
+  ],
+  "route_seconds": 6.4,
+  "vertical_ruler_seconds": 2.2,
+  "split_comparison_seconds": 2.167,
+  "straight_fall_model_ft_s_thirds": [
+    28.65,
+    61.94,
+    95.24
+  ],
+  "quietest_score_100ms_dbfs": -56.47,
+  "quietest_fx_100ms_dbfs": -43.88
+}

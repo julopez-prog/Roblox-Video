@@ -1,0 +1,113 @@
+start,end,word,caption,index
+0.0,0.155,Why,Why did this,0
+0.155,0.275,did,Why did this,1
+0.275,0.42,this,Why did this,2
+0.42,0.74,drain,drain stop?,0
+0.74,1.52,stop?,drain stop?,1
+1.58,1.68,The,The lake’s still full!,0
+1.68,1.93,lake’s,The lake’s still full!,1
+1.93,2.21,still,The lake’s still full!,2
+2.21,2.77,full!,The lake’s still full!,3
+2.83,3.39,Maya,Maya bet me,0
+3.39,3.7,bet,Maya bet me,1
+3.7,4.01,me,Maya bet me,2
+4.01,4.24,she,she could empty it.,0
+4.24,4.45,could,she could empty it.,1
+4.45,4.83,empty,she could empty it.,2
+4.83,5.07,it.,she could empty it.,3
+5.13,5.69,"Bye-bye,","Bye-bye, duck!",0
+5.69,6.33,duck!,"Bye-bye, duck!",1
+6.55,6.72,At,"At Lake Berryessa,",0
+6.72,7.04,Lake,"At Lake Berryessa,",1
+7.04,7.78,"Berryessa,","At Lake Berryessa,",2
+7.78,7.99,that,that hole is,0
+7.99,8.21,hole,that hole is,1
+8.21,8.41,is,that hole is,2
+8.41,9.07,72,72 feet across.,0
+9.07,9.36,feet,72 feet across.,1
+9.36,9.99,across.,72 feet across.,2
+10.04,10.28,But,But look,0
+10.28,10.7,look,But look,1
+10.71,11.05,under,under the water.,0
+11.05,11.22,the,under the water.,1
+11.22,11.91,water.,under the water.,2
+11.96,12.2,It’s,It’s a funnel,0
+12.2,12.36,a,It’s a funnel,1
+12.36,13.03,funnel,It’s a funnel,2
+13.04,13.28,on,on top of a tower!,0
+13.28,13.54,top,on top of a tower!,1
+13.54,13.64,of,on top of a tower!,2
+13.64,13.79,a,on top of a tower!,3
+13.79,14.45,tower!,on top of a tower!,4
+14.74,15.07,One,One drop,0
+15.07,15.65,drop,One drop,1
+15.65,16.03,falls,falls almost,0
+16.03,16.55,almost,falls almost,1
+16.55,17.07,200,"200 feet,",0
+17.07,17.61,"feet,","200 feet,",1
+17.63,17.93,takes,takes a hard right,0
+17.93,18.03,a,takes a hard right,1
+18.03,18.48,hard,takes a hard right,2
+18.48,19.07,right,takes a hard right,3
+19.12,19.45,and,and blasts,0
+19.45,20.01,blasts,and blasts,1
+20.01,20.34,into,into the creek.,0
+20.34,20.51,the,into the creek.,1
+20.51,21.12,creek.,into the creek.,2
+21.33,21.94,See?,See?,0
+21.98,22.12,The,The pipe goes,0
+22.12,22.58,pipe,The pipe goes,1
+22.58,22.98,goes,The pipe goes,2
+22.98,23.27,under,under the dam.,0
+23.27,23.43,the,under the dam.,1
+23.43,23.9,dam.,under the dam.,2
+23.99,24.42,Maya,Maya marked,0
+24.42,24.89,marked,Maya marked,1
+24.89,25.07,the,the rim,0
+25.07,25.47,rim,the rim,1
+25.47,25.66,on,on her model.,0
+25.66,25.81,her,on her model.,1
+25.81,26.45,model.,on her model.,2
+26.62,26.9,How,How low will,0
+26.9,27.13,low,How low will,1
+27.13,27.37,will,How low will,2
+27.37,27.61,Pip,Pip go?,0
+27.61,28.17,go?,Pip go?,1
+28.47,28.72,Once,Once the water dips,0
+28.72,28.81,the,Once the water dips,1
+28.81,29.25,water,Once the water dips,2
+29.25,29.66,dips,Once the water dips,3
+29.66,30.1,below,below that line…,0
+30.1,30.33,that,below that line…,1
+30.33,31.08,line…,below that line…,2
+31.24,31.9,Wait…,Wait…,0
+31.96,32.28,that’s,that’s it?,0
+32.28,32.78,it?,that’s it?,1
+32.9,33.41,Try,Try it with your,0
+33.41,33.52,it,Try it with your,1
+33.52,33.69,with,Try it with your,2
+33.69,33.91,your,Try it with your,3
+33.91,34.66,bathtub,bathtub plugged.,0
+34.66,35.34,plugged.,bathtub plugged.,1
+35.36,35.56,That,That little hole,0
+35.56,36.01,little,That little hole,1
+36.01,36.51,hole,That little hole,2
+36.51,36.77,near,near the top?,0
+36.77,36.92,the,near the top?,1
+36.92,37.39,top?,near the top?,2
+37.5,37.8,That’s,That’s the overflow.,0
+37.8,37.99,the,That’s the overflow.,1
+37.99,38.88,overflow.,That’s the overflow.,2
+39.0,39.37,Nothing,Nothing below it,0
+39.37,39.86,below,Nothing below it,1
+39.86,40.24,it,Nothing below it,2
+40.24,40.66,gets,gets in.,0
+40.66,41.26,in.,gets in.,1
+41.38,41.99,Same,Same with the lake.,0
+41.99,42.13,with,Same with the lake.,1
+42.13,42.31,the,Same with the lake.,2
+42.31,42.94,lake.,Same with the lake.,3
+43.0,43.55,"Okay,","Okay, Pip!",0
+43.55,44.0,Pip!,"Okay, Pip!",1
+44.04,44.32,You,You win!,0
+44.32,44.82,win!,You win!,1

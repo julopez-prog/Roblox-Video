@@ -1,5 +1,18 @@
 # Short film rulebook
 
+## Engineering mysteries · Giant Drain V3
+
+Use the [V3 film](../episodes/berryessa/v3/) and [engineering chapter](retention/ENGINEERING.md) for the current format. The [V2 review](../episodes/berryessa/v2/review/) explains why the story and camera changed. These are production tests for this series. Audience performance still needs measurement.
+
+1. Name the object in the opening question. Hold one view through the change and long enough to identify what survived. Keep the small witness visible under captions. Mark accelerated time when an ordinary viewer might infer a real-time event.
+2. Make a named character predict a result, perform a test and acknowledge the outcome. Keep the same visual reference and prop across scales. In V3, Maya marks a tank, the yellow line stays fixed and Pip floats. A separate dot travels down the shaft.
+3. Establish the whole route before following the detail. Change what the camera teaches with each view. A near-surface shot shows entry, a dive conveys depth, a fixed bend shows speed and a side view shows the physical impact. Return to one fixed view for the proof.
+4. Respect the event order. A held frame below the inlet should show no new flow across it. Residual water continues downstream. Let a delayed splash outlast its source. Compare height, flow, sound and words at the same frame index.
+5. Put one dimension on screen at a time. Aim callouts at the current object and clear them before a scale change. Keep the anchor, moving surface and witness clear of the active word. Use the phone crop for sign-off.
+6. Narrate the consequence and leave a short reaction gap. Keep water and musical continuity under that gap. Save repeated comic cues for the setup and return. Log the effect and the complete mix separately.
+7. Compare stopped states before resetting the loop. Use a second familiar example to show what the viewer can infer. State which path is closed. Keep scale assumptions, time compression and other real outlets in the notes.
+8. Decode the delivered video. Inspect every unexpected cut, shadow change and duplicate. Retake the affected shot. Check the local place, matching module source, original voices and effects, editable stems, subtitles, render logs and file hashes before release.
+
 ## Engineering mysteries · Giant Drain V2
 
 Read the [engineering chapter](retention/ENGINEERING.md) and [V2 build notes](../episodes/berryessa/v2/RECIPES.md). The new master lives [beside the original](../episodes/berryessa/v2/).

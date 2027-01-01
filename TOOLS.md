@@ -2,6 +2,10 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Giant Drain V3
+
+The active engineering short is [Maya’s experiment](episodes/berryessa/v3/). Use the [V3 guide](episodes/berryessa/v3/RECIPES.md) for replay and capture. Match the local file GiantDrainV3.rbxlx in Edit, then verify Workspace.GiantDrainV3.Film. Keep recovered instances and earlier films separate. The live preview uses a Windows sound player. The standalone MP4 includes the stereo mix and comparative split screen. For a lighting jump, retake the affected time range with a settled viewport, verify its pose rows against the full log and rebuild both plates.
+
 ## Giant Drain V2
 
 Open a local working copy of [GiantDrainV2.rbxlx](episodes/berryessa/v2/assets/GiantDrainV2.rbxlx). The [capture and replay guide](episodes/berryessa/v2/RECIPES.md) describes how the local Windows mix, Edit viewport, captions and frame index work together. The controller lives at Workspace.GiantDrainV2.Film. Keep the original LakeBerryessa place separate.

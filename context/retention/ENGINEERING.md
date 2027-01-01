@@ -1,12 +1,32 @@
 # Engineering mysteries · The proof has to move
 
-Use this page for systems a viewer can understand by watching a change. [Giant Drain V2](../../episodes/berryessa/v2/) is the worked example. The [first cut review](../../episodes/berryessa/review/) records what went wrong. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+Use this page for systems a viewer can understand by watching a change. [Giant Drain V3](../../episodes/berryessa/v3/) is the current worked example. The [V2 review](../../episodes/berryessa/v2/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+
+## V3 release decisions
+
+[Watch the result](../../episodes/berryessa/v3/) · [See production formulas](../../episodes/berryessa/v3/RECIPES.md) · [Check measurements](../../episodes/berryessa/v3/audit.json)
+
+| Problem in the previous cut | Editorial decision | Check in the master |
+|---|---|---|
+| The noun arrived late, and the eye had little time to identify the stopped inlet. | Ask why the drain stopped while the image is changing. Preserve the same viewpoint and lake level witness. | At 1.10 s the level first falls below the lip. The shot lasts through 2.83 s. The 1.73 s interval includes the last water clearing. |
+| A long cross-section made the route feel stationary. | Start wide enough to orient the viewer, change scale with the water and finish at an obstacle. | Show the submerged pier, cutaway, surface, shaft, bend and creek. The journey from the spoken “One drop” cue to the return wide is 6.40 s. V2 used 10.11 s. |
+| Width competed with the spoken height. | Give width a horizontal span at the top. Give the drop a separate vertical scale. | Scrub through the dive with sound off. Only the height belongs there. |
+| The host had no stake in the result. | Let the host be wrong. Make the experiment and the prediction understandable to a viewer who misses the voice. | Maya appears in 9.8 seconds of workshop views, twice V2’s closer dock time. The mark, moving water and final reaction are separate beats. |
+| A repeated squeak overshadowed the water. | Use the squeak twice. Contrast the intake roar, confined shaft, impact and last isolated drip. | At the narrated proof the effects fall 7.95 dB across adjacent one-second windows. The encoded stereo mix falls 1.51 dB because speech and music continue. |
+| A reset could be mistaken for part of the explanation. | End the demonstration with a simultaneous view of both stopped overflows. Return to the character before the loop. | The split lasts 65 frames. The closing pickup is 11 frames. |
+
+### Checks for the next experiment
+
+- Use a fixed reference with a recognizable shape at miniature size. Watch the sequence in portrait at 360 × 640. In V3 the simulated water travels 86.34 pixels while the projected reference remains fixed. Choose the distance by checking whether the crossing is easy to see.
+- Inspect each transition in motion and in single frames. In V3 one reset made the section dry after water returned in the previous shot. A shared height curve fixed it. A separate illumination jump at frame 331 disappeared when the underwater shot was recorded after the light grid settled. Retake the affected sequence and compare its poses to the original timeline.
+- Make the marker visible without covering the action. The point can be occluded by a rock when it reaches the splash. An in-bounds projection cannot prove an unobstructed view.
+- On future uploads, ask new viewers what changed, what Maya predicted, why Pip stayed afloat and where the remaining lake water could still leave. Compare missed answers, early retention, completion, saves and shares at matching ages. Several variables changed together. These production checks cannot predict audience results.
 
 ## Start with a test the audience can see
 
 1. Write the opening as two observations a viewer could make with the sound off. In this episode the waterfall vanishes and the lake stays full. Only then add the question about who turned it off.
 2. Show both states in the same frame of reference by two seconds. Save locations, measurements and job titles for the next clear beat. Make the first narrated verb coincide with the visible event. Check the state at 0, 0.5, 1, 1.5 and 2 seconds.
-3. Give one character a useful reaction. A small figure can establish the real scale of a structure in a wide shot. Cut in once to read a reaction or a prediction. Maya looks at the surviving duck, shrugs at “Nobody” and celebrates when the experiment works. No additional character has to explain the same fact.
+3. Give one character a useful reaction. A small figure can establish the real scale of a structure in a wide shot. Cut in once to read a reaction or a prediction. Maya predicts the duck will disappear, marks the high opening and concedes when Pip keeps floating. No additional character has to explain the same fact.
 4. Pick one object the viewer can follow across scales. Pip is a water-level witness in the reservoir and tub. Use a distinct marker for the water that actually enters the spillway. Avoid implying that a mascot or person is pulled through a dangerous real structure.
 
 ## Prove the mechanism
