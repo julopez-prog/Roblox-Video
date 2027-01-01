@@ -8,9 +8,11 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
-**[Giant Drain V5 · I lost five bucks to a duck](episodes/berryessa/v5/)** · [Watch the 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v5/assets/Giant-Drain-V5.mp4) · [Studio place](episodes/berryessa/v5/assets/GiantDrainV5.rbxlx) · [Compare all five cuts](episodes/berryessa/v5/review/) · [Yellow caption timing](episodes/berryessa/v5/review/sync.jpg) · [Recipe](episodes/berryessa/v5/RECIPES.md) · [Audit](episodes/berryessa/v5/audit.json)
+**[Giant Drain V6 · Maya wins the bet](episodes/berryessa/v6/)** · [Full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Giant-Drain-V6.mp4) · [Victory dance](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Maya-Finale.mp4) · [Expressions](episodes/berryessa/v6/assets/acting.jpg) · [Studio place](episodes/berryessa/v6/assets/GiantDrainV6.rbxlx) · [Sound comparison](episodes/berryessa/v6/soundcheck.csv) · [Recipe](episodes/berryessa/v6/RECIPES.md)
 
 ## Previous cuts and comparisons
+
+**[Giant Drain V5 · I lost five bucks to a duck](episodes/berryessa/v5/)** · [Watch the 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v5/assets/Giant-Drain-V5.mp4) · [Studio place](episodes/berryessa/v5/assets/GiantDrainV5.rbxlx) · [Compare all five cuts](episodes/berryessa/v5/review/) · [Yellow caption timing](episodes/berryessa/v5/review/sync.jpg) · [Recipe](episodes/berryessa/v5/RECIPES.md) · [Audit](episodes/berryessa/v5/audit.json)
 
 **[Giant Drain V4 · Will Pip reach the flag?](episodes/berryessa/v4/)** · [Watch the full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v4/assets/Giant-Drain-V4.mp4) · [Studio place](episodes/berryessa/v4/assets/GiantDrainV4.rbxlx) · [Experiment](episodes/berryessa/v4/assets/experiment.jpg) · [Camera continuity](episodes/berryessa/v4/assets/handoffs.jpg) · [Rebuild](episodes/berryessa/v4/RECIPES.md) · [Audit](episodes/berryessa/v4/audit.json)
 

@@ -1,5 +1,15 @@
 # Short film rulebook
 
+## Engineering mysteries · Giant Drain V6
+
+[Model and acting examples](../episodes/berryessa/v6/assets/acting.jpg) · [Sound measurements](../episodes/berryessa/v6/soundcheck.csv) · [Production notes](../episodes/berryessa/v6/RECIPES.md)
+
+1. **Model for the closest view.** Inspect the face at a three-quarter turn. Round the jaw and temples, check the edge where hair meets the hard hat and retain the character's color and silhouette. A recognizable outfit still needs a readable face.
+2. **Act with the eyes first.** A glance picks out the object. The brow shows what the character expects. The mouth responds to the result and the recorded voice. Let an expression last through the action that caused it.
+3. **Match the wager to the prop and the sound.** Five bucks gets five visible dollar bills and a paper flutter. Reuse the same prop on the payout. Check the count at phone size and remove the old sound.
+4. **Give the winner a physical reaction.** Anchor a celebration to contact. Move the hips, shoulders, elbows, hands and head at slightly different times. Check the pose at full reach and from the delivery camera. Keep the face and the reason for the win in frame.
+5. **Balance effects with the original dialogue.** Use short increases on physical contacts, preserve quieter tails and listen again under the words. Measure the effects bus against the old take while holding the voice fixed. Recheck the exported yellow word timing after changing sound or camera.
+
 ## Engineering mysteries · Giant Drain V5
 
 Use the [V5 experiment](../episodes/berryessa/v5/), [five-film comparison](../episodes/berryessa/v5/review/) and [engineering chapter](retention/ENGINEERING.md) together. The story and the word highlights depend on what actually happens in the recorded take.

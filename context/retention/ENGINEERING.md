@@ -1,6 +1,18 @@
 # Engineering mysteries · The proof has to move
 
-Use this page for systems a viewer can understand by watching a change. [Giant Drain V5](../../episodes/berryessa/v5/) is the current worked example. The [V4 review](../../episodes/berryessa/v5/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+Use this page for systems a viewer can understand by watching a change. [Giant Drain V6](../../episodes/berryessa/v6/) is the current worked example. The [V4 review](../../episodes/berryessa/v5/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+
+## V6 · Let the experiment change the character
+
+[Expression and pose sheet](../../episodes/berryessa/v6/assets/acting.jpg) · [Soundcheck](../../episodes/berryessa/v6/soundcheck.csv) · [Rebuild](../../episodes/berryessa/v6/RECIPES.md)
+
+A viewer on mute should be able to tell who thought they had won and when that changed. For Maya the sequence is a grin, a concentrated look at the duck, a worried glance, shock, a wink and finally laughter. Use distinct brows, gaze targets, eyelid curves and mouth shapes. Keep the speaking motion tied to the actor's track. A music beat or an effect under the actor must never open their mouth.
+
+Inspect the first appearance of the prop and the payout side by side. Count five notes at each point. Put the bottom edge of the notes above the duck's eye line. Check the entire move into position as well as the settled fan. The paper sound should enter as the notes move. The end of the movement can take a single register bell.
+
+Start the celebration when the duck lands. Turn the camera up to follow the jump, then pull back for the payoff. Check the arms at opposite extremes, hands at each clap and the tips of the boots behind the tank. A silhouette can be clean at the start and end while intersecting the set in between. Put confetti behind the actor and preserve the audience's view of the result.
+
+For the V6 sound pass the same dry speech was used in both versions. Across the full 45 seconds the effect track rose 3.93 dB RMS and the music bed fell 1 dB. At the latch the effect difference was 5.52 dB. At the last drip it was 7.23 dB. These values measure this edit. Compare the new mix on a phone before reusing these gains.
 
 ## V5 · One bet and two trials
 

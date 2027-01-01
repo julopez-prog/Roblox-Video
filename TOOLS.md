@@ -2,6 +2,12 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Giant Drain V6
+
+Use the [V6 rebuild instructions](episodes/berryessa/v6/RECIPES.md) and a separate GiantDrainV6.rbxlx in Edit. The rig samples a 60 Hz amplitude envelope for Maya. It uses the reviewed V5 word clock for captions. Keep those systems separate. A new take can change the spoken syllable rhythm even when the words are identical.
+
+Use the original V5 non-workshop picture if available. Capture only the three workshop ranges and run assemble.py to check their boundaries. Before saving the place, check for a clean viewport without the preview subtitle part or capture strip. The V6 release opens on the dance at 43.26 seconds. Check arm and leg clearance against the tank, count the five notes, and verify that Pip is visible below them in portrait framing.
+
 ## Giant Drain V5
 
 Start with the [V5 production guide](episodes/berryessa/v5/RECIPES.md). For playback use a working copy named GiantDrainV5.rbxlx under the episode work directory and exactly one matching Studio Edit window. The live monitor plays a local mix and renders temporary captions. The delivery has 2,700 frames at 60 fps and adds graphic cues in post.

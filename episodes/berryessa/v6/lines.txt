@@ -1,0 +1,27 @@
+N|0|1.42|This drain just quit!
+N|1.42|5.02|I bet Maya / five bucks / her duck couldn't / hit the bottom.
+M|5.02|6.69|Pip, you're / going down!
+N|6.69|9.33|She built a model / of Lake Berryessa's / spillway.
+N|9.33|10.59|See that / yellow rim?
+N|10.59|12.32|It's seventy-two / feet across!
+N|12.32|13.34|Follow that drop!
+N|13.34|15.48|It falls nearly / two hundred feet,
+N|15.48|16.5|hooks a right,
+N|16.5|18.37|and blasts into / Putah Creek!
+N|18.37|19.31|Your guess.
+N|19.31|20.93|Will Pip reach / that flag?
+M|20.93|21.49|Easy!
+N|21.49|22.71|Maya opens / the gate.
+N|22.71|24|Down he goes!
+N|24|24.8|Down...
+N|25|25.78|Wait.
+N|26.1|27.21|I win!
+N|27.21|28.55|The rim's too high.
+N|28.55|30.97|Water below it / can't get / into the pipe.
+N|30.97|34.13|Just like the / little overflow hole / in your bathtub.
+M|34.13|36.4|Who said the pipe / had to stay there?
+N|36.4|37.75|She lowered / the rim!
+N|37.75|39.45|Water started / spilling again.
+N|39.45|40.45|And Pip...
+M|40.45|42.08|Hit the bottom!
+N|42.08|45|Now I owe / a duck / five bucks.
