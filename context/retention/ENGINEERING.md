@@ -1,6 +1,32 @@
 # Engineering mysteries · The proof has to move
 
-Use this page for systems a viewer can understand by watching a change. [Giant Drain V4](../../episodes/berryessa/v4/) is the current worked example. The [V3 review](../../episodes/berryessa/v3/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+Use this page for systems a viewer can understand by watching a change. [Giant Drain V5](../../episodes/berryessa/v5/) is the current worked example. The [V4 review](../../episodes/berryessa/v5/review/) explains the revisions. The [research snapshot](../../analysis/engineering-mysteries/) records the comparison set.
+
+## V5 · One bet and two trials
+
+[Watch and rebuild](../../episodes/berryessa/v5/) · [Comparison with four earlier versions and engineering references](../../episodes/berryessa/v5/review/) · [Read the final caption timing](../../episodes/berryessa/v5/caption-check.csv)
+
+### Decide what deserves the viewer's attention
+
+Use one moving feature, a stationary mark and a finish condition. In V5 these are Pip, the yellow rim and a checkered flag. The first camera change brings Maya in at 1.57 s. The first five coins set a price. Restore those coins only after the second outcome. A second trial earns its time when the viewer can identify the one change that lets the first prediction fail.
+
+Let the narrator name the object and place in the shot where they are relevant. Keep short emphasis marks away from faces. Put the arrowhead beside the gate as it moves, follow the same water marker through adjacent cuts and remove the pointer once the audience has found the target. Use a span line for width. Test at 360 × 640 with the phone muted. Ask a viewer to point at the part that controls the level. If the moving part and a caption compete, move the entire phrase once.
+
+### Make the highlight follow the recording
+
+1. Freeze the final dialogue edit. Keep narrator and guest takes isolated from the score and impacts. Record the speaker and a time window for each line. Listen for any edit that clipped the start of a syllable.
+2. Use the known transcript to estimate word onsets on a mono copy, then inspect the isolated waveform and spectrogram. A recognizer can favor the middle of a vowel. Place the cue at the first audible sound, including a soft consonant when present. For a joined word choose the perceived boundary and mark uncertainty when reviewing.
+3. Keep a single list of reviewed seconds and a separate frame table. Round once with floor(seconds × fps + 0.5). End the previous token at the next start, exclusive. Release the last word at line end. A pause can be caption-free while ambient motion and sound continue. Never allocate time evenly by word count.
+4. Make the active word yellow on its first frame. Animate a small rise independently of the color change. Keep surrounding words white and the line anchored. Recheck short words, the first word after every speaker change, names, numbers and words under splashes or squeaks.
+5. Decode the finished film. Compare active and inactive word interiors to the timing sheet on every captioned frame. Correlate decoded audio to the mix in separate one-second blocks to catch both delay and drift. Check that all preview and final time bases start at the same origin. Listen again at normal speed. Store the measured display error separately from any human judgement about speech boundaries.
+
+### Spend motion and sound where causality is clear
+
+Use the Watch the Clock rhythm of an early visual surprise, a reaction, a planted prop, an escalation and a callback. Let a camera travel instead of cutting away from a physical change. A recoil at a splash or a landing is brief. Preserve the horizon and the marked level while the tank drains. Compare the final quarter of water displacement against the thickness of the reference line at phone size. Check that the last moving frame is still legible.
+
+Keep a continuous low bed. Use actual contact frames to time the accent, trimming leading silence by ear. Compare the full mix and the effects alone across symmetric windows. Limit both windows to the shorter available side at a file boundary. At the first tank stop V5 measured −7.42 dB in the effects and only −1.51 dB in the mix. The narrator's next line covered the difference. For a future test leave one more breath before the boast and keep the same picture.
+
+Use these measurements as checks for this production. Compare audience retention and sharing only with real post data at matched ages. Neither a caption audit nor a higher cut rate predicts distribution.
 
 ## V4 · Show the experiment from start to finish
 

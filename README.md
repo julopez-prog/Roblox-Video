@@ -8,9 +8,11 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
-**[Giant Drain V4 · Will Pip reach the flag?](episodes/berryessa/v4/)** · [Watch the full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v4/assets/Giant-Drain-V4.mp4) · [Studio place](episodes/berryessa/v4/assets/GiantDrainV4.rbxlx) · [Experiment](episodes/berryessa/v4/assets/experiment.jpg) · [Camera continuity](episodes/berryessa/v4/assets/handoffs.jpg) · [Rebuild](episodes/berryessa/v4/RECIPES.md) · [Audit](episodes/berryessa/v4/audit.json)
+**[Giant Drain V5 · I lost five bucks to a duck](episodes/berryessa/v5/)** · [Watch the 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v5/assets/Giant-Drain-V5.mp4) · [Studio place](episodes/berryessa/v5/assets/GiantDrainV5.rbxlx) · [Compare all five cuts](episodes/berryessa/v5/review/) · [Yellow caption timing](episodes/berryessa/v5/review/sync.jpg) · [Recipe](episodes/berryessa/v5/RECIPES.md) · [Audit](episodes/berryessa/v5/audit.json)
 
 ## Previous cuts and comparisons
+
+**[Giant Drain V4 · Will Pip reach the flag?](episodes/berryessa/v4/)** · [Watch the full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v4/assets/Giant-Drain-V4.mp4) · [Studio place](episodes/berryessa/v4/assets/GiantDrainV4.rbxlx) · [Experiment](episodes/berryessa/v4/assets/experiment.jpg) · [Camera continuity](episodes/berryessa/v4/assets/handoffs.jpg) · [Rebuild](episodes/berryessa/v4/RECIPES.md) · [Audit](episodes/berryessa/v4/audit.json)
 
 [Giant Drain V3, V2 and V1 · Side-by-side review and engineering benchmarks](episodes/berryessa/v3/review/)
 

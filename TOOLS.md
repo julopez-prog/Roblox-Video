@@ -2,9 +2,15 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Giant Drain V5
+
+Start with the [V5 production guide](episodes/berryessa/v5/RECIPES.md). For playback use a working copy named GiantDrainV5.rbxlx under the episode work directory and exactly one matching Studio Edit window. The live monitor plays a local mix and renders temporary captions. The delivery has 2,700 frames at 60 fps and adds graphic cues in post.
+
+For a timing edit, listen to the isolated dialogue. Check the alignment suggestions against spectrograms and the full mix. Update onsets.txt, then run titles.py, finish.py test, finish.py and audit.py from V5 with the captured frames available. Rerun review/compare.py to refresh the before-and-after samples. The [cue check](episodes/berryessa/v5/caption-check.csv) records first and last yellow frames. Keep the plain SRT separate from the burned highlights.
+
 ## Giant Drain V4
 
-Use [the V4 production guide](episodes/berryessa/v4/RECIPES.md) for the current engineering film. Confirm one GiantDrainV4.rbxlx in Studio Edit and its matching Workspace.GiantDrainV4.Film before capture. Use a working copy. Run preview.py for the 45-second live view with temporary captions and the Windows soundtrack. Use the MP4 for the final projected graphics and three-way comparison.
+Use [the V4 production guide](episodes/berryessa/v4/RECIPES.md) for the previous engineering film. Confirm one GiantDrainV4.rbxlx in Studio Edit and its matching Workspace.GiantDrainV4.Film before capture. Use a working copy. Run preview.py for the 45-second live view with temporary captions and the Windows soundtrack. Use the MP4 for the final projected graphics and three-way comparison.
 
 For a new take, check the viewport dimensions and capture center. Match the retake pose log to the original range. Run titles.py, mix.py, finish.py test, finish.py, proof.py and audit.py in that order. The proof board comes from the encoded master. Update the manifest after any new asset. When extracting a range with FFmpeg trim, reset PTS before counting frames. Derive frame windows from sample times. Do not round the start down and include a pre-event frame.
 

@@ -1,0 +1,94 @@
+{
+  "hook": {
+    "window_per_side_s": 0.85,
+    "crossing_s": 0.85,
+    "effects_dB": -1.454,
+    "mix_dB": -1.861
+  },
+  "proof": {
+    "window_per_side_s": 1.0,
+    "crossing_s": 25.7167,
+    "effects_dB": -7.42,
+    "mix_dB": -1.509
+  },
+  "rematch": {
+    "window_per_side_s": 1.0,
+    "crossing_s": 40.5333,
+    "effects_dB": -3.633,
+    "mix_dB": 2.967
+  },
+  "seconds": 45,
+  "fps": 60,
+  "frame_count": 2700,
+  "capture_px": [
+    456,
+    812
+  ],
+  "output_px": [
+    1080,
+    1920
+  ],
+  "stereo_hz": 48000,
+  "integrated_lufs": -15.1,
+  "peak_dbtp": -1.7,
+  "quietest_stereo_100ms_dbfs": -38.458,
+  "quietest_fx_100ms_dbfs": -52.689,
+  "quietest_score_100ms_dbfs": -66.179,
+  "max_master_to_wav_lag_samples_per_second": 0,
+  "words": 120,
+  "phrases": 48,
+  "caption_frames": 2269,
+  "yellow_word_frame_mismatches": 0,
+  "median_cue_rounding_ms": 4.5,
+  "max_cue_rounding_ms": 8.3333,
+  "minimum_mean_rgb": 55.17,
+  "adjacent_duplicates_54x96": 0,
+  "camera_cuts": [
+    94,
+    468,
+    564,
+    693,
+    753,
+    790,
+    912,
+    996,
+    1106,
+    1868,
+    2049,
+    2683
+  ],
+  "large_picture_changes_at_frames": [
+    94,
+    396,
+    468,
+    564,
+    693,
+    753,
+    790,
+    912,
+    996,
+    1106,
+    1582,
+    1583,
+    1868,
+    2049,
+    2433,
+    2683
+  ],
+  "other_large_changes": [
+    396,
+    1582,
+    1583,
+    2433
+  ],
+  "marker_handoff_px_360x640": [
+    0.132,
+    5.524
+  ],
+  "drop_frames": 233,
+  "drop_with_checker_and_rim_visible": 233,
+  "reference_drift_px_640": 0,
+  "water_travel_px_640": 63.48,
+  "lab_s": 29.5,
+  "studio_source_match": true
+}

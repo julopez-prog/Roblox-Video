@@ -1,8 +1,18 @@
 # Short film rulebook
 
+## Engineering mysteries · Giant Drain V5
+
+Use the [V5 experiment](../episodes/berryessa/v5/), [five-film comparison](../episodes/berryessa/v5/review/) and [engineering chapter](retention/ENGINEERING.md) together. The story and the word highlights depend on what actually happens in the recorded take.
+
+1. **Put a prediction in the picture.** Pair the problem with someone who cares before the opening explanation ends. Give the viewer a physical target. Plant an object that will return when the bet is settled.
+2. **Let the voice identify the setting.** A short arrow can show a boundary. Remove duplicate cards and labels when the dialogue already supplies the place, quantity or action. Reserve the yellow word for the voice currently heard, including guest lines.
+3. **Prove the rule twice.** On the second try change one thing viewers can see. Show who changes it and what follows. Separate the scale model from the real installation in speech and framing.
+4. **Use a common clock.** Align recorded speech, review consonant attacks, snap onsets to integer frames, then check the actual encoded file. Keep notes on how cues were chosen. A perfect render match does not establish perfect phonetic timing.
+5. **Compare the loss too.** V5 starts the human story earlier. V4 has a clearer audible stop. Carry that difference into future tests. Public share ratios are context for a hypothesis and cannot establish a winning cut.
+
 ## Engineering mysteries · Giant Drain V4
 
-Use [Will Pip reach the flag?](../episodes/berryessa/v4/) and the [engineering chapter](retention/ENGINEERING.md) for the current workflow. Preserve the earlier cuts for comparison. Apply these rules to the next engineering mystery when a viewer can predict and see a physical outcome.
+Use [Will Pip reach the flag?](../episodes/berryessa/v4/) and the [engineering chapter](retention/ENGINEERING.md) for the first full demonstration. Preserve the earlier cuts for comparison. Apply these rules to the next engineering mystery when a viewer can predict and see a physical outcome.
 
 1. **One testable question.** State the object and what changed in the first sentence. Give the host a measurable prediction and put the finish condition in the picture. A floating toy can descend while remaining afloat. Asking whether it sinks tests the wrong idea.
 2. **Show cause, change and result in that order.** Mark the boundary before opening anything. Keep the control, moving surface, fixed mark and target visible through the entire test. The host checks the result, then reacts. Keep enough of the shot to show the onset of the reaction.
