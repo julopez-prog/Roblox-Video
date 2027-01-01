@@ -2,6 +2,10 @@
 
 The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENTS.md), the [rulebook](context/RULEBOOK.md) and [tool notes](TOOLS.md).
 
+## Research for future shorts
+
+[Engineering mysteries · YouTube and TikTok comparisons](analysis/engineering-mysteries/) · [Lake Berryessa pilot and seven more ideas](analysis/engineering-mysteries/IDEAS.md)
+
 ## Current short
 
 **[New rulebook · The first ten seconds](context/retention/README.md)** · [Opening test](context/retention/openings.csv) · [Release tracker](context/retention/checkpoints.csv) · [Retention by story beat](analysis/clock-engagement/retention.svg)
