@@ -1,0 +1,32 @@
+{
+  "camera_runs_s": [
+    9.6,
+    23.367,
+    7.167,
+    3.367,
+    1.5
+  ],
+  "median_camera_run_s": 7.166666666666667,
+  "side_view_pct": 67.85,
+  "tub_view_s": 3.367,
+  "caption_units": 98,
+  "caption_units_per_min": 130.66666666666666,
+  "caption_coverage_pct": 92.76,
+  "dry_s": 35.833,
+  "rising_s": 21.667,
+  "below_word_s": 36.8,
+  "delay_to_below_s": 0.967,
+  "overflow_word_s": 43.48,
+  "dot_visible_s": 22.167,
+  "dot_crossing_left_lip_s": 22.59,
+  "dot_wait_before_crossing_s": 11.92,
+  "tracer_vertical_speed_equal_time_thirds_ft_s": [
+    41.8,
+    77.7,
+    41.8
+  ],
+  "rim_camera_shift_px_640": 137.0,
+  "head_change_est_px_640": 33.3,
+  "word_below_after_crossing_ms": 967,
+  "sfx_change_at_stop_db": 0.83
+}

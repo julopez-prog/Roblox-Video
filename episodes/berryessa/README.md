@@ -4,6 +4,8 @@
 
 ![From the overhead spillway, through the cutaway and back via the bathtub](assets/board.jpg)
 
+[Editorial review against five openings](review/) · [View and engagement comparisons](review/cohorts.csv) · [Phone-size waterline check](review/rim.jpg)
+
 ## How the film answers the question
 
 The inlet of the morning glory spillway sits high in Lake Berryessa. As long as the reservoir surface is higher than the rim, the surplus can spill through. Below it, gravity can carry away the water already inside the pipe, but the lake cannot feed this opening. Other outlets and withdrawals can still lower the lake. The final bathtub shot makes that distinction visible. A bathtub can drain through its bottom plug even after the high overflow has stopped.
