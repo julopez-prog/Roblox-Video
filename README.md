@@ -8,6 +8,10 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Giant Drain V2](episodes/berryessa/v2/)** · [Watch the revised 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v2/assets/Giant-Drain-V2.mp4) · [Studio place](episodes/berryessa/v2/assets/GiantDrainV2.rbxlx) · [Board](episodes/berryessa/v2/assets/board.jpg) · [Engineering rulebook](context/retention/ENGINEERING.md)
+
+### Original pilot
+
 **[Why Can’t This Giant Drain Empty the Lake?](episodes/berryessa/)** · [Watch the 45-second film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/assets/Giant-Drain.mp4) · [Studio place](episodes/berryessa/assets/LakeBerryessa.rbxlx) · [Shot board](episodes/berryessa/assets/board.jpg) · [Rebuild](episodes/berryessa/RECIPES.md)
 
 Follow a blue drop over the lip of Lake Berryessa’s morning glory spillway and through the elbow into Putah Creek. The side view shows how the water stops spilling while the lake stays full.

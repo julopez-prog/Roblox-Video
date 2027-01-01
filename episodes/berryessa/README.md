@@ -1,5 +1,7 @@
 # Why Can't This Giant Drain Empty the Lake?
 
+**[V2 with Maya and Pip](v2/)** includes the visible shutoff, accelerating tracer, plugged bathtub and revised sound mix. This page preserves the first cut and its measurements.
+
 [Watch the 45-second film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/assets/Giant-Drain.mp4) · [Roblox Studio place](assets/LakeBerryessa.rbxlx) · [Importable model](assets/LakeBerryessa.rbxm) · [Clean video](assets/Lake-Clean.mp4) · [Stereo mix](assets/mix.wav) · [Subtitles](assets/Lake-Berryessa.srt)
 
 ![From the overhead spillway, through the cutaway and back via the bathtub](assets/board.jpg)

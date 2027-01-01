@@ -1,0 +1,83 @@
+{
+  "duration_seconds": 45.0,
+  "size": [
+    1080,
+    1920
+  ],
+  "source_crop": [
+    456,
+    812
+  ],
+  "fps": 30,
+  "encoded_frames": 1350,
+  "stereo_hz": 48000,
+  "integrated_LUFS": -15.1,
+  "true_peak_dBTP": -1.9,
+  "quietest_100ms_mono_dBFS": -36.58,
+  "black_frames": 0,
+  "adjacent_duplicates_at_54x96": 0,
+  "large_picture_changes_at_frames": [
+    58,
+    101,
+    215,
+    251,
+    686,
+    739,
+    995,
+    1063,
+    1279
+  ],
+  "first_hundred_ms_caption": 0.0,
+  "caption_chunks": 39,
+  "caption_units": 110,
+  "tracer_xy_min": [
+    0.33363,
+    0.43709
+  ],
+  "tracer_xy_max": [
+    0.72278,
+    0.62848
+  ],
+  "no_new_flow_below_lip": true,
+  "first_wet_frame_after_rain": 363,
+  "dry_again_at_frame": 921,
+  "opening_stop": {
+    "frame": 32,
+    "time_s": 1.0666666666666667,
+    "before_dBFS": -22.556,
+    "after_dBFS": -28.928,
+    "delta_dB": -6.37
+  },
+  "proof_stop": {
+    "frame": 921,
+    "time_s": 30.7,
+    "before_dBFS": -27.806,
+    "after_dBFS": -35.178,
+    "delta_dB": -7.37
+  },
+  "static_crest_movement_640px": 0.0,
+  "lake_level_travel_640px": 89.56,
+  "section_pct": 55.11,
+  "bath_seconds": 7.2,
+  "dock_close_seconds": 4.9,
+  "uninterrupted_camera_runs_s": [
+    1.933,
+    1.433,
+    3.8,
+    1.2,
+    14.5,
+    1.767,
+    8.533,
+    2.267,
+    7.2,
+    2.367
+  ],
+  "tracer_wait_to_lip_s": 1.17,
+  "straight_fall_model_ft_s_thirds": [
+    28.65,
+    61.94,
+    95.24
+  ],
+  "quietest_score_100ms_dbfs": -79.34,
+  "quietest_fx_100ms_dbfs": -40.44
+}

@@ -2,6 +2,10 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Giant Drain V2
+
+Open a local working copy of [GiantDrainV2.rbxlx](episodes/berryessa/v2/assets/GiantDrainV2.rbxlx). The [capture and replay guide](episodes/berryessa/v2/RECIPES.md) describes how the local Windows mix, Edit viewport, captions and frame index work together. The controller lives at Workspace.GiantDrainV2.Film. Keep the original LakeBerryessa place separate.
+
 ## Watch the Clock · Impact
 
 Keep the full checkout. Use the [replay and capture guide](episodes/midnight/impact/RECIPES.md) and [game adapter notes](episodes/midnight/impact/boss/). In Untitled Experience, use Workspace.ClockImpact.Film for the 60 fps edit. The local player drives the Studio camera and PC audio from the same start. The editable file contains dormant boss modules. The film's procedural rig does not need hosted animation IDs.

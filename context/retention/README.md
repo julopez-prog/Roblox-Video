@@ -1,5 +1,7 @@
 # Roblox shorts rulebook · The first ten seconds
 
+For the engineering series, use the [mechanism, character and sound tests](ENGINEERING.md). [Giant Drain V2](../../episodes/berryessa/v2/) demonstrates a before-and-after opening and a locked waterline proof.
+
 **Edition 1 · January 2027**
 
 Use this guide when writing a new town story, planning a revision or reviewing a release. Use the [production rulebook](../RULEBOOK.md) for character continuity, effects, sound and capture. The [Impact release](../../episodes/midnight/impact/) stays intact. The alternate opening below is a proposal.

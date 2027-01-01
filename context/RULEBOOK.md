@@ -1,5 +1,14 @@
 # Short film rulebook
 
+## Engineering mysteries · Giant Drain V2
+
+Read the [engineering chapter](retention/ENGINEERING.md) and [V2 build notes](../episodes/berryessa/v2/RECIPES.md). The new master lives [beside the original](../episodes/berryessa/v2/).
+
+1. Open with a change that viewers can verify by two seconds. Let the same recognizable scene show what vanished and what remained. Delay measurements until after the surprise.
+2. Give each character one reason to be there. A reaction establishes scale, a floating prop marks the water level and a tracer follows the route. Keep their roles separate.
+3. Anchor the proof shot. Show the moving surface pass a fixed point. Tie motion, caption and audio to the crossing. Check the residual water or debris after new input stops.
+4. Record the distinction between reference dimensions and illustrative physics. Measure the finished cut. Treat the next release as a test of the whole revision whenever several variables changed.
+
 ## Current editorial rules · First ten seconds
 
 Read the [retention rulebook](retention/README.md) for story planning, opening reviews and release decisions. It draws on [281 Roblox TikToks](../analysis/clock-engagement/) and the first Watch the Clock dashboard snapshot. The production rules below still govern the approved Impact cut.
