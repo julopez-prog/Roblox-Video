@@ -1,0 +1,7 @@
+cut,checkpoint_h,age_precision,duration_s,views,likes,comments,self_comments,shares,saves,new_followers,followers_at_post,retention_1s_pct,retention_2s_pct,retention_5s_pct,retention_10s_pct,retention_10s_source,average_seconds,total_play_seconds,completion_pct,traffic_source,notes
+A_Impact,10,approximate,75,69,9,1,,0,0,0,,87,,,26,graph_estimate,18.67,2147,7,unavailable,Most common exit at 2 s. Percentage at 2 s unknown. Watch time cards disagree.
+A_Impact,24,,75,,,,,,,,,,,,,,,,,,
+A_Impact,72,,75,,,,,,,,,,,,,,,,,,
+B_Proposed,10,,75,,,,,,,,,,,,,,,,,,
+B_Proposed,24,,75,,,,,,,,,,,,,,,,,,
+B_Proposed,72,,75,,,,,,,,,,,,,,,,,,

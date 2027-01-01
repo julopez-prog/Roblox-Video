@@ -1,5 +1,13 @@
 # Short film rulebook
 
+## Current editorial rules · First ten seconds
+
+Read the [retention rulebook](retention/README.md) for story planning, opening reviews and release decisions. It draws on [281 Roblox TikToks](../analysis/clock-engagement/) and the first Watch the Clock dashboard snapshot. The production rules below still govern the approved Impact cut.
+
+1. Show the impossible detail by two seconds. Connect it to the narrator’s choice by four. Check the whole opening on a muted phone.
+2. Test the opening before speeding up the camera or changing the rest of the episode. Keep the original and the [proposed 4.15-second alternative](retention/openings.csv) separate.
+3. Log [10-, 24- and 72-hour results](retention/checkpoints.csv). Use ten-second retention as the primary opening measure. Separate reach, likes, shares, saves and completion. Treat [trial targets](retention/targets.csv) as hypotheses until gains repeat.
+
 ## Current direction · Watch the Clock, Impact
 
 Use [ClockImpact](../episodes/midnight/impact/) in the approved edit place. Keep the prior night cut intact. The [build guide](../episodes/midnight/impact/RECIPES.md), [cue sheet](../episodes/midnight/impact/sound-cues.csv), [brief images](../episodes/midnight/impact/assets/brief/) and [70-post comparison](../episodes/midnight/impact/REVIEW.md) document this revision. Get the user's decision on the review before starting another creative pass.

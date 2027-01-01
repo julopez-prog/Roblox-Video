@@ -1,0 +1,6 @@
+metric,unit,impact_baseline,baseline_source,trial_goal,priority
+retention_10s_pct,percent,26,graph_estimate,45,primary
+retention_1s_pct,percent,87,dashboard,90,secondary
+average_seconds,seconds,18.67,dashboard_discrepancy,30,secondary
+completion_pct,percent,7,dashboard,15,secondary
+like_pct,percent,13.043478,9_likes_in_69_views,8,guardrail

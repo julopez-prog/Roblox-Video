@@ -2,6 +2,8 @@
 
 [Report](README.md) · [Owner snapshot](owner.json) · [First-day public posts](recent.csv) · [Archived posts](archive.csv) · [Cohort membership](groups.csv)
 
+[Screening decisions and partial recheck](audit/) · [Retention chart source](retention_chart.py)
+
 ## Which posts count
 
 The starting point was the [screening log](../town70/screen.csv) of the [original study](../town70/METHODS.md). Retain every visually accepted post, including young posts and missing follower estimates. That leaves 123 unique TikTok IDs from 101 handles, including all 70 originally paired posts and 53 more. Keep the Dec 31, 2026 UTC TikWM snapshots aligned with those screens, including the old estimated follower counts. All five engagement counters for each of the original 70 match [posts.csv](../town70/posts.csv). The historical sampling frame excluded the middle range of likes. It cannot supply an ordinary first-day target.
@@ -38,6 +40,8 @@ Run from this folder with Python 3.12 and NumPy 2.5.5. The saved CSVs are suffic
 python analyze.py
 python sensitivity.py
 python chart.py
+python retention_chart.py
+python audit/verify.py
 ```
 
 [Archive preparation](archive.py) documents the original import from the project's local metadata directory. [Discovery](discover.py), [post reader](collect.py) and [recent collection](recent.py) document the live path. Running discovery and collection again would change the sample and overwrite snapshots. Use a separate copy for a new study. Public counters, availability and markup can change.

@@ -4,6 +4,8 @@
 
 [Comparison with 70 TikToks](REVIEW.md) · [Measurements](comparison.csv) · [Recipes and formulas](RECIPES.md) · [Game entrance modules](boss/README.md) · [Rulebook](../../../context/RULEBOOK.md) · [Previous cut](../2027/)
 
+[Post-release engagement review](../../../analysis/clock-engagement/) · [First ten seconds rulebook](../../../context/retention/README.md) · [Proposed opening comparison](../../../context/retention/openings.csv)
+
 The narrator gets fireworks banned after his best friend Eric sends one straight at his face. A year later Aria notices eight extra hands on Big Ben. The town has just outlawed its only defense. The President has a red button, the janitor has a mop and the viewer has a very bad place to stand.
 
 | Time | What to check |

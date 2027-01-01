@@ -1,0 +1,6 @@
+variant,status,in_frame,out_frame_exclusive,in_seconds,out_seconds,narrator,picture,check
+A,Impact reference,0,122,0.00,2.0333,"In this town, I got fireworks banned.","Soot and cracked glasses. The narrator confesses.","Banned ends at 1.96 seconds. Let the rest of this interval breathe."
+A,Impact reference,122,249,2.0333,4.15,"That's why you're standing on a tongue.","Pull out to the shoe and the mouth.","Tongue begins at 3.57 seconds. The next line begins at frame 249."
+B,Proposed,0,51,0.00,0.85,"See those hands?","Keep the cracked glasses. Two clock hands become ten in the reflection.","Two regular hands must still read as hands. Move the dial closer if needed."
+B,Proposed,51,120,0.85,2.00,"Eight are legs.","The extra eight bend and grip the rim. The eyes follow the movement.","Read the threat with the sound off. No full boss or theme yet."
+B,Proposed,120,249,2.00,4.15,"And I banned our only weapon.","Show the striped rocket crossing the ban mark. Widen to the same shoe and teeth.","Keep the rocket visible on weapon. Rejoin the original rewind on frame 249."

@@ -4,6 +4,8 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[New rulebook · The first ten seconds](context/retention/README.md)** · [Opening test](context/retention/openings.csv) · [Release tracker](context/retention/checkpoints.csv) · [Retention by story beat](analysis/clock-engagement/retention.svg)
+
 [Watch the Clock on TikTok · first ten hours and 281 comparison posts](analysis/clock-engagement/) · [Engagement statistics](analysis/clock-engagement/benchmarks.csv) · [Methods](analysis/clock-engagement/METHODS.md)
 
 **[Watch the Clock · Impact](episodes/midnight/impact/)** · [Master](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/midnight/impact/assets/Watch-the-Clock-Impact.mp4) · [Phone](episodes/midnight/impact/assets/Watch-the-Clock-Impact-Phone.mp4) · [Studio](episodes/midnight/impact/assets/ClockImpact.rbxm) · [Review against 70 TikToks](episodes/midnight/impact/REVIEW.md)

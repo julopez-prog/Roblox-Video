@@ -8,6 +8,8 @@ The upload reached very few viewers. The people who saw it liked it at an unusua
 
 ![Watch the Clock sits to the left of the 64 similar-age TikToks, with a higher like rate than 60 of them.](reach.svg)
 
+[Apply the findings in the new rulebook](../../context/retention/README.md) · [953 screening decisions](audit/) · [Release tracker](../../context/retention/checkpoints.csv)
+
 ## The comparison that matters most
 
 The [original 70](../town70/) selected opposite ends of the like distribution. I added the other 53 stories that passed visual review and collected **158 additional first-day posts from 61 creators** without requiring a particular number of likes or views. Of those new posts, 145 mention “In This Town” in the caption. All are Roblox-tagged or mention Roblox. Two further lookups crossed 24 hours and are excluded.
@@ -43,6 +45,8 @@ Two examples show why high like rates alone tell us little about distribution. [
 Within 24 accounts that each had two posts within one hour of each other in age, the higher-view post also had a higher like rate in 15 pairs, a higher share rate in 11 and a higher save rate in 13. Six pairs tied on shares. The [paired results](paired-results.csv) show why the stronger share and save differences in the original selected extremes should not become an editing rule for every new upload.
 
 ## Where the story loses viewers
+
+![Retention at the confession, classroom, clock, spider, swallow and ending](retention.svg)
 
 | Time | What the dashboard shows | What happens in the archived Impact cut |
 |---|---|---|

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" role="img">
+<title>Watch the Clock retention by story beat</title>
+<desc>One-second retention was 87 percent. Roughly 26 percent remained at the classroom. Completion was 7 percent.</desc>
+<rect width="980" height="540" fill="#111b2a" rx="18"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="40" y="43" fill="#f0f6ff" font-weight="700" font-size="29">Watch the Clock   /   Who stayed for the reveal?</text>
+<text x="40" y="76" fill="#c0cfdf" font-weight="400" font-size="18">69 views   ·   First snapshot around hour 10   ·   One bar per checkpoint</text>
+<text x="40" y="118" fill="#ffcf62" font-weight="700" font-size="20">Most common exit at 2 seconds</text>
+<text x="384" y="118" fill="#c0cfdf" font-weight="400" font-size="18">The exact percentage at that moment is unknown.</text>
+<text x="40" y="166" fill="#c0cfdf" font-weight="700" font-size="18">1s</text>
+<text x="115" y="166" fill="#f0f6ff" font-weight="400" font-size="18">Fireworks confession</text>
+<rect x="354" y="151" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="151" width="435" height="16" rx="8" fill="#68dbed"/>
+<text x="875" y="166" fill="#68dbed" font-weight="700" font-size="19">87%</text>
+<text x="40" y="212" fill="#c0cfdf" font-weight="700" font-size="18">10s</text>
+<text x="115" y="212" fill="#f0f6ff" font-weight="400" font-size="18">Classroom arrives</text>
+<rect x="354" y="197" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="197" width="130" height="16" rx="8" fill="#ffcf62"/>
+<text x="875" y="212" fill="#ffcf62" font-weight="700" font-size="19">≈26%</text>
+<text x="40" y="258" fill="#c0cfdf" font-weight="700" font-size="18">20s</text>
+<text x="115" y="258" fill="#f0f6ff" font-weight="400" font-size="18">Eric points to the clock</text>
+<rect x="354" y="243" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="243" width="90" height="16" rx="8" fill="#ffcf62"/>
+<text x="875" y="258" fill="#ffcf62" font-weight="700" font-size="19">≈18%</text>
+<text x="40" y="304" fill="#c0cfdf" font-weight="700" font-size="18">33s</text>
+<text x="115" y="304" fill="#f0f6ff" font-weight="400" font-size="18">Spider arrives</text>
+<rect x="354" y="289" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="289" width="75" height="16" rx="8" fill="#ffcf62"/>
+<text x="875" y="304" fill="#ffcf62" font-weight="700" font-size="19">≈15%</text>
+<text x="40" y="350" fill="#c0cfdf" font-weight="700" font-size="18">50s</text>
+<text x="115" y="350" fill="#f0f6ff" font-weight="400" font-size="18">Earth gets eaten</text>
+<rect x="354" y="335" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="335" width="55" height="16" rx="8" fill="#ffcf62"/>
+<text x="875" y="350" fill="#ffcf62" font-weight="700" font-size="19">≈11%</text>
+<text x="40" y="396" fill="#c0cfdf" font-weight="700" font-size="18">60s</text>
+<text x="115" y="396" fill="#f0f6ff" font-weight="400" font-size="18">The spicy punchline</text>
+<rect x="354" y="381" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="381" width="50" height="16" rx="8" fill="#ffcf62"/>
+<text x="875" y="396" fill="#ffcf62" font-weight="700" font-size="19">≈10%</text>
+<text x="40" y="442" fill="#c0cfdf" font-weight="700" font-size="18">75s</text>
+<text x="115" y="442" fill="#f0f6ff" font-weight="400" font-size="18">Full watch</text>
+<rect x="354" y="427" width="500" height="16" rx="8" fill="#2c3c52"/>
+<rect x="354" y="427" width="35" height="16" rx="8" fill="#68dbed"/>
+<text x="875" y="442" fill="#68dbed" font-weight="700" font-size="19">7%</text>
+<text x="40" y="491" fill="#68dbed" font-weight="700" font-size="17">Dashboard reading</text>
+<text x="247" y="491" fill="#ffcf62" font-weight="700" font-size="17">Approximate graph reading</text>
+<text x="40" y="519" fill="#c0cfdf" font-weight="400" font-size="16">Graph estimates can vary by several percentage points. No peer retention data was available.</text>
+</g></svg>
