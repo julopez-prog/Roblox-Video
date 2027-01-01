@@ -1,0 +1,39 @@
+{
+  "duration_seconds": 45.0,
+  "size": [
+    1080,
+    1920
+  ],
+  "source_crop": [
+    456,
+    812
+  ],
+  "fps": 30,
+  "encoded_frames": 1350,
+  "stereo_hz": 48000,
+  "integrated_LUFS": -14.9,
+  "true_peak_dBTP": -1.6,
+  "quietest_100ms_mono_dBFS": -44.85,
+  "black_frames": 0,
+  "adjacent_duplicates_at_54x96": 0,
+  "large_picture_changes_at_frames": [
+    288,
+    989,
+    1204,
+    1305
+  ],
+  "first_hundred_ms_caption": 0.07,
+  "caption_chunks": 39,
+  "caption_units": 98,
+  "tracer_xy_min": [
+    0.17345,
+    0.24813
+  ],
+  "tracer_xy_max": [
+    0.63926,
+    0.71406
+  ],
+  "no_new_flow_below_lip": true,
+  "first_wet_frame_after_rain": 650,
+  "dry_again_at_frame": 1075
+}

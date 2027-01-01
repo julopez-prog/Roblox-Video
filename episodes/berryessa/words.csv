@@ -1,0 +1,99 @@
+start,end,word,caption,index
+0.07,0.45,Why,Why can't this,0
+0.45,0.78,can't,Why can't this,1
+0.78,1.03,this,Why can't this,2
+1.03,1.53,giant,giant drain,0
+1.53,1.97,drain,giant drain,1
+1.97,2.32,empty,empty the lake?,0
+2.32,2.46,the,empty the lake?,1
+2.46,2.91,lake?,empty the lake?,2
+3.06,3.25,It's,It's 72 feet across.,0
+3.25,3.98,72,It's 72 feet across.,1
+3.98,4.36,feet,It's 72 feet across.,2
+4.36,4.92,across.,It's 72 feet across.,3
+5.07,5.35,You'd,You'd think it could,0
+5.35,5.57,think,You'd think it could,1
+5.57,5.72,it,You'd think it could,2
+5.72,6.02,could,You'd think it could,3
+6.02,6.5,swallow,swallow every,0
+6.5,6.96,every,swallow every,1
+6.96,7.35,last,last drop.,0
+7.35,7.93,drop.,last drop.,1
+8.04,8.56,But,But look,0
+8.56,9.1,look,But look,1
+9.1,9.42,where,where they put it.,0
+9.42,9.64,they,where they put it.,1
+9.64,9.88,put,where they put it.,2
+9.88,10.41,it.,where they put it.,3
+10.93,11.62,See,See that,0
+11.62,11.92,that,See that,1
+11.92,12.33,blue,blue dot?,0
+12.33,12.81,dot?,blue dot?,1
+13.04,13.29,The,The rim is,0
+13.29,13.68,rim,The rim is,1
+13.68,13.99,is,The rim is,2
+13.99,14.51,way,"way up here,",0
+14.51,14.9,up,"way up here,",1
+14.9,15.43,"here,","way up here,",2
+15.53,15.81,near,near the top of,0
+15.81,16.01,the,near the top of,1
+16.01,16.27,top,near the top of,2
+16.27,16.48,of,near the top of,3
+16.48,17.39,California's,California's,0
+17.39,17.81,Lake,Lake Berryessa.,0
+17.81,18.77,Berryessa.,Lake Berryessa.,1
+19.03,19.24,As,As the lake,0
+19.24,19.41,the,As the lake,1
+19.41,19.87,lake,As the lake,2
+19.87,20.45,rises,rises above,0
+20.45,21.0,above,rises above,1
+21.0,21.38,that,"that edge,",0
+21.38,21.94,"edge,","that edge,",1
+22.16,22.35,the,the extra water,0
+22.35,22.95,extra,the extra water,1
+22.95,23.49,water,the extra water,2
+23.49,24.16,spills,spills in.,0
+24.16,24.78,in.,spills in.,1
+24.92,25.04,It,It drops about,0
+25.04,25.82,drops,It drops about,1
+25.82,26.23,about,It drops about,2
+26.23,26.83,200,"200 feet,",0
+26.83,27.49,"feet,","200 feet,",1
+27.68,28.1,turns,turns a,0
+28.1,28.29,a,turns a,1
+28.29,28.9,right,"right angle,",0
+28.9,29.55,"angle,","right angle,",1
+29.74,29.96,and,and comes out,0
+29.96,30.27,comes,and comes out,1
+30.27,30.53,out,and comes out,2
+30.53,31.34,downstream,downstream in,0
+31.34,31.65,in,downstream in,1
+31.65,32.09,Putah,Putah Creek.,0
+32.09,32.76,Creek.,Putah Creek.,1
+33.0,33.29,Now,Now watch the,0
+33.29,33.7,watch,Now watch the,1
+33.7,33.9,the,Now watch the,2
+33.9,34.28,water,water level fall.,0
+34.28,34.69,level,water level fall.,1
+34.69,35.24,fall.,water level fall.,2
+35.4,35.63,The,The instant it,0
+35.63,36.19,instant,The instant it,1
+36.19,36.35,it,The instant it,2
+36.35,36.8,drops,drops below,0
+36.8,37.23,below,drops below,1
+37.23,37.47,that,"that rim,",0
+37.47,37.93,"rim,","that rim,",1
+38.02,38.4,nothing,nothing else,0
+38.4,38.74,else,nothing else,1
+38.74,39.03,can,can get in.,0
+39.03,39.28,get,can get in.,1
+39.28,39.87,in.,can get in.,2
+40.03,40.27,The,The trick?,0
+40.27,41.04,trick?,The trick?,1
+41.2,41.54,You've,You've been looking,0
+41.54,41.83,been,You've been looking,1
+41.83,42.3,looking,You've been looking,2
+42.3,42.45,at,at the bathtub's,0
+42.45,42.69,the,at the bathtub's,1
+42.69,43.48,bathtub's,at the bathtub's,2
+43.48,44.88,overflow.,overflow.,0

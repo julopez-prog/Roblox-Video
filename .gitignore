@@ -28,3 +28,7 @@ work/
 
 !episodes/midnight/impact/assets/*.wav
 !episodes/midnight/impact/assets/*.mp4
+
+!episodes/berryessa/assets/*.mp4
+!episodes/berryessa/assets/*.wav
+!episodes/berryessa/assets/*.rbxlx

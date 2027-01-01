@@ -8,6 +8,12 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Why Can’t This Giant Drain Empty the Lake?](episodes/berryessa/)** · [Watch the 45-second film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/assets/Giant-Drain.mp4) · [Studio place](episodes/berryessa/assets/LakeBerryessa.rbxlx) · [Shot board](episodes/berryessa/assets/board.jpg) · [Rebuild](episodes/berryessa/RECIPES.md)
+
+Follow a blue drop over the lip of Lake Berryessa’s morning glory spillway and through the elbow into Putah Creek. The side view shows how the water stops spilling while the lake stays full.
+
+## Retention research and previous short
+
 **[New rulebook · The first ten seconds](context/retention/README.md)** · [Opening test](context/retention/openings.csv) · [Release tracker](context/retention/checkpoints.csv) · [Retention by story beat](analysis/clock-engagement/retention.svg)
 
 [Watch the Clock on TikTok · first ten hours and 281 comparison posts](analysis/clock-engagement/) · [Engagement statistics](analysis/clock-engagement/benchmarks.csv) · [Methods](analysis/clock-engagement/METHODS.md)
