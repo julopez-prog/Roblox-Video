@@ -1,0 +1,32 @@
+{
+  "lab_intervals_s": [
+    [
+      2.833,
+      6.6
+    ],
+    [
+      23.967,
+      26.667
+    ],
+    [
+      31.267,
+      32.9
+    ],
+    [
+      42.933,
+      44.633
+    ]
+  ],
+  "workshop_s": 9.8,
+  "workshop_absence_s": 17.367,
+  "model_fall_frames": 74,
+  "model_fall_seen_in_lab": 0,
+  "visible_outlet_frames": 63,
+  "earliest_outlet_spray_input_s": 13.197,
+  "full_discharge_from_s": 11.93,
+  "full_discharge_until_s": 27.6,
+  "start_of_visible_lake_fall_s": 27.6,
+  "spoken_prediction_end_s": 28.17,
+  "time_from_bet_end_to_first_rim_s": 20.0,
+  "split_s": 2.167
+}

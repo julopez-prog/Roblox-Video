@@ -1,5 +1,7 @@
 # Why Can’t This Giant Drain Empty the Lake? · V3
 
+[Read the three-cut review and engineering benchmarks](review/) · [See the test Maya performs off camera](review/experiment.jpg) · [Compare the tracer cuts](review/handoffs.jpg)
+
 [Watch the 45-second film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v3/assets/Giant-Drain-V3.mp4) · [Roblox Studio place](assets/GiantDrainV3.rbxlx) · [Editable model](assets/GiantDrainV3.rbxm) · [Clean footage](assets/V3-Clean.mp4) · [Stereo mix](assets/mix.wav) · [Subtitles](assets/Giant-Drain-V3.srt)
 
 ![Time-lapse, Maya’s prediction, the 3D water route, the fixed rim and the bathtub demonstration](assets/board.jpg)

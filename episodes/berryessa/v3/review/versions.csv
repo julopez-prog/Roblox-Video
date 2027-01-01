@@ -1,0 +1,4 @@
+version,frames,cuts,median_run_s,longest_run_s,first_cut_s,first_below_s,hold_after_first_s,first_spoken_rim_cue_s,proof_s,caption_minus_crossing_ms,proof_rim_drift_px,relative_level_change_px,section_s,section_pct,longest_section_s,caption_units,units_min,phrases,caption_pct,caption_position_change_within_phrase_s,LUFS,proof_effects_dB,proof_mix_dB
+1,1350,4,7.167,23.367,9.6,18.233,,13.29,35.833,967,120.365,37.814,30.533,67.852,30.533,98,130.667,39,92.756,23.433,-14.9,0.83,-0.369
+2,1350,9,2.317,14.5,1.933,1.067,0.867,9.46,30.7,0,0.0,72.813,24.8,55.111,24.8,110,146.667,39,92.756,19.467,-15.1,-7.372,-2.357
+3,1350,17,2.133,6.3,2.833,1.1,1.733,25.07,29.667,-7,0.0,80.749,11.067,24.593,4.6,112,149.333,41,94.044,6.6 17.367 39.2,-15.1,-7.951,-1.508
