@@ -1,0 +1,7 @@
+platform,group,posts,creators,million_views,median_views,median_age_days,median_seconds,visible_likes,median_like_pct,median_shares_per_1000,median_saves_per_1000
+TikTok,1M+,20,8,20,2850000.0,4.27,67.5,20,5.7646,2.7562,5.5849
+TikTok,under 1M,51,9,0,33100,2.01,80,51,3.4448,1.0592,3.2915
+TikTok,duration 35-55,5,2,1,508400,3.57,46,5,2.8468,0.8185,1.7369
+TikTok,separate dam example,1,1,1,1500000,20.92,177,1,7.3467,3.0933,7.492
+YouTube,selected weekly hits,8,8,8,21477870.0,5.14,94.0,8,1.0988,,
+YouTube,paired dam examples,2,2,2,27429683.5,5.16,68.5,2,0.954,,

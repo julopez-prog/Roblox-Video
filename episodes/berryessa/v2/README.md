@@ -29,9 +29,12 @@ The 72-foot mouth, roughly 200-foot drop, 28-foot narrow section, 90-degree bend
 
 ## What changed from the reviewed master
 
+[Read the side-by-side critique and corrected timings](review/). The first V1 crossing occurs during the reset before the rain. The later narrated crossing is the one used for the sound and camera comparisons.
+
 | Measured or scripted property | [V1](../review/timing.json) | V2 |
 |---|---:|---:|
-| First stop at the rim | 35.83 s | 1.07 s |
+| First crossing below the rim, including the reset | 18.23 s | 1.07 s |
+| Later narrated crossing below the rim | 35.83 s | 30.70 s |
 | Time from marker entrance to crossing | 11.92 s | 1.17 s |
 | Vertical movement of the lip in the proof, phone canvas | 137 px | 0 px |
 | Effects change across the proof, adjacent one-second windows | +0.83 dB | −7.37 dB |

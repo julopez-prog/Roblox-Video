@@ -1,0 +1,3 @@
+version,hard_cuts,median_uninterrupted_s,max_uninterrupted_s,first_negative_head_s,proof_negative_head_s,first_cut_s,side_s,side_pct,authored_caption_units,units_per_min,caption_chunks,caption_pct,first_caption_with_200_and_28,last_caption_with_200_and_28,frames_with_200_and_28,frames_highlighting_200_with_28,below_caption_delay_ms,proof_window_start_s,proof_window_end_s,rim_movement_px,relative_head_change_px_est,integrated_LUFS,proof_sfx_change_db,proof_master_change_db
+1,4,7.167,23.367,18.233,35.833,9.6,30.533,67.852,98,130.667,39,92.756,27.133,27.467,11,0,967,34,37,137.03,33.324,-14.9,0.83,-0.369
+2,9,2.317,14.5,1.067,30.7,1.933,24.8,55.111,110,146.667,39,92.756,17.1,18.3,37,22,0,29.2,32.2,0.0,72.813,-15.1,-7.372,-2.357
