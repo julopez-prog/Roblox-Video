@@ -1,0 +1,36 @@
+{
+  "movie": "Our-Pool-Set-Sail.mp4",
+  "frame_count": 2700,
+  "fps": 60,
+  "duration_seconds": 45,
+  "source_capture_wh": [
+    456,
+    812
+  ],
+  "delivery_wh": [
+    1080,
+    1920
+  ],
+  "streams": [
+    "h264",
+    "aac"
+  ],
+  "words": 117,
+  "phrases": 56,
+  "wrong_yellow_frames": 0,
+  "max_rounding_from_selected_onset_ms": 8.3333,
+  "min_adjacent_frame_difference_rgb_54x96": 0.159979,
+  "isolated_foley_events": 160,
+  "max_abs_aac_to_mix_offset_samples_1s_windows": 0,
+  "sample_rate_hz": 48000,
+  "quietest_100ms_dBFS": -49.906,
+  "integrated_LUFS": -14.9,
+  "dBTP": -1.7,
+  "trial_1_shell_max_studs": 1.5038,
+  "trial_1_interior_depth_max_studs": 0.0,
+  "trial_2_shell_max_studs": 0.0,
+  "trial_2_boat_lift_at_strike_studs": 2.18,
+  "bell_frame_zero_based": 2432,
+  "bell_seconds": 40.533333,
+  "studio_source_verified": true
+}

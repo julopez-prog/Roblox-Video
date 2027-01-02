@@ -10,6 +10,10 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[Our Pool Set Sail](episodes/pool/)** · [Watch 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/pool/assets/Our-Pool-Set-Sail.mp4) · [Roblox Studio place](episodes/pool/assets/OurPoolSetSail.rbxlx) · [Two trials](episodes/pool/assets/proof.jpg) · [Recording script](episodes/pool/recording.txt) · [Rebuild](episodes/pool/RECIPES.md) · [Checks](episodes/pool/audit.json)
+
+## Giant Drain V6
+
 [TikTok release kit · Duck vs Drain](episodes/berryessa/v6/tiktok/) · [3:4 cover](episodes/berryessa/v6/tiktok/Duck-vs-Drain-1080x1440.jpg) · [Caption](episodes/berryessa/v6/tiktok/caption.txt)
 
 **[Giant Drain V6 · Maya wins the bet](episodes/berryessa/v6/)** · [Full 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Giant-Drain-V6.mp4) · [Victory dance](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/berryessa/v6/assets/Maya-Finale.mp4) · [Expressions](episodes/berryessa/v6/assets/acting.jpg) · [Studio place](episodes/berryessa/v6/assets/GiantDrainV6.rbxlx) · [Sound comparison](episodes/berryessa/v6/soundcheck.csv) · [Recipe](episodes/berryessa/v6/RECIPES.md)

@@ -1,0 +1,8 @@
+assets/* -text
+*.rbxlx binary
+*.rbxm binary
+*.luau text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+assets/*.srt text eol=lf

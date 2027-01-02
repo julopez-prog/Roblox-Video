@@ -2,6 +2,10 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## Our Pool Set Sail
+
+See the [pool episode](episodes/pool/) and [rebuild notes](episodes/pool/RECIPES.md) for the Windows Studio monitor, voice alignment, indexed capture and release audit. Use only the separate local OurPoolSetSail.rbxlx in Edit mode. The preview driver plays the local mix. The finished vertical master includes the graphics.
+
 ## Giant Drain V6
 
 Use the [V6 rebuild instructions](episodes/berryessa/v6/RECIPES.md) and a separate GiantDrainV6.rbxlx in Edit. The rig samples a 60 Hz amplitude envelope for Maya. It uses the reviewed V5 word clock for captions. Keep those systems separate. A new take can change the spoken syllable rhythm even when the words are identical.

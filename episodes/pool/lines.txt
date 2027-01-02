@@ -1,0 +1,17 @@
+rae|0.0|2.25|Our pool / set sail. / Our boat / didn't.
+rae|2.25|6.5|My brother / Nico bet me / five bucks / Captain Cheddar / could ring / that bell.
+cap|6.5|7.25|Fifty-fifty?
+nico|7.25|7.75|Deal.
+rae|7.75|11.25|Nico built / a backyard / in a box. / The mouse / brought his / own ship.
+rae|11.25|14.25|Two tries. / Water from / below. / Rim stays / on yellow.
+rae|14.25|16.75|Nico flooded / the ground / around the pool.
+cap|16.75|19.5|Wrong ship! / WRONG SHIP!
+rae|19.5|24.75|See that water / underneath? / It pushes up. / An empty pool / can float / like a boat.
+rae|24.75|25.75|Pay up.
+nico|25.75|26.75|One try left.
+rae|26.75|30.0|Nico swapped / the plug / for a / one-way valve.
+nico|30.0|32.0|Same flood. / Watch the floor.
+rae|32.0|37.25|Some real pools / have these. / Groundwater / flows in. / Now it pushes / down from / inside, too.
+rae|37.25|40.533|Still on yellow. / Come on, / Captain…
+nico|41.25|43.5|Hey! We said / fifty-fifty!
+cap|43.5|45.0|You get / the pool.

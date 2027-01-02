@@ -1,5 +1,15 @@
 # Short film rulebook
 
+## Engineering mysteries · Our Pool Set Sail
+
+[Compare the two attempts](../episodes/pool/assets/proof.jpg) · [Rebuild the shot](../episodes/pool/RECIPES.md) · [Inspect the checks](../episodes/pool/audit.json)
+
+1. **Give viewers a fixed reference.** Attach the stripe to the outer box. The white pool rim can then move away from it. Keep the bell in view when the mast misses.
+2. **Show what changes between trials.** Let the water recede and the shell settle before removing the plug. Show the valve going into the same hole. If matching a final level, record the level in each trial and explain any difference in fill time.
+3. **Keep the decisive measurement on screen.** Lock the view when a cut could hide the trick. Let faces, moving water and a single short arrow direct the eye. Change angles once the viewer has seen the outcome.
+4. **Let contact cue the sound.** Use the first frame on which the mast reaches the striker. Make the bell a single event with space before the next line. Use the speaker's own audio for mouth motion and the edited speech onsets for captions.
+5. **Review the delivered file.** Check the rendered active words against the selected onsets and compare the encoded audio to the mix. Record any scale changes, simplifications and pickup shots with the source files.
+
 ## Engineering mysteries · Giant Drain V6
 
 [Model and acting examples](../episodes/berryessa/v6/assets/acting.jpg) · [Sound measurements](../episodes/berryessa/v6/soundcheck.csv) · [Production notes](../episodes/berryessa/v6/RECIPES.md)

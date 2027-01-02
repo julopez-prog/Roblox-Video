@@ -53,3 +53,8 @@ work/
 !episodes/berryessa/v6/assets/*.wav
 !episodes/berryessa/v6/assets/*.rbxlx
 !episodes/berryessa/v6/tiktok/Duck-vs-Drain-Frame-Picker.mp4
+
+!episodes/pool/assets/*.mp4
+!episodes/pool/assets/*.wav
+!episodes/pool/assets/*.rbxlx
+!episodes/pool/assets/*.rbxm
