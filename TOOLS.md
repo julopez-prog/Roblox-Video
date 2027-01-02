@@ -2,6 +2,10 @@
 
 **Read the [project instructions](AGENTS.md) and the [current episode](episodes/midnight/README.md) first.** Check the live Studio place and edit mode. This opening was approved in Untitled Experience. The capture client matches its place ID, never the first window. Other projects are independent. Use the live window and keep the viewport visible. No cloud save or publish step is needed.
 
+## One Second of Pizza
+
+Use [the new engine episode](episodes/pizza/) and [capture notes](episodes/pizza/RECIPES.md). The script selects OneSecondOfPizza.rbxlx in Edit. Check the projected crank marker, return chimes, two green payout lights and 60 pieces. The local preview plays the mix on the host computer.
+
 ## Our Pool Set Sail
 
 See the [pool episode](episodes/pool/) and [rebuild notes](episodes/pool/RECIPES.md) for the Windows Studio monitor, voice alignment, indexed capture and release audit. Use only the separate local OurPoolSetSail.rbxlx in Edit mode. The preview driver plays the local mix. The finished vertical master includes the graphics.

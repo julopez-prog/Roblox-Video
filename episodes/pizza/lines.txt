@@ -1,0 +1,19 @@
+rae|0.0|2.5|I paid / this mouse / by the turn.
+rae|2.5|3.55|Big mistake.
+rae|3.55|6.68|My brother / Nico built / a tiny / four-stroke engine.
+cap|6.68|8.2|One slice / per turn?
+rae|8.2|10.25|Deal. / You get / one second.
+nico|10.25|12.58|Slow motion. / Watch the / red dot.
+rae|12.58|17.52|Boom! / Burning gas / pushes the / piston down. / The crank / spins that / heavy flywheel.
+rae|17.52|19.86|Back up. / Exhaust out.
+cap|19.86|20.65|One!
+rae|20.65|23.9|Wait. / The spark's / gone. / What's keeping / it moving?
+nico|23.9|27.72|The spinning / flywheel / stores energy. / It keeps / the crank / turning.
+rae|27.72|31.17|Down again. / It pulls in / air and fuel.
+rae|31.17|33.62|Up. / Squeeze it / tight.
+cap|33.62|34.36|Two!
+rae|34.36|36.55|Two turns / between sparks.
+nico|36.55|39.24|Thirty-six / hundred turns / a minute.
+rae|39.24|41.35|That's sixty / slices a / second!
+rae|42.48|43.82|He even / tipped me.
+cap|43.82|45.0|Keep the crust.

@@ -1,0 +1,63 @@
+{
+  "movie": "One-Second-of-Pizza.mp4",
+  "frame_count": 2700,
+  "fps": 60,
+  "duration_seconds": 45,
+  "source_capture_wh": [
+    456,
+    812
+  ],
+  "delivery_wh": [
+    1080,
+    1920
+  ],
+  "streams": [
+    "h264",
+    "aac"
+  ],
+  "words": 102,
+  "phrases": 55,
+  "wrong_yellow_frames": 0,
+  "max_rounding_from_selected_onset_ms": 8.3333,
+  "min_adjacent_frame_difference_rgb_54x96": 0.174447,
+  "isolated_foley_events": 141,
+  "max_abs_aac_to_mix_offset_samples_1s_windows": 0,
+  "sample_rate_hz": 48000,
+  "quietest_100ms_dBFS": -41.396,
+  "integrated_LUFS": -15.1,
+  "dBTP": -1.7,
+  "verified_red_dot_frames": 547,
+  "indicator_pixel_counts_frame_left_right": [
+    [
+      1100,
+      0,
+      0
+    ],
+    [
+      1197,
+      1194,
+      0
+    ],
+    [
+      1890,
+      1198,
+      0
+    ],
+    [
+      2016,
+      1213,
+      1203
+    ]
+  ],
+  "spark_frame": 759,
+  "turn_crossings": [
+    1197,
+    2016
+  ],
+  "turns_per_cycle": 2,
+  "crank_error_max_studs": 7.3e-06,
+  "rush_first_frame": 2481,
+  "slices_dispensed": 60,
+  "slice_landing_cues": 60,
+  "studio_source_verified": true
+}

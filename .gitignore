@@ -58,3 +58,8 @@ work/
 !episodes/pool/assets/*.wav
 !episodes/pool/assets/*.rbxlx
 !episodes/pool/assets/*.rbxm
+
+!episodes/pizza/assets/*.mp4
+!episodes/pizza/assets/*.wav
+!episodes/pizza/assets/*.rbxlx
+!episodes/pizza/assets/*.rbxm

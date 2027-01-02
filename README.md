@@ -10,6 +10,10 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Current short
 
+**[One Second of Pizza](episodes/pizza/)** · [Watch the 45-second film](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/pizza/assets/One-Second-of-Pizza.mp4) · [Script](episodes/pizza/SCRIPT.md) · [Roblox Studio](episodes/pizza/assets/OneSecondOfPizza.rbxlx) · [Cycle](episodes/pizza/assets/cycle.jpg) · [Production notes](episodes/pizza/RECIPES.md)
+
+## Our Pool Set Sail
+
 **[Our Pool Set Sail](episodes/pool/)** · [Watch 45 seconds](https://raw.githubusercontent.com/julopez-prog/Roblox-Video/main/episodes/pool/assets/Our-Pool-Set-Sail.mp4) · [Roblox Studio place](episodes/pool/assets/OurPoolSetSail.rbxlx) · [Two trials](episodes/pool/assets/proof.jpg) · [Recording script](episodes/pool/recording.txt) · [Rebuild](episodes/pool/RECIPES.md) · [Checks](episodes/pool/audit.json)
 
 ## Giant Drain V6

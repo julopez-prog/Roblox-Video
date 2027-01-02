@@ -1,5 +1,14 @@
 # Short film rulebook
 
+## Engineering mysteries · One Second of Pizza
+
+[Script and topic evidence](../episodes/pizza/SCRIPT.md) · [Cycle frames](../episodes/pizza/assets/cycle.jpg) · [Verification](../episodes/pizza/audit.json)
+
+1. When payment depends on a unit, show what counts before the explanation. A slice per revolution pays twice in one four-stroke cycle. Establish the wager in the first ten seconds.
+2. Let the audience count the turns independently. Put a moving spot on the rotating part and a fixed pointer beside it. Leave each crossing in shot and let a separate light preserve the result after a cut.
+3. Separate slow demonstration time from the timed payout. If the real wheel makes one revolution per video frame, sampling only its orientation makes it appear stationary. Use a swept highlight and a countable consequence such as slices served.
+4. Check the scripted count, the decoded picture and the soundtrack separately. Keep the speaker's eyes above the pile and watch the prop travel all the way to the recipient.
+
 ## Engineering mysteries · Our Pool Set Sail
 
 [Compare the two attempts](../episodes/pool/assets/proof.jpg) · [Rebuild the shot](../episodes/pool/RECIPES.md) · [Inspect the checks](../episodes/pool/audit.json)

@@ -1,0 +1,21 @@
+in_s,out_s,role,dialogue
+0,2.5,rae,I paid this mouse by the turn.
+2.5,3.55,rae,Big mistake.
+3.55,6.68,rae,My brother Nico built a tiny four-stroke engine.
+6.68,8.2,cap,One slice per turn?
+8.2,10.25,rae,Deal. You get one second.
+10.25,12.58,nico,Slow motion. Watch the red dot.
+12.58,17.52,rae,Boom! Burning gas pushes the piston down. The crank spins that heavy flywheel.
+17.52,19.86,rae,Back up. Exhaust out.
+19.86,20.65,cap,One!
+20.65,23.9,rae,Wait. The spark’s gone. What’s keeping it moving?
+23.9,27.72,nico,The spinning flywheel stores energy. It keeps the crank turning.
+27.72,31.17,rae,Down again. It pulls in air and fuel.
+31.17,33.62,rae,Up. Squeeze it tight.
+33.62,34.36,cap,Two!
+34.36,36.55,rae,Two turns between sparks.
+36.55,39.24,nico,Thirty-six hundred turns a minute.
+39.24,41.35,rae,That’s sixty slices a second!
+41.35,42.48,fx,
+42.48,43.82,rae,He even tipped me.
+43.82,45,cap,Keep the crust.
