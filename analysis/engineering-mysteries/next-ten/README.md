@@ -1,4 +1,4 @@
-# Ten engineering mysteries for Maya and Pip
+# Ten engineering mysteries for the next short
 
 **2 January 2027 UTC · 10 TikToks and 24 Shorts in the ranking · one 45-second script**
 
@@ -6,15 +6,15 @@
 
 ## Decision
 
-**Build Pip a backyard pool, then let the wrong thing float.** The [pool TikTok](https://www.tiktok.com/@youbuiltit/video/7695224911056440590) reached 13.50M views, 844,400 likes, 25,700 shares and 75,570 saves. The [Built From Scratch Short](https://www.youtube.com/shorts/XKbipG0kLm4) reached 19,623,648 views and the [Low Poly Films Short](https://www.youtube.com/shorts/LFH7PrA2ZN4) reached 10,749,895. Pool construction leads on both view measures. The three posts run 66, 60 and 64 seconds. The 45-second duration comes from the series brief.
+**Build a backyard pool for a tiny pirate, then let the wrong thing float.** The [pool TikTok](https://www.tiktok.com/@youbuiltit/video/7695224911056440590) reached 13.50M views, 844,400 likes, 25,700 shares and 75,570 saves. The [Built From Scratch Short](https://www.youtube.com/shorts/XKbipG0kLm4) reached 19,623,648 views and the [Low Poly Films Short](https://www.youtube.com/shorts/LFH7PrA2ZN4) reached 10,749,895. Pool construction leads on both view measures. The three posts run 66, 60 and 64 seconds. The 45-second duration comes from the series brief.
 
 The margin is thin. Pool construction beats the piston engine by **1.67 points**. The [engine TikTok](https://www.tiktok.com/@theworlddcd/video/7706988174257540366) had 130,200 shares and 147,742 saves on 6.30M views. Per view that is **10.9×** the pool's shares and **4.2×** its saves. For a follow-up about a mechanism people might pass along, I would test the four-stroke engine. Its [most viewed matching Short](https://www.youtube.com/shorts/q8zIX46E__I) reached 4.29M.
 
 ### What to borrow from the data
 
-Keep the physical build visible. Pip, the bet and the relief valve are **original story choices**. A separate [five-query check](angle_queries.csv) of the narrower empty-pool surprise found [48 distinct Shorts cards](angle_screen.csv). None displayed a million views. Of the [five largest cards rechecked](angle_check.csv), the [largest video](https://www.youtube.com/shorts/-x1KupDf9wc) had 8,236 views. Those five uploads were between roughly one and eighteen days old. The two pool-build Shorts were older. We cannot attribute that gap to the title or hook.
+Keep the physical build visible. Captain Cheddar, the bet and the relief valve are **original story choices**. A separate [five-query check](angle_queries.csv) of the narrower empty-pool surprise found [48 distinct Shorts cards](angle_screen.csv). None displayed a million views. Of the [five largest cards rechecked](angle_check.csv), the [largest video](https://www.youtube.com/shorts/-x1KupDf9wc) had 8,236 views. Those five uploads were between roughly one and eighteen days old. The two pool-build Shorts were older. We cannot attribute that gap to the title or hook.
 
-For the first test, lead with the pool rising under a dry duck and get back to the build in the first eight seconds. Reserve the term *hydrostatic relief valve* for the notes. Audiences can see water slip through the little door. The original pool videos establish interest in backyard builds. Whether this particular bet holds viewers is an open question.
+For the first test, lead with the pool rising under a stranded boat and get back to the build in the first eight seconds. Reserve the term *hydrostatic relief valve* for the notes. Audiences can see water slip through the little door. The original pool videos establish interest in backyard builds. Whether this particular bet holds viewers is an open question.
 
 ## Ranked shortlist
 
@@ -50,7 +50,7 @@ Each question is a proposed framing of a topic, including adjacent angles. The t
 | Use the biggest Short instead of the median | Engine 73.3 | Pool 68.3 |
 | Equal weights across all four metrics | Engine 77.8 | Pool 69.4 |
 
-The choice flips under two plausible alternatives. Use the pool as a reach-led pilot that fits Pip. Keep the engine in reserve. The scores compare these ten selected topics and have no interpretation as viral probabilities.
+The choice flips under two plausible alternatives. Use the pool to test the sibling bet and the pirate payoff. Keep the engine in reserve. The scores compare these ten selected topics and have no interpretation as viral probabilities.
 
 ### Reproduce or update
 
