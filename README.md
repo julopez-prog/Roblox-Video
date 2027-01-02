@@ -4,6 +4,8 @@ The production notebook for original Roblox shorts. Start with [AGENTS.md](AGENT
 
 ## Research for future shorts
 
+[Ten engineering mysteries ranked across TikTok and YouTube Shorts](analysis/engineering-mysteries/next-ten/) | [The floating pool, a 45-second Maya and Pip script](analysis/engineering-mysteries/next-ten/SCRIPT.md)
+
 [Engineering mysteries · YouTube and TikTok comparisons](analysis/engineering-mysteries/) · [Lake Berryessa pilot and seven more ideas](analysis/engineering-mysteries/IDEAS.md)
 
 ## Current short
